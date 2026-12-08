@@ -1,0 +1,86 @@
+{
+  "name": "Mike Stancliffe",
+  "location": "Greater Fayetteville, Arkansas, United States",
+  "headline": "Senior Director of Engineering | Global Software, Platform & AI Transformation | Scaling Distributed Web, Mobile & Cloud Orgs | Healthcare, Enterprise & SaaS",
+  "total_experience": "18 years 3 months",
+  "employers": [
+    {
+      "company": "Homecare Homebase",
+      "domain": "hchb.com",
+      "title": "Associate Director of Mobile Development",
+      "from": "2025-01",
+      "to": "2026-11",
+      "note": "Led 3 distributed teams (12-18 engineers) on an Android app for 300,000+ monthly clinical users; AI code workflows and an ambient clinical AI scribe."
+    },
+    {
+      "company": "Propeller Health",
+      "domain": "propellerhealth.com",
+      "title": "Director of Application and Platform Engineering",
+      "from": "2022-12",
+      "to": "2025-01",
+      "note": "Led 3 teams (10-15 engineers) across web, mobile and AWS for connected medical inhalers; moved apps to Flutter and Kotlin Multiplatform."
+    },
+    {
+      "company": "Tyson Foods",
+      "domain": "tysonfoods.com",
+      "title": null,
+      "from": null,
+      "to": null,
+      "note": "Built an internal mobile and web engineering org from 0 to about 25 engineers across US, India, Mexico and Portugal (About section; dates cut off)."
+    },
+    {
+      "company": "Movista",
+      "domain": "movista.com",
+      "title": null,
+      "from": null,
+      "to": null,
+      "note": "Enterprise retail SaaS (About section; title and dates cut off)."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Product engineering",
+    "use_cases": [
+      {
+        "problem": "Caregivers spent too long on manual charting.",
+        "did": "Guided engineers in a cross-functional effort that shipped ambient clinical AI, cutting charting time 20-40% per visit (contributing role, 2025 to 2026)."
+      },
+      {
+        "problem": "A flagship Android app for 300,000+ monthly clinical users had to stay up while moving to a new stack.",
+        "did": "Led 3 global teams (12-18 engineers) keeping it available and helping plan the move to .NET MAUI, Kotlin and Swift."
+      },
+      {
+        "problem": "Propeller Health kept separate iOS and Android codebases.",
+        "did": "Led the move to Flutter and Kotlin Multiplatform, tracking to 90%+ shared code (2022 to 2025)."
+      }
+    ],
+    "who_for": "Outside customers: clinicians and caregivers using Homecare Homebase (300,000+ monthly users); patients with connected inhalers at Propeller. Tyson work served a 130,000+ internal workforce.",
+    "level": "Senior Manager",
+    "level_evidence": "Leads 3 teams of 12-18 engineers (Homecare Homebase) and 3 teams of 10-15 (Propeller): Senior Manager in scope (2 to 4 teams, 15 to 40). Largest org was about 25 at Tyson. Headline says Senior Director but the profile title is Associate Director.",
+    "industry": "Healthcare software (home health EHR) and medical devices; earlier food supply chain and retail SaaS.",
+    "size_stage": "Homecare Homebase: Small to mid, mature, 400-500 employees, founded 2001. Propeller Health: Small (1-10 now, part of ResMed).",
+    "recent": "Homecare Homebase and Propeller (2022 to 2026) count fully. Tyson and Movista dates are cut off; check whether they ended more than 7 years ago."
+  },
+  "title_vs_scope": "Headline says Senior Director of Engineering, but the current title is Associate Director and the scope is 3 teams of 12-18 engineers, which is Senior Manager.",
+  "wise_wolf": "Fix the title mismatch before anything else: his headline says Senior Director while his profile says Associate Director over 12-18 engineers, and a hiring manager who spots that will drop him, so target Director roles at small and mid-size healthcare software companies.",
+  "target_roles": [
+    "Director of Mobile Engineering (healthcare software)",
+    "Director of Engineering at a 200 to 800 person healthcare SaaS company",
+    "Senior Engineering Manager, Mobile and Web (large company)"
+  ],
+  "avoid_roles": [
+    "VP of Engineering at a mid-to-large company: a big level jump from 12-18 engineers (trap 2 and 4)",
+    "Director of AI or Clinical AI: the AI scribe was a cross-functional contribution, not his main use case (trap 1, matching words)"
+  ],
+  "pitch": "Mike led three global engineering teams at Homecare Homebase that keep a clinical Android app running for 300,000+ monthly users, and helped ship an AI scribe that cut charting time 20-40%. Before that he led web, mobile and cloud teams at Propeller Health and moved them to one shared mobile codebase. All of it is in regulated healthcare in the last four years.",
+  "risks": [
+    "Headline and profile titles disagree (Senior Director vs Associate Director)",
+    "Level jump: wants VP or Senior Director with 12-18 engineers",
+    "Location: NW Arkansas, hybrid roles there are few"
+  ],
+  "kickoff_questions": [
+    "What was your official title and reporting line at Homecare Homebase, and did any managers report to you?",
+    "How many of the 12-18 were employees vs contractors, and what were the Tyson dates and team?",
+    "What exactly did you own on the ambient clinical AI project?"
+  ]
+}

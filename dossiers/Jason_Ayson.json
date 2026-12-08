@@ -1,0 +1,90 @@
+{
+  "name": "Jason Ayson",
+  "location": "Greater Chicago Area, United States",
+  "headline": "Senior Director, Platform Engineering and Operations at Medline Industries, LP",
+  "total_experience": "27 years 11 months",
+  "employers": [
+    {
+      "company": "Medline",
+      "domain": "medline.com",
+      "title": "Senior Director, Platform Engineering and Operations",
+      "from": "2022-10",
+      "to": "2026-11 (role eliminated in restructure, per Nov 2026 post)",
+      "note": "Post names the role as Sr. Director, Infrastructure and Platform Engineering; no duties or team size given."
+    },
+    {
+      "company": "Hyatt",
+      "domain": "hyatt.com",
+      "title": "Director, Platform Engineering and Operations",
+      "from": "2016-03",
+      "to": "2022-09",
+      "note": "Director of platform engineering and operations; no detail in profile."
+    },
+    {
+      "company": "Hyatt",
+      "domain": "hyatt.com",
+      "title": "Manager, eCommerce Technology",
+      "from": "2012-06",
+      "to": "2016-03",
+      "note": "eCommerce technology manager; no detail."
+    },
+    {
+      "company": "Whitney Automotive Group",
+      "domain": null,
+      "title": "Consultant",
+      "from": "2009-03",
+      "to": "2011-10",
+      "note": "Consultant; no detail."
+    },
+    {
+      "company": "Orbitz Worldwide",
+      "domain": "orbitz.com",
+      "title": "Senior Manager, Business Operations",
+      "from": "2006-04",
+      "to": "2009-01",
+      "note": "Business operations; no detail."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Platform engineering",
+    "use_cases": [
+      {
+        "problem": "Not stated. Medline, a 10,000-20,000 person medical supply company, needed its infrastructure and platform engineering run.",
+        "did": "Held the Senior Director role over platform engineering and operations for four years; what he built or changed is not stated."
+      },
+      {
+        "problem": "Not stated. Hyatt needed platform engineering and operations for its technology (earlier, eCommerce).",
+        "did": "Director for six and a half years after a Manager role in eCommerce technology; results not stated."
+      }
+    ],
+    "who_for": "Not stated. Most likely inside customers (engineering teams or the company's own systems) at Medline and Hyatt; scale unknown.",
+    "level": "Senior Director",
+    "level_evidence": "Title only. No people count, budget or systems owned in the profile or post (null). Treat as Director to Senior Director until counted.",
+    "industry": "Healthcare supply (Medline); earlier hospitality (Hyatt) and online travel (Orbitz).",
+    "size_stage": "Large, mature: Medline 10,000-20,000 employees, founded 1966. Hyatt 9,000-10,000, public, mature.",
+    "recent": "Medline (to 2026) and Hyatt (to 2022) both count fully. Orbitz and earlier ended more than 7 years ago."
+  },
+  "title_vs_scope": "Cannot be checked: the profile has titles but no people, budget or systems, so the scope behind Senior Director is unknown.",
+  "wise_wolf": "Find out first whether his platform team built shared tooling for software engineers (Software Engineering, platform engineering) or ran the company's own infrastructure (IT, infrastructure and operations), because that decides every role we target.",
+  "target_roles": [
+    "Director of Platform Engineering (large non-tech enterprise)",
+    "Senior Director, Infrastructure and Platform Engineering",
+    "Director of Infrastructure and Operations (IT)"
+  ],
+  "avoid_roles": [
+    "VP Infrastructure at a large tech company with 200+ engineers: a level jump not shown (trap 4)",
+    "Site Reliability or Cloud Infrastructure Director at a software company: shares 'platform' and 'operations' words, but on-call product reliability may not be his main job (trap 1)"
+  ],
+  "pitch": "Jason ran infrastructure and platform engineering as Senior Director at Medline, a large medical supply company, until a 2026 restructure, after six and a half years as Director of platform engineering and operations at Hyatt. That is ten years of platform leadership at large companies, all of it recent. Team size and results to be added after kickoff.",
+  "risks": [
+    "No use cases or numbers on the profile yet, so the resume must be rebuilt from the kickoff call",
+    "Function is unclear between Software Engineering platform and IT infrastructure",
+    "Location preference not stated in the post"
+  ],
+  "kickoff_questions": [
+    "How many people and managers reported to you at Medline, and what did you own (cloud, data centres, developer tooling, help desk)?",
+    "Who were your customers: software engineering teams, or the whole company's systems and staff?",
+    "Where will you work: Chicago on-site, hybrid or remote?"
+  ]
+}

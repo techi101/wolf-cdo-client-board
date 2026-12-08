@@ -1,0 +1,82 @@
+{
+  "name": "Joel Weiss",
+  "location": "New York, New York, United States",
+  "headline": "Vice President | Data and AI | Macquarie Group",
+  "total_experience": "14 years 6 months",
+  "employers": [
+    {
+      "company": "Macquarie Group",
+      "domain": "macquarie.com",
+      "title": "Americas VP, Data and AI Management Lead",
+      "from": "2025-06",
+      "to": "2026-10 (role impacted by divisional restructure, per post)",
+      "note": "Stood up the newly established Americas data and AI function: data and AI governance, enablement and architecture for regulators."
+    },
+    {
+      "company": "Macquarie Group",
+      "domain": "macquarie.com",
+      "title": "Vice President, Group Data Office (Commodities & Global Markets)",
+      "from": "2021-05",
+      "to": "2025-06",
+      "note": "VP in the Group Data Office for Commodities and Global Markets, Sydney; no further detail."
+    },
+    {
+      "company": "Macquarie Group",
+      "domain": "macquarie.com",
+      "title": "Analyst / Manager, Data Analyst, Research Equities",
+      "from": "2014-01",
+      "to": "2020-07",
+      "note": "Data analyst in the Research Equities team, Commodities and Global Markets, New York."
+    },
+    {
+      "company": "Southern Cross Equities",
+      "domain": null,
+      "title": "Quant Analyst",
+      "from": "2009-01",
+      "to": "2011-07",
+      "note": "Quant analyst; no detail."
+    }
+  ],
+  "resume": {
+    "function": "Data",
+    "subfunction": "Data governance",
+    "use_cases": [
+      {
+        "problem": "Macquarie had no Americas data and AI governance function to meet regional and global regulators.",
+        "did": "Stood up the new regional function covering governance, enablement and architecture (2025 to 2026; team size not stated)."
+      },
+      {
+        "problem": "Commodities and Global Markets needed its data managed through the Group Data Office.",
+        "did": "VP in that office in Sydney for four years (2021 to 2025; details not stated)."
+      }
+    ],
+    "who_for": "Inside customers: Macquarie's Americas business and its regulators; one region, not the whole group. Number of teams, datasets or people not stated.",
+    "level": "Manager",
+    "level_evidence": "No direct reports stated anywhere (null). At banks, VP is a mid-level title, often an individual lead or one-team manager, below a tech company VP. Leading a new regional function suggests Manager to Senior Manager scope at most until counted.",
+    "industry": "Banking and financial services (investment bank, commodities and markets).",
+    "size_stage": "Large, mature: Macquarie 10,000-20,000 employees, public.",
+    "recent": "Both VP roles (2021 to 2026) count fully. Analyst work ended July 2020, just over 6 years ago, so it still counts but is analytics, not governance. Quant work ended 2011."
+  },
+  "title_vs_scope": "Bank VP title reads like a tech VP, but no team is stated and the scope looks Manager level.",
+  "wise_wolf": "Do not trade on the VP title: pitch him at Manager to Senior Manager scope in data and AI governance at banks and asset managers, where his title travels at face value.",
+  "target_roles": [
+    "VP, Data Governance (bank or asset manager)",
+    "Data and AI Governance Lead, financial services",
+    "Senior Manager, Data Governance"
+  ],
+  "avoid_roles": [
+    "VP of Data or Head of Data at a tech company: title match only, far bigger scope (trap 2, matching titles)",
+    "Director of Data Engineering or Data Platform: shares 'data' and 'architecture' words, different subfunction (trap 1)"
+  ],
+  "pitch": "Joel set up Macquarie's new Americas data and AI governance function, covering governance, enablement and architecture for regulators, until a 2026 restructure. Before that he was a VP in the Group Data Office for Commodities and Global Markets for four years. He has spent over ten years at Macquarie and wants to stay in New York.",
+  "risks": [
+    "Level: bank VP title with no stated team; tech companies will read it as more senior than it is",
+    "Governance use case has no numbers yet (data domains, regulators, policies)",
+    "Short time in the Americas lead role (about 16 months)"
+  ],
+  "kickoff_questions": [
+    "How many people reported to you in the Americas function and in Sydney?",
+    "What did you actually stand up: policies, data owners, a catalog, AI model reviews? For which regulators?",
+    "Do you want to stay in banking, or move to fintech, insurance or asset management?"
+  ]
+}

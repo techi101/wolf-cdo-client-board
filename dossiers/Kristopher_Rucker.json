@@ -1,0 +1,75 @@
+{
+ "name": "Kristopher Rucker",
+ "location": "Ocean Isle Beach, North Carolina, US",
+ "headline": "Vice President of Software Development",
+ "total_experience": "14 years 2 months listed (About says over 20 years)",
+ "employers": [
+  {
+   "company": "Hexagon Safety, Infrastructure & Geospatial",
+   "domain": "hexagon.com",
+   "title": "Vice President, Public Safety Software Development & Support",
+   "from": "2025-03",
+   "to": "present",
+   "note": "Current; profile lists no duties. Profile also lists Octave as a current employer with no title."
+  },
+  {
+   "company": "Hart InterCivic",
+   "domain": "hartintercivic.com",
+   "title": "Vice President of Software Engineering",
+   "from": "2023-02",
+   "to": "2025-01",
+   "note": "Division head for NextVote voter registration software, acquired pre-revenue and grown into a leader in New York's voter registration market; led core app and reporting teams, architecture and the division budget."
+  },
+  {
+   "company": "CentralSquare Technologies",
+   "domain": "centralsquare.com",
+   "title": "Director of Software Development",
+   "from": "2018-12",
+   "to": "2023-03",
+   "note": "Directed eight teams (developers, QA, product owners, documentation) in an 80+ person development org building public safety software for the Enterprise product line; integrated teams from acquisitions."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Product engineering",
+  "use_cases": [
+   {
+    "problem": "An acquired, pre-revenue voter registration product (NextVote) had to win a market.",
+    "did": "Ran the division's core app and reporting teams, set the architecture (Angular, C#, SQL Server, Azure) and budget, and made it a leader in New York's voter registration market."
+   },
+   {
+    "problem": "The public safety Enterprise product line served large agencies (500+ officers) and kept absorbing teams from acquisitions.",
+    "did": "Directed eight teams, set work priorities, and trained and integrated the acquired development teams."
+   }
+  ],
+  "who_for": "Outside customers: police and public safety agencies (Enterprise clients with 500+ officers) and election offices (New York). Number of customer agencies or counties is not stated (null).",
+  "level": "Director",
+  "level_evidence": "Counted scope: eight teams inside an 80+ person org at CentralSquare, which is Director (managers of teams, 30 to 100). The profile both says he directed eight teams within the 80+ org and that he 'managed a team of 80+'; exact headcount is unclear. VP at Hart InterCivic was at a 70 to 80 person company, so that division was small. Hexagon VP headcount is not stated (null).",
+  "industry": "Public safety and government software (govtech, election technology)",
+  "size_stage": "Hexagon SIG mid-size, 600 to 700 employees, mature but shrinking (-30% YoY); Hart InterCivic small, 70 to 80, mature (founded 1912); CentralSquare size not in profile.",
+  "recent": "All three roles ended within 7 years (CentralSquare 2023, Hart 2025, Hexagon now), so they count fully. Earlier career is not in the profile text."
+ },
+ "title_vs_scope": "VP titles at a 70 to 80 person company and at Hexagon with no headcount; his clearest counted scope (eight teams, 80+ org) is Director.",
+ "wise_wolf": "Pin down how many people he leads today at Hexagon; that one number decides whether we search Director or VP roles.",
+ "target_roles": [
+  "Director of Software Engineering (public safety or govtech SaaS)",
+  "Senior Director of Engineering",
+  "VP of Engineering at a small to mid govtech software company (under about 500 people)"
+ ],
+ "avoid_roles": [
+  "VP of Engineering at a large software company running 300+ engineers: trap 4, level both ways (jump up)",
+  "Director of Customer Support or Support Operations: trap 1, matching words; his Hexagon title says 'Support' but his work is building software"
+ ],
+ "pitch": "Kristopher builds and runs the software that police agencies and election offices depend on. At CentralSquare he directed eight teams in an 80+ person org on public safety software for large agencies, and at Hart InterCivic he took an acquired voter registration product to a leading position in New York. He now leads public safety software development at Hexagon.",
+ "risks": [
+  "Level: VP titles but the counted scope is Director; a VP search at a large company is a jump.",
+  "Current Hexagon role has no stated duties or team size.",
+  "Location: rural North Carolina; post wants remote or hybrid, which narrows the list."
+ ],
+ "kickoff_questions": [
+  "How many people and how many managers report to you at Hexagon today?",
+  "At CentralSquare, did all 80+ people report to you, or were your eight teams a part of that org? How many people in your eight teams?",
+  "How many people were in the NextVote division at Hart, and how many New York counties use NextVote?",
+  "Your profile lists 14 years and the About says over 20: which total should the resume show?"
+ ]
+}

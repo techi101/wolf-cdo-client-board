@@ -1,0 +1,518 @@
+{
+ "rows": 4760,
+ "unique": 4741,
+ "company_page_top8": [
+  [
+   "Visa",
+   34
+  ],
+  [
+   "Capital One",
+   28
+  ],
+  [
+   "JPMorganChase",
+   26
+  ],
+  [
+   "Salesforce",
+   25
+  ],
+  [
+   "Oracle",
+   24
+  ],
+  [
+   "Walmart",
+   23
+  ],
+  [
+   "American Express",
+   21
+  ],
+  [
+   "Meta",
+   21
+  ]
+ ],
+ "company_merged_top10": [
+  [
+   "Visa",
+   34
+  ],
+  [
+   "JPMorganChase",
+   32
+  ],
+  [
+   "Capital One",
+   28
+  ],
+  [
+   "Amazon",
+   25
+  ],
+  [
+   "Salesforce",
+   25
+  ],
+  [
+   "Oracle",
+   24
+  ],
+  [
+   "Walmart",
+   23
+  ],
+  [
+   "American Express",
+   21
+  ],
+  [
+   "Meta",
+   21
+  ],
+  [
+   "ServiceNow",
+   20
+  ]
+ ],
+ "company_variant_groups": 63,
+ "examples": {
+  "jpmorganchase": [
+   [
+    "JPMorganChase",
+    25
+   ],
+   [
+    "JPMC",
+    6
+   ],
+   [
+    "Jpmorganchase",
+    1
+   ]
+  ],
+  "amazon": [
+   [
+    "Amazon",
+    16
+   ],
+   [
+    "Amazon Web Services (AWS)",
+    6
+   ],
+   [
+    "AWS",
+    2
+   ],
+   [
+    "Amazon (AWS)",
+    1
+   ]
+  ],
+  "wellsfargo": [
+   [
+    "Wells Fargo",
+    10
+   ],
+   [
+    "Wellsfargo",
+    1
+   ]
+  ],
+  "mcdonalds": [
+   [
+    "McDonald's",
+    8
+   ],
+   [
+    "McDonald's Corporation",
+    1
+   ],
+   [
+    "McDonalds",
+    1
+   ]
+  ]
+ },
+ "no_function": 233,
+ "no_seniority": 84,
+ "no_function_examples": [
+  "VP, Payments Strategy",
+  "Senior Manager - Member Foundations & Innovation DE",
+  "Vice President, Intelligent Banking",
+  "Director, Packaging & Monetization Strategy - Employee Experience Group",
+  "Industry Advisor - MedTech (Sr. Director)",
+  "Head of Agentic Payments"
+ ],
+ "no_link": 60,
+ "no_timing": 2045,
+ "product_marketing_as_product": [
+  "Director of Product Marketing | N-Power Medicine, Inc.",
+  "Director of Product Management and Marketing | PIC Wire & Cable",
+  "Director of Radiology, Product Marketing | Aidoc",
+  "VP of Product Marketing | Motive",
+  "Director of Product Marketing | Exiger",
+  "Director of Product Marketing, XP Radiography and Fluoroscopy (RF) | Siemens Healthineers",
+  "Senior Product Marketing Manager | Heartflow",
+  "Director, Product Marketing | SmithRx",
+  "Director of Product Marketing | ZS",
+  "Director, Product Marketing; Integrated Systems | Tandem Diabetes Care",
+  "VP Product Development, Marketing Technology | Intuit",
+  "Director of Product Marketing & Go-To-Market | OneStep",
+  "Senior Director, Marketing New Product Planning | Akebia Therapeutics",
+  "Product Marketing Director - Experian Health (Remote) | Experian",
+  "Senior Director/Director, Product Marketing | Cytovale"
+ ],
+ "shared_roles_all": 250,
+ "shared_roles_since_oct": 96,
+ "shared_tight": 5,
+ "shared_examples": [
+  [
+   "AXS",
+   "SVP Data Engineering Data Science Analytics",
+   [
+    "2026-10-26",
+    "2026-10-28",
+    "2026-10-30",
+    "2026-11-02"
+   ]
+  ],
+  [
+   "SignalFire",
+   "Head of Engineering Director VP VC Backed Startups",
+   [
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-20",
+    "2026-11-23"
+   ]
+  ],
+  [
+   "PayPal",
+   "Director Debit Money Management Engineering",
+   [
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01"
+   ]
+  ],
+  [
+   "Salesforce",
+   "Senior Manager Software Engineering REMOTE",
+   [
+    "2026-09-29",
+    "2026-10-01",
+    "2026-10-02"
+   ]
+  ],
+  [
+   "Staples",
+   "Senior Director Data and AI",
+   [
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-09"
+   ]
+  ]
+ ],
+ "last30_incl_scheduled": 452,
+ "future_dated": 31,
+ "timing_negative": 0,
+ "timing_median": 10,
+ "timing_n": 2696,
+ "by_day": {
+  "7": 37,
+  "10": 53,
+  "14": 66,
+  "21": 78,
+  "30": 87,
+  "36": 91
+ },
+ "leads": [
+  {
+   "name": "Tim McCune",
+   "last": "Engineering leader, Waymo (Alphabet, 10 yrs); ex-CTO QLess",
+   "level": "DIRECTOR",
+   "func": "PLATFORM",
+   "wants": "Director, Sr Director or Head of Engineering in agentic AI or platform engineering",
+   "where": "Los Angeles or remote",
+   "posted": "2026-11-06",
+   "url": "https://www.linkedin.com/posts/timmccune_after-ten-years-at-alphabet-the-last-four-activity-7524501676825841664-AXI8",
+   "hook": "Leads through managers; built internal platforms + a Gemini agent that triages driving events. Available January.",
+   "tier": "A",
+   "workup": true,
+   "alias": "Client A (eng leader, ex-Waymo)",
+   "demand90": 92
+  },
+  {
+   "name": "Gunnar Tapper",
+   "last": "Senior Director of Engineering, Cloudera (9.5 yrs)",
+   "level": "DIRECTOR",
+   "func": "DATA",
+   "wants": "Senior Director, VP or Head of Engineering: data platforms, streaming, distributed systems",
+   "where": "Colorado; US or EU, remote OK",
+   "posted": "2026-11-13",
+   "url": "https://www.linkedin.com/posts/gunnartapper_after-95-years-at-cloudera-i-was-laid-off-activity-7527127830439219200-wiih",
+   "hook": "Global org of ~175 across Kafka, NiFi, Flink, observability, security.",
+   "tier": "A",
+   "workup": true,
+   "alias": "Client B (Sr Director, ex-Cloudera)",
+   "demand90": 115
+  },
+  {
+   "name": "Tracy Wong",
+   "last": "Senior Director of Product and BU lead, FloQast (6 yrs)",
+   "level": "DIRECTOR",
+   "func": "PRODUCT",
+   "wants": "Remote VP of Product, Head of Product or Senior Director, mission-driven B2B SaaS",
+   "where": "Remote",
+   "posted": "2026-11-10",
+   "url": "https://www.linkedin.com/posts/tracy-wong-46022836_im-looking-for-my-next-product-leadership-activity-7525963491707559936-HVdO",
+   "hook": "Grew Director to Sr Director and BU lead in accounting software.",
+   "tier": "A",
+   "workup": true,
+   "alias": "Client C (product leader, ex-FloQast)",
+   "demand90": 63
+  },
+  {
+   "name": "Vinny DeGenova",
+   "last": "Head of ML, Agentic Shopping, Shopify",
+   "level": "DIRECTOR",
+   "func": "AI_ML",
+   "wants": "Engineering / applied AI leadership",
+   "where": "Philadelphia area or remote",
+   "posted": "2026-10-19",
+   "url": "https://www.linkedin.com/posts/vdegenova_engineeringleadership-agenticai-appliedai-activity-7518019327946817536-LEea",
+   "hook": "Led software + ML engineers building Shopify's Shop Agent.",
+   "tier": "A",
+   "alias": "Lead 4",
+   "demand90": 150
+  },
+  {
+   "name": "Jason Ayson",
+   "last": "Senior Director, Infrastructure and Platform Engineering",
+   "level": "DIRECTOR",
+   "func": "PLATFORM",
+   "wants": "Full-time VP or Director of infrastructure / platform",
+   "where": "Not in snippet",
+   "posted": "2026-11-13",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527118344169291776",
+   "hook": "Role eliminated in restructure; says exactly which titles he wants.",
+   "tier": "A",
+   "alias": "Lead 5",
+   "demand90": 92
+  },
+  {
+   "name": "Tony Bartolucci",
+   "last": "VP of Engineering (ex-Comcast, DreamVu)",
+   "level": "VP",
+   "func": "ENGINEERING",
+   "wants": "VP or Head of Engineering: software, cloud, data platforms",
+   "where": "US remote or Philadelphia hybrid",
+   "posted": "2026-11-17",
+   "url": "https://www.linkedin.com/posts/tonybartolucci_opentowork-engineeringleadership-activity-7528585750498435072-5bjC",
+   "hook": "Founded a 28-person team across US/India/UK; cut incident time 40%.",
+   "tier": "A",
+   "alias": "Lead 6",
+   "demand90": 101
+  },
+  {
+   "name": "Mike Stancliffe",
+   "last": "Senior Director of Engineering, Homecare Homebase",
+   "level": "DIRECTOR",
+   "func": "ENGINEERING",
+   "wants": "VP, Sr Director or Director of Engineering",
+   "where": "NW Arkansas hybrid or remote",
+   "posted": "2026-11-10",
+   "url": "https://www.linkedin.com/posts/mikestancliffe_after-leading-3-engineering-teams-at-homecare-activity-7525942713553281024-EOtz",
+   "hook": "Healthcare SaaS, 3 teams, mobile + platform.",
+   "tier": "A",
+   "alias": "Lead 7",
+   "demand90": 116
+  },
+  {
+   "name": "Josh Holmes",
+   "last": "Co-founder & CTO, Aon Intelligence; 19 yrs Microsoft",
+   "level": "C_LEVEL",
+   "func": "AI_ML",
+   "wants": "Director of Engineering leading a team that builds production AI",
+   "where": "Greater Seattle hybrid or remote",
+   "posted": "2026-11-03",
+   "url": "https://www.linkedin.com/posts/holmesjosh_opentowork-engineeringleadership-ai-activity-7523423166451548160-pXII",
+   "hook": "Shipped an AI medical scribe to 140 users; wants a hands-on team, not a big org chart.",
+   "tier": "A",
+   "alias": "Lead 8",
+   "demand90": 11
+  },
+  {
+   "name": "Tim Bracken",
+   "last": "Sr. Director, AI & Innovation, Privia Health",
+   "level": "DIRECTOR",
+   "func": "AI_ML",
+   "wants": "Director, Sr Director or VP in healthcare AI",
+   "where": "Not in post excerpt",
+   "posted": "2026-10-03",
+   "url": "https://www.linkedin.com/posts/tim-j-bracken_opentowork-healthcareai-digitalhealth-activity-7512137580591648768-7k_F",
+   "hook": "Built an enterprise AI governance model; Geisinger, UiPath background.",
+   "tier": "A",
+   "alias": "Lead 9",
+   "demand90": 150
+  },
+  {
+   "name": "Joel Weiss",
+   "last": "VP, Data and AI, Macquarie",
+   "level": "VP",
+   "func": "DATA",
+   "wants": "Next data / AI governance role",
+   "where": "New York",
+   "posted": "2026-10-28",
+   "url": "https://www.linkedin.com/posts/joel-weiss-69095211_opentowork-datagovernance-aigovernance-activity-7521286280832344064-LhUL",
+   "hook": "Stood up a regional data governance function. Note: bank VP titles often sit below tech VP scope.",
+   "tier": "A",
+   "alias": "Lead 10",
+   "demand90": 26
+  },
+  {
+   "name": "Martin Uria",
+   "last": "SVP, Software Engineering, Publicis Media",
+   "level": "VP",
+   "func": "DATA",
+   "wants": "Software engineering leadership",
+   "where": "Not in post",
+   "posted": "2026-11-12",
+   "url": "https://www.linkedin.com/posts/martin-uria_opentowork-networking-jobsearch-activity-7526704044401393664-NHfX",
+   "hook": "8 yrs running the data platform behind Publicis PeopleCloud. Post names no target role yet.",
+   "tier": "A",
+   "alias": "Lead 11",
+   "demand90": 26
+  },
+  {
+   "name": "Kristopher Rucker",
+   "last": "VP of Software Development",
+   "level": "VP",
+   "func": "ENGINEERING",
+   "wants": "Full-time executive engineering role",
+   "where": "Remote or hybrid",
+   "posted": "2026-11-03",
+   "url": "https://www.linkedin.com/posts/kristopher-d-rucker_opentowork-engineeringleadership-vpofengineering-activity-7523423211905155075-DRIP",
+   "hook": "100+ person orgs; generic post with no company or target named.",
+   "tier": "A",
+   "alias": "Lead 12",
+   "demand90": 101
+  },
+  {
+   "name": "Yuri Bernstein",
+   "last": "Head of Infrastructure & AI Platform, Supio",
+   "level": "DIRECTOR",
+   "func": "PLATFORM",
+   "wants": "Infra / SRE leadership",
+   "where": "Not in post",
+   "posted": "2026-11-11",
+   "url": "https://www.linkedin.com/posts/yuribernstein_a-bittersweet-moment-for-me-today-as-my-role-activity-7526186808624300032-rclC",
+   "hook": "Built the function in 10 months; agentic SRE.",
+   "tier": "A",
+   "alias": "Lead 13",
+   "demand90": 92
+  },
+  {
+   "name": "Jessica Kirkham",
+   "last": "Product Director, Charles Schwab (6.5 yrs)",
+   "level": "DIRECTOR",
+   "func": "PRODUCT",
+   "wants": "Product leadership, transformation",
+   "where": "Not in post",
+   "posted": "2026-11-16",
+   "url": "https://www.linkedin.com/posts/jessica-kirkham_unfortunately-i-was-impacted-by-a-restructuring-activity-7528230888053137408-64hQ",
+   "hook": "Platform modernization and legacy retirement across operations, retail, data.",
+   "tier": "A",
+   "alias": "Lead 14",
+   "demand90": 63
+  },
+  {
+   "name": "Rob Lajeunesse",
+   "last": "Customer operations and global product leader, Angi",
+   "level": "DIRECTOR",
+   "func": "PRODUCT",
+   "wants": "Product or strategy leadership",
+   "where": "Remote or Austin",
+   "posted": "2026-11-10",
+   "url": "https://www.linkedin.com/posts/rob-lajeunesse_after-almost-five-years-at-angi-my-role-activity-7525929450740363264-6aDT",
+   "hook": "Ops + product mix; ex-Deloitte.",
+   "tier": "B",
+   "alias": "Lead 15",
+   "demand90": 63
+  },
+  {
+   "name": "Brian Hansen",
+   "last": "Director of Product Management, YouScience",
+   "level": "DIRECTOR",
+   "func": "PRODUCT",
+   "wants": "Product leadership (edtech)",
+   "where": "Utah (from post)",
+   "posted": "2026-11-02",
+   "url": "https://www.linkedin.com/posts/hansenbrian_opentowork-productmanagement-edtech-activity-7523018532280954880-ffYy",
+   "hook": "Merged three acquired products into one platform.",
+   "tier": "B",
+   "alias": "Lead 16",
+   "demand90": 63
+  },
+  {
+   "name": "Austin Hughes",
+   "last": "Engineering leader across core suites, Salesloft",
+   "level": "DIRECTOR",
+   "func": "ENGINEERING",
+   "wants": "Director of Engineering, Sr EM or Staff Engineer",
+   "where": "Not in post",
+   "posted": "2026-11-16",
+   "url": "https://www.linkedin.com/posts/austin-hughes-35393877_after-three-incredible-years-at-salesloft-activity-7528099821774073856-rjhC",
+   "hook": "Open to a step down to Staff IC: a CDO would first agree one target level.",
+   "tier": "B",
+   "alias": "Lead 17",
+   "demand90": 116
+  },
+  {
+   "name": "Scott Latsa",
+   "last": "Engineering leader, Alivia (AI payment integrity)",
+   "level": "DIRECTOR",
+   "func": "AI_ML",
+   "wants": "Engineering leadership",
+   "where": "Not in snippet",
+   "posted": "2026-11-19",
+   "url": "https://www.linkedin.com/posts/scottlatsa_my-position-at-alivia-was-eliminated-and-activity-7529280208387096578-NKxt",
+   "hook": "Built A360, live for Arizona Medicaid. Post page did not load; snippet only.",
+   "tier": "B",
+   "alias": "Lead 18",
+   "demand90": 150
+  },
+  {
+   "name": "Alexander Weisman",
+   "last": "Enterprise analytics and strategy leader",
+   "level": "DIRECTOR",
+   "func": "DATA",
+   "wants": "Lead in analytics",
+   "where": "Not in snippet",
+   "posted": "2026-11-14",
+   "url": "https://www.linkedin.com/posts/alexander-weisman-0a9410a0_analytics-dataanalytics-leadership-activity-7527169593837137920-9N5M",
+   "hook": "Analytics & BI subfunction. Post page did not load; snippet only.",
+   "tier": "B",
+   "alias": "Lead 19",
+   "demand90": 115
+  },
+  {
+   "name": "Steve Caprara",
+   "last": "Sr. Director, Platform (per headline)",
+   "level": "DIRECTOR",
+   "func": "PLATFORM",
+   "wants": "Engineering, Platform or Quality Engineering leadership",
+   "where": "Not in post",
+   "posted": "2026-11-09",
+   "url": "https://www.linkedin.com/posts/scaprara_opentowork-engineeringleadership-platformengineering-activity-7525629249169436672-mF3w",
+   "hook": "Three different directions in one post: a CDO would narrow this first.",
+   "tier": "B",
+   "alias": "Lead 20",
+   "demand90": 92
+  }
+ ]
+}

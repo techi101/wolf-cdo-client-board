@@ -1,0 +1,94 @@
+{
+  "name": "Tracy Wong",
+  "location": "Glendale, California, United States",
+  "headline": "Product Leader | VP of Product / Head of Product, B2B SaaS | Scaled product strategy and operations at FloQast through major ARR growth | Open to remote roles",
+  "total_experience": "22 years",
+  "employers": [
+    {
+      "company": "FloQast",
+      "domain": "floqast.com",
+      "title": "Senior Director of Product Management",
+      "from": "2022-08",
+      "to": "present (looking, per Nov 2026 post)",
+      "note": "Grew from Director (2020) to Senior Director and business unit lead for accounting close software (post); no bullets in profile."
+    },
+    {
+      "company": "Scorpion",
+      "domain": "scorpion.co",
+      "title": "Vice President of Product",
+      "from": "2019-03",
+      "to": "2020-02",
+      "note": "VP of Product for 11 months after Senior Director (2017 to 2019) at a digital marketing company for local businesses; no detail."
+    },
+    {
+      "company": "YP, The Real Yellow Pages",
+      "domain": "yp.com",
+      "title": "Director of Product Management, Digital Presence",
+      "from": "2016-03",
+      "to": "2017-08",
+      "note": "Owned a new digital product: business case, pricing, packaging; piloted an internal sales tool."
+    },
+    {
+      "company": "Connectivity",
+      "domain": null,
+      "title": "Director of Product Management",
+      "from": "2014-12",
+      "to": "2016-03",
+      "note": "Owned the Customer Insights platform for reputation and customer marketing; roadmap and releases."
+    },
+    {
+      "company": "OpenX",
+      "domain": "openx.com",
+      "title": "Sr. Product Manager",
+      "from": "2014-02",
+      "to": "2014-12",
+      "note": "Launched a consolidated company-wide internal reporting platform."
+    }
+  ],
+  "resume": {
+    "function": "Product",
+    "subfunction": "Core product",
+    "use_cases": [
+      {
+        "problem": "FloQast's accounting customers needed a faster month-end close.",
+        "did": "Led product for a business unit of FloQast's close software as Senior Director and BU lead (scope and numbers not stated)."
+      },
+      {
+        "problem": "FloQast needed product strategy and operations that could keep up with fast ARR growth.",
+        "did": "Scaled product strategy and operations through that growth (headline; growth number not stated)."
+      },
+      {
+        "problem": "Scorpion needed a product leader for its local-business marketing software.",
+        "did": "Ran product as VP for 11 months, after a Senior Director role (ended Feb 2020)."
+      }
+    ],
+    "who_for": "Outside customers: accounting and finance teams that buy FloQast. Number of customers, PMs and BU revenue not stated.",
+    "level": "Senior Director",
+    "level_evidence": "Title only: Senior Director and BU lead. No count of PMs or managers of PMs anywhere (null). Held a VP title at Scorpion (700-800 people) for 11 months; its scope is not described.",
+    "industry": "Accounting and finance software (B2B SaaS); earlier digital marketing and ad tech.",
+    "size_stage": "Mid, fast-growing: FloQast 700-800 employees, about $100M-$150M revenue, $302.9M raised.",
+    "recent": "FloQast (2020 to now) counts fully. Scorpion VP ended Feb 2020, just under 7 years ago, so it still counts. YP, Connectivity, OpenX and ReachLocal ended more than 7 years ago and count for less."
+  },
+  "title_vs_scope": "Cannot be checked yet: no team size for the Senior Director or VP roles, so the VP ask rests on the title alone.",
+  "wise_wolf": "Count her people before chasing VP titles: a Senior Director with no stated PM count must be proven at that size, so get the number of PMs and managers she led on the first call.",
+  "target_roles": [
+    "Senior Director of Product Management, B2B SaaS (finance or accounting software)",
+    "Head of Product at a 200 to 800 person B2B SaaS company",
+    "VP of Product at a small mission-driven B2B SaaS company (under about 300 people)"
+  ],
+  "avoid_roles": [
+    "VP of Product at a large company with 15+ PMs including managers: a level jump not yet shown (trap 4)",
+    "Director of Product Operations or internal reporting roles: shares her 'operations' and reporting words but is a different job and her reporting work ended in 2014 (trap 1 and trap 5)"
+  ],
+  "pitch": "Tracy is the Senior Director of Product and business unit lead at FloQast, the accounting close software company of about 750 people, where she grew from Director over six years of fast growth. She owns a customer-facing B2B product line today and has run product as a VP before. She wants remote, mission-driven B2B SaaS.",
+  "risks": [
+    "Level jump to VP with no team size shown",
+    "Remote-only narrows the pool",
+    "Her stated FloQast use case has no numbers yet (ARR, customers, PMs)"
+  ],
+  "kickoff_questions": [
+    "How many PMs, and how many managers of PMs, report to you at FloQast? Did Design or Product Ops report to you?",
+    "What does your business unit sell, to how many customers, and what ARR growth can we state?",
+    "What does mission-driven mean to you: which buyers or industries are in and out?"
+  ]
+}

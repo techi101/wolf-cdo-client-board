@@ -1,0 +1,90 @@
+{
+ "name": "Steve Caprara",
+ "location": "Phoenix, Arizona, US",
+ "headline": "Sr. Director, Platform Engineering at Plexus Worldwide",
+ "total_experience": "28 years 5 months",
+ "employers": [
+  {
+   "company": "Plexus Worldwide",
+   "domain": "plexusworldwide.com",
+   "title": "Sr. Director, Platform Engineering",
+   "from": "2024-02",
+   "to": "present",
+   "note": "Current; no duties listed."
+  },
+  {
+   "company": "Plexus Worldwide",
+   "domain": "plexusworldwide.com",
+   "title": "Director QA",
+   "from": "2021-06",
+   "to": "2024-03",
+   "note": "No duties listed."
+  },
+  {
+   "company": "CSAA Insurance Group",
+   "domain": "csaa.com",
+   "title": "QA Automation Architect",
+   "from": "2017-05",
+   "to": "2021-06",
+   "note": "Built and maintained the regression automation framework for the Policy Administration System; interviewed and onboarded QA and automation engineers."
+  },
+  {
+   "company": "Nextiva",
+   "domain": "nextiva.com",
+   "title": "Software Development Engineer in Test",
+   "from": "2015-03",
+   "to": "2017-05",
+   "note": "Java and Selenium automated tests for middleware, web services and customer-facing site."
+  },
+  {
+   "company": "JDA Software",
+   "domain": "blueyonder.com",
+   "title": "Senior Technical Software Analyst",
+   "from": "2013-06",
+   "to": "2015-02",
+   "note": "Customer escalation and troubleshooting across software stacks."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Platform engineering",
+  "use_cases": [
+   {
+    "problem": "CSAA's Policy Administration System needed stable releases and regression coverage.",
+    "did": "Built and ran the regression automation framework (features, regression, integration), reported coverage to management, and hired QA engineers."
+   },
+   {
+    "problem": "Not stated for Plexus.",
+    "did": "Led QA as Director (2021 to 2024), then platform engineering as Senior Director (2024 to now); no detail in profile."
+   }
+  ],
+  "who_for": "Inside customers: engineering and product teams who rely on test frameworks and, at Plexus, the platform. Team size and number of teams served not stated (null).",
+  "level": "Director",
+  "level_evidence": "Titles are Director then Senior Director at a 4,000 to 5,000 person company, but no headcount or scope is listed (null), and until 2021 he was an individual contributor (architect). Treat as Director by title only until he gives numbers.",
+  "industry": "Wellness products sold by direct sales (e-commerce); earlier insurance and business communications software",
+  "size_stage": "Plexus mid-size, 4,000 to 5,000 employees, mature (founded 2006). CSAA mid-size, 2,000 to 3,000, mature.",
+  "recent": "Plexus (2021 to now) and CSAA (ended 2021) count fully. Nextiva and JDA ended 2015 to 2017, more than 7 years ago, so they count for less."
+ },
+ "title_vs_scope": "Senior Director title with no stated team, three years after an individual contributor role; scope must be confirmed.",
+ "wise_wolf": "His post names three directions; narrow to one, and quality engineering leadership is the only one his profile proves.",
+ "target_roles": [
+  "Director of Quality Engineering",
+  "Senior Director, Quality Engineering and Test Automation",
+  "Director of Platform Engineering (only once he confirms what Plexus platform scope covers)"
+ ],
+ "avoid_roles": [
+  "Director of SRE or Reliability: trap 1, matching words 'platform'; nothing shows on-call or incident ownership",
+  "VP of Engineering for product teams: trap 4, level jump and a different subfunction"
+ ],
+ "pitch": "Steve has led quality engineering at Plexus Worldwide since 2021 and now runs its platform engineering as Senior Director. Before that he built the regression automation framework for CSAA Insurance's policy administration system, so he knows how to make releases safe at a mid-size company.",
+ "risks": [
+  "Three directions in one post (engineering, platform, quality).",
+  "No team size or scope for either Plexus role.",
+  "Fast rise from individual contributor (2021) to Senior Director may be questioned."
+ ],
+ "kickoff_questions": [
+  "What does Platform Engineering at Plexus own, and how many people and managers report to you?",
+  "How large was the QA team when you were Director QA, and what did you change?",
+  "Engineering, platform or quality: which one do we search first? Phoenix onsite or remote?"
+ ]
+}

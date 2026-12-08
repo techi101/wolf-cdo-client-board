@@ -1,0 +1,94 @@
+{
+ "name": "Yuri Bernstein",
+ "location": "Greater Seattle Area, US",
+ "headline": "Head of Infrastructure & AI Platform | Platform Engineering · Production AI Agents · Reliability at Scale",
+ "total_experience": "17 years 2 months (profile; About says 18 years)",
+ "employers": [
+  {
+   "company": "Supio",
+   "domain": "supio.com",
+   "title": "Head of DevOps & Infrastructure",
+   "from": "2026-01",
+   "to": "2026-11",
+   "note": "Built the infrastructure, DevOps and production AI operations function and a five-person team reporting to the CEO; built a multi-agent SRE platform; took SOC 2 Type II controls from 47% to 100%; led AI cost governance."
+  },
+  {
+   "company": "Koreflow",
+   "domain": "koreflow.com",
+   "title": "Co-Founder & CTO",
+   "from": "2025-01",
+   "to": "2026-01",
+   "note": "Built a runtime governance system for AI agents: policy enforcement, evaluation hooks, cost controls, usage attribution."
+  },
+  {
+   "company": "Medallia",
+   "domain": "medallia.com",
+   "title": "Senior Staff Software Engineer, SRE",
+   "from": "2024-07",
+   "to": "2026-01",
+   "note": "Built Certmon and Mela to manage 400+ SSL certificates across 14,000 domains; certificate incidents fell from more than one a week to zero."
+  },
+  {
+   "company": "Medallia",
+   "domain": "medallia.com",
+   "title": "Engineering Manager, SRE & Infrastructure",
+   "from": "2021-05",
+   "to": "2024-07",
+   "note": "Owned infrastructure and a $1M+ cloud budget for a product line with 25 to 30% of company revenue; grew the team from 3 to 12 engineers across three regions; led EC2 to Kubernetes and private cloud moves."
+  },
+  {
+   "company": "Medallia",
+   "domain": "medallia.com",
+   "title": "DevOps Manager",
+   "from": "2018-10",
+   "to": "2021-05",
+   "note": "Built the DevOps team from scratch for Medallia Digital; made releases self-service with infrastructure as code."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Reliability & ops",
+  "use_cases": [
+   {
+    "problem": "A fast-growing Series B AI company had no infrastructure function, no on-call and slow incident root cause.",
+    "did": "Built the function and a five-person team, and a multi-agent SRE platform that runs incidents from Slack end to end and reviews daily releases for production risk; SOC 2 controls went from 47% to 100%."
+   },
+   {
+    "problem": "AI model spend was not tied to customers, so some contracts lost money.",
+    "did": "Led company-wide AI cost governance, attributing every model call to a customer, feature and case type, and worked with Finance on cost-to-serve pricing that made those contracts profitable."
+   },
+   {
+    "problem": "A Medallia product line with 25 to 30% of revenue was not reliable enough for enterprise customers like Walmart, Apple and Meta.",
+    "did": "Rebuilt infrastructure, added observability, moved EC2 to Kubernetes, and grew the SRE team from 3 to 12."
+   }
+  ],
+  "who_for": "Inside teams: at Supio the SRE platform was adopted company-wide (Engineering, Product, Finance, Customer Success, Support) at a 100 to 150 person company. At Medallia the work kept an outside-customer product line (25 to 30% of revenue) running for large enterprise clients.",
+  "level": "Manager",
+  "level_evidence": "Leads 5 at Supio; peak 12 engineers at Medallia (upper Manager, edge of Senior Manager; he grew some engineers into tech leads and EMs, but whether EMs reported to him is not stated). The 'Head of' title at a 100 to 150 person startup is the material's own example of a Manager in scope. The lead file's Director tag overstates it.",
+  "industry": "Legal tech AI (Supio); customer experience SaaS (Medallia)",
+  "size_stage": "Supio small, 100 to 150 employees, fast-growing Series B ($91M raised, +60% YoY). Medallia large, mature (employee count not in profile). Koreflow a young startup, 1 to 10.",
+  "recent": "Everything since 2018 (Medallia, Koreflow, Supio) counts fully. Earlier work in finance, broadcast, healthcare and intelligence is only mentioned in the About and is older."
+ },
+ "title_vs_scope": "'Head of Infrastructure' at a 100 to 150 person startup leading 5 people is a Manager in scope, not a Director.",
+ "wise_wolf": "Agree one track first: SRE manager at his true size (5 to 12 people) or Staff level hands-on, and do not let the 'Head of' title pull the search to Director.",
+ "target_roles": [
+  "Engineering Manager, SRE and Infrastructure",
+  "Senior Engineering Manager, Reliability Engineering",
+  "Head of Infrastructure at a Series A or B AI startup (team under 10)"
+ ],
+ "avoid_roles": [
+  "Director or VP of Infrastructure at a large company leading managers: trap 2 and 4, matching titles and a level jump",
+  "ML platform roles that train and serve models (AI and ML, ML platform): trap 1, matching words 'AI Platform'; he runs AI in production ops and cost control, not model training"
+ ],
+ "pitch": "Yuri keeps production AI software running and cheap to run. Until November 2026 he built the infrastructure function at Supio, a Series B legal AI company, with a five-person team and an agent-based SRE platform used across the company, and before that grew Medallia's SRE team from 3 to 12 for a product line with a quarter of company revenue.",
+ "risks": [
+  "Level: 'Head of' title and lead tag say Director; counted scope is Manager.",
+  "Short recent tenures: 10 months at Supio, 1 year at Koreflow.",
+  "Location preference not stated (Seattle area)."
+ ],
+ "kickoff_questions": [
+  "At your peak at Medallia, how many people reported to you, and did any managers report to you?",
+  "Do you want to lead a team or go back to Staff or Principal hands-on work? Pick one for the search.",
+  "Seattle onsite, hybrid or remote only?"
+ ]
+}

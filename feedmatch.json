@@ -1,0 +1,2093 @@
+{
+ "Tim McCune": {
+  "level": "DIRECTOR",
+  "func": "PLATFORM",
+  "n60": 63,
+  "median_days": 7,
+  "top": [
+   {
+    "company": "Veeam Software",
+    "n": 4,
+    "roles": [
+     "Sr. Director, DevOps"
+    ]
+   },
+   {
+    "company": "Credit Acceptance",
+    "n": 4,
+    "roles": [
+     "Director of Software Engineering, Platform Services"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 3,
+    "roles": [
+     "Director, Platform Software Engineering",
+     "Senior Director, Core Infrastructure Engineering"
+    ]
+   },
+   {
+    "company": "Signet Jewelers",
+    "n": 3,
+    "roles": [
+     "Senior Director Platform Engineering",
+     "Senior Director, Platform Engineering (Hybrid)"
+    ]
+   },
+   {
+    "company": "MDaudit",
+    "n": 2,
+    "roles": [
+     "Director, Cloud Infrastructure and Platform Engineering"
+    ]
+   },
+   {
+    "company": "Aerospike",
+    "n": 2,
+    "roles": [
+     "Director of Developer Infrastructure",
+     "Director of Engineering, Cloud Product Engineering"
+    ]
+   },
+   {
+    "company": "PwC",
+    "n": 2,
+    "roles": [
+     "Engineering Director, Google Cloud"
+    ]
+   },
+   {
+    "company": "Trase Systems",
+    "n": 2,
+    "roles": [
+     "Director, Production and Infrastructure Engineering"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-04",
+    "days": "3"
+   },
+   {
+    "role": "Site Reliability Director",
+    "company": "Market Street Talent, Inc.",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Director, AIOps - Applications & Infrastructure",
+    "company": "USAA",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Director of Engineering - Platform & Integrations",
+    "company": "ZenBusiness",
+    "date": "2026-12-04",
+    "days": "2"
+   },
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-02",
+    "days": "1"
+   },
+   {
+    "role": "Senior Director, Platform Software Engineering",
+    "company": "Oracle",
+    "date": "2026-12-01",
+    "days": "20"
+   }
+  ]
+ },
+ "Gunnar Tapper": {
+  "level": "DIRECTOR",
+  "func": "ENGINEERING",
+  "n60": 81,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Lightspeed Commerce",
+    "n": 4,
+    "roles": [
+     "Senior Director, Agentic Engineering"
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "n": 3,
+    "roles": [
+     "Director of Software Engineering - DPR Portfolio Lead",
+     "Director of Software Engineering [Multiple Positions Available]"
+    ]
+   },
+   {
+    "company": "Coupang",
+    "n": 3,
+    "roles": [
+     "Director of Backend Engineering",
+     "Director, Back-end Engineering"
+    ]
+   },
+   {
+    "company": "Meta",
+    "n": 3,
+    "roles": [
+     "Director Software Engineering - Central Integrity",
+     "Director, Technical Program Management - Ads Infra Foundations"
+    ]
+   },
+   {
+    "company": "Elastic",
+    "n": 3,
+    "roles": [
+     "Director of Software Engineering",
+     "Director of Software Engineering - Distributed Systems, Serverless - Elasticsearch"
+    ]
+   },
+   {
+    "company": "Nubank",
+    "n": 2,
+    "roles": [
+     "Global Engineering Director - US"
+    ]
+   },
+   {
+    "company": "The Depository Trust & Clearing Corporation (DTCC)",
+    "n": 2,
+    "roles": [
+     "Software Engineering Executive Director"
+    ]
+   },
+   {
+    "company": "OneStream Software",
+    "n": 2,
+    "roles": [
+     "Director, Software Engineering",
+     "Senior Director, Software and Quality Engineering"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Software Engineering Executive Director",
+    "company": "DTCC",
+    "date": "2026-12-07",
+    "days": "5"
+   },
+   {
+    "role": "Director, Digital Customer Experience Technologies",
+    "company": "Prologis",
+    "date": "2026-12-07",
+    "days": "33"
+   },
+   {
+    "role": "Director of Engineering - Global, Remote",
+    "company": "TJM Labs",
+    "date": "2026-12-07",
+    "days": "33"
+   },
+   {
+    "role": "Sr. Director, Engineering, DSPM",
+    "company": "Netskope",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Executive Director, Semantic and Knowledge Engineering",
+    "company": "Novartis",
+    "date": "2026-12-04",
+    "days": "78"
+   },
+   {
+    "role": "Senior Director, Enterprise Engineering Solutions (EES)",
+    "company": "CareSource",
+    "date": "2026-12-03",
+    "days": "1"
+   }
+  ]
+ },
+ "Tracy Wong": {
+  "level": "DIRECTOR",
+  "func": "PRODUCT",
+  "n60": 53,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Snap Inc.",
+    "n": 4,
+    "roles": [
+     "Director, Software Engineering, Product Eng"
+    ]
+   },
+   {
+    "company": "ServiceNow",
+    "n": 3,
+    "roles": [
+     "Director of Regional Product Management"
+    ]
+   },
+   {
+    "company": "Teradata",
+    "n": 3,
+    "roles": [
+     "Senior Director Product Management, Agents and Tera",
+     "Senior Director Product Management, Product Led Growth"
+    ]
+   },
+   {
+    "company": "Connect America",
+    "n": 2,
+    "roles": [
+     "Director of Product Management"
+    ]
+   },
+   {
+    "company": "Motive",
+    "n": 2,
+    "roles": [
+     "Director of Product, Safety",
+     "Director, Product Management"
+    ]
+   },
+   {
+    "company": "Air",
+    "n": 2,
+    "roles": [
+     "Director of Product, Mission Solutions"
+    ]
+   },
+   {
+    "company": "Conduent",
+    "n": 2,
+    "roles": [
+     "Director, Business Product Management"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 2,
+    "roles": [
+     "Director, Product Management - OCI Application Management",
+     "Senior Director, Product Management"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Director, Product Management - Splunk Observability",
+    "company": "Cisco",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Director, Product Strategy",
+    "company": "BNY",
+    "date": "2026-12-04",
+    "days": "29"
+   },
+   {
+    "role": "Director of Product Management",
+    "company": "Connect America",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director of Product, Safety",
+    "company": "Motive",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director, Wealth Product Strategy",
+    "company": "Orion",
+    "date": "2026-12-04",
+    "days": "21"
+   },
+   {
+    "role": "Director of Regional Product Management",
+    "company": "ServiceNow",
+    "date": "2026-12-04",
+    "days": "7"
+   }
+  ]
+ },
+ "Vinny DeGenova": {
+  "level": "MANAGER",
+  "func": "AI_ML",
+  "n60": 37,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Lenovo",
+    "n": 2,
+    "roles": [
+     "AI Product Manager",
+     "Senior Technical Program Manager - AI Solution Delivery"
+    ]
+   },
+   {
+    "company": "OpenLoop",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager, AI Platform"
+    ]
+   },
+   {
+    "company": "Smart Energy Water",
+    "n": 1,
+    "roles": [
+     "Vertical AI Platform - Data Engineering Architect"
+    ]
+   },
+   {
+    "company": "Red Ventures",
+    "n": 1,
+    "roles": [
+     "Group AI Product Manager | Agentic Delivery"
+    ]
+   },
+   {
+    "company": "Vertexinc Referrals",
+    "n": 1,
+    "roles": [
+     "Principal Product Manager - AI Solutions"
+    ]
+   },
+   {
+    "company": "AMZN",
+    "n": 1,
+    "roles": [
+     "Sr. Technical Program Manager - Server Hardware Engineering, Edge & AI/ML Accelerator Team"
+    ]
+   },
+   {
+    "company": "Able",
+    "n": 1,
+    "roles": [
+     "Principal Product Strategist, AI Engagement Leader"
+    ]
+   },
+   {
+    "company": "Addepar",
+    "n": 1,
+    "roles": [
+     "Staff AI Security Engineer"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Technical Program Manager - AI Solution Delivery",
+    "company": "Lenovo",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Vertical AI Platform - Data Engineering Architect",
+    "company": "Smart Energy Water",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Group AI Product Manager | Agentic Delivery",
+    "company": "Red Ventures",
+    "date": "2026-12-02",
+    "days": "8"
+   },
+   {
+    "role": "Principal Product Manager - AI Solutions",
+    "company": "Vertexinc Referrals",
+    "date": "2026-12-02",
+    "days": "8"
+   },
+   {
+    "role": "Sr. Technical Program Manager - Server Hardware Engineering, Edge & AI/ML Accelerator Team",
+    "company": "AMZN",
+    "date": "2026-11-30",
+    "days": "6"
+   },
+   {
+    "role": "Principal Product Strategist, AI Engagement Leader",
+    "company": "Able",
+    "date": "2026-11-30",
+    "days": "10"
+   }
+  ]
+ },
+ "Jason Ayson": {
+  "level": "DIRECTOR",
+  "func": "PLATFORM",
+  "n60": 63,
+  "median_days": 7,
+  "top": [
+   {
+    "company": "Veeam Software",
+    "n": 4,
+    "roles": [
+     "Sr. Director, DevOps"
+    ]
+   },
+   {
+    "company": "Credit Acceptance",
+    "n": 4,
+    "roles": [
+     "Director of Software Engineering, Platform Services"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 3,
+    "roles": [
+     "Director, Platform Software Engineering",
+     "Senior Director, Core Infrastructure Engineering"
+    ]
+   },
+   {
+    "company": "Signet Jewelers",
+    "n": 3,
+    "roles": [
+     "Senior Director Platform Engineering",
+     "Senior Director, Platform Engineering (Hybrid)"
+    ]
+   },
+   {
+    "company": "MDaudit",
+    "n": 2,
+    "roles": [
+     "Director, Cloud Infrastructure and Platform Engineering"
+    ]
+   },
+   {
+    "company": "Aerospike",
+    "n": 2,
+    "roles": [
+     "Director of Developer Infrastructure",
+     "Director of Engineering, Cloud Product Engineering"
+    ]
+   },
+   {
+    "company": "PwC",
+    "n": 2,
+    "roles": [
+     "Engineering Director, Google Cloud"
+    ]
+   },
+   {
+    "company": "Trase Systems",
+    "n": 2,
+    "roles": [
+     "Director, Production and Infrastructure Engineering"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-04",
+    "days": "3"
+   },
+   {
+    "role": "Site Reliability Director",
+    "company": "Market Street Talent, Inc.",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Director, AIOps - Applications & Infrastructure",
+    "company": "USAA",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Director of Engineering - Platform & Integrations",
+    "company": "ZenBusiness",
+    "date": "2026-12-04",
+    "days": "2"
+   },
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-02",
+    "days": "1"
+   },
+   {
+    "role": "Senior Director, Platform Software Engineering",
+    "company": "Oracle",
+    "date": "2026-12-01",
+    "days": "20"
+   }
+  ]
+ },
+ "Tony Bartolucci": {
+  "level": "MANAGER",
+  "func": "PLATFORM",
+  "n60": 24,
+  "median_days": 9,
+  "top": [
+   {
+    "company": "Oracle",
+    "n": 4,
+    "roles": [
+     "Senior Manager, Core Infrastructure Engineering",
+     "Senior Manager, Platform Software Engineering"
+    ]
+   },
+   {
+    "company": "LinkedIn",
+    "n": 2,
+    "roles": [
+     "Senior Software Engineering Manager - Systems and Infrastructure"
+    ]
+   },
+   {
+    "company": "Netflix",
+    "n": 2,
+    "roles": [
+     "Engineering Manager - Asset Personalization Platform"
+    ]
+   },
+   {
+    "company": "Roblox",
+    "n": 1,
+    "roles": [
+     "Engineering Manager (Reliability Engineering)"
+    ]
+   },
+   {
+    "company": "NVIDIA",
+    "n": 1,
+    "roles": [
+     "Engineering Manager, Reliability Engineering Flywheel - EDA Infrastructure"
+    ]
+   },
+   {
+    "company": "Shippo",
+    "n": 1,
+    "roles": [
+     "Site Reliability Engineering Manager"
+    ]
+   },
+   {
+    "company": "Rippling",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager, Platform"
+    ]
+   },
+   {
+    "company": "Snowflake",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager - Control Plane & Regulatory and Sovereign Cloud"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Software Engineering Manager - Systems and Infrastructure",
+    "company": "LinkedIn",
+    "date": "2026-12-08",
+    "days": "12"
+   },
+   {
+    "role": "Engineering Manager (Reliability Engineering)",
+    "company": "Roblox",
+    "date": "2026-12-05",
+    "days": "10"
+   },
+   {
+    "role": "Engineering Manager, Reliability Engineering Flywheel - EDA Infrastructure",
+    "company": "NVIDIA",
+    "date": "2026-12-02",
+    "days": "6"
+   },
+   {
+    "role": "Senior Manager, Core Infrastructure Engineering",
+    "company": "Oracle",
+    "date": "2026-12-01",
+    "days": "13"
+   },
+   {
+    "role": "Site Reliability Engineering Manager",
+    "company": "Shippo",
+    "date": "2026-12-01",
+    "days": "5"
+   },
+   {
+    "role": "Senior Manager, Platform Software Engineering",
+    "company": "Oracle",
+    "date": "2026-11-26",
+    "days": "6"
+   }
+  ]
+ },
+ "Mike Stancliffe": {
+  "level": "MANAGER",
+  "func": "ENGINEERING",
+  "n60": 58,
+  "median_days": 9,
+  "top": [
+   {
+    "company": "Microsoft",
+    "n": 2,
+    "roles": [
+     "Senior Technical Program Manager",
+     "Software Engineering Manager"
+    ]
+   },
+   {
+    "company": "Spotify",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Agentic Products"
+    ]
+   },
+   {
+    "company": "Amazon",
+    "n": 2,
+    "roles": [
+     "Senior Software Dev Manager, S3",
+     "Software Development Manager, Management Plane"
+    ]
+   },
+   {
+    "company": "DigitalOcean",
+    "n": 2,
+    "roles": [
+     "Senior Manager of Engineering, Compute"
+    ]
+   },
+   {
+    "company": "Snowflake",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Bedrock"
+    ]
+   },
+   {
+    "company": "CVS Health",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Digital Engineering",
+     "Senior Manager - Software Development Engineering"
+    ]
+   },
+   {
+    "company": "Walmart Global Tech",
+    "n": 2,
+    "roles": [
+     "Senior Manager, Software Engineering"
+    ]
+   },
+   {
+    "company": "Airbnb",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Guest & Host (Host Listings & Quality)"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Software Engineering Manager",
+    "company": "Microsoft",
+    "date": "2026-12-08",
+    "days": "25"
+   },
+   {
+    "role": "Senior Engineering Manager, Protect",
+    "company": "SoFi",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Embedded Software Engineering Manager",
+    "company": "Echodyne",
+    "date": "2026-12-07",
+    "days": "7"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Trilon Group",
+    "date": "2026-12-07",
+    "days": "38"
+   },
+   {
+    "role": "Manager, Global Technology - Accounting in the ECP",
+    "company": "Expeditors",
+    "date": "2026-12-02",
+    "days": "27"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Nametag",
+    "date": "2026-12-02",
+    "days": "34"
+   }
+  ]
+ },
+ "Josh Holmes": {
+  "level": "MANAGER",
+  "func": "AI_ML",
+  "n60": 37,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Lenovo",
+    "n": 2,
+    "roles": [
+     "AI Product Manager",
+     "Senior Technical Program Manager - AI Solution Delivery"
+    ]
+   },
+   {
+    "company": "OpenLoop",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager, AI Platform"
+    ]
+   },
+   {
+    "company": "Smart Energy Water",
+    "n": 1,
+    "roles": [
+     "Vertical AI Platform - Data Engineering Architect"
+    ]
+   },
+   {
+    "company": "Red Ventures",
+    "n": 1,
+    "roles": [
+     "Group AI Product Manager | Agentic Delivery"
+    ]
+   },
+   {
+    "company": "Vertexinc Referrals",
+    "n": 1,
+    "roles": [
+     "Principal Product Manager - AI Solutions"
+    ]
+   },
+   {
+    "company": "AMZN",
+    "n": 1,
+    "roles": [
+     "Sr. Technical Program Manager - Server Hardware Engineering, Edge & AI/ML Accelerator Team"
+    ]
+   },
+   {
+    "company": "Able",
+    "n": 1,
+    "roles": [
+     "Principal Product Strategist, AI Engagement Leader"
+    ]
+   },
+   {
+    "company": "Addepar",
+    "n": 1,
+    "roles": [
+     "Staff AI Security Engineer"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Technical Program Manager - AI Solution Delivery",
+    "company": "Lenovo",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Vertical AI Platform - Data Engineering Architect",
+    "company": "Smart Energy Water",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Group AI Product Manager | Agentic Delivery",
+    "company": "Red Ventures",
+    "date": "2026-12-02",
+    "days": "8"
+   },
+   {
+    "role": "Principal Product Manager - AI Solutions",
+    "company": "Vertexinc Referrals",
+    "date": "2026-12-02",
+    "days": "8"
+   },
+   {
+    "role": "Sr. Technical Program Manager - Server Hardware Engineering, Edge & AI/ML Accelerator Team",
+    "company": "AMZN",
+    "date": "2026-11-30",
+    "days": "6"
+   },
+   {
+    "role": "Principal Product Strategist, AI Engagement Leader",
+    "company": "Able",
+    "date": "2026-11-30",
+    "days": "10"
+   }
+  ]
+ },
+ "Tim Bracken": {
+  "level": "DIRECTOR",
+  "func": "AI_ML",
+  "n60": 106,
+  "median_days": 10,
+  "top": [
+   {
+    "company": "Staples",
+    "n": 4,
+    "roles": [
+     "Senior Director, Data and AI",
+     "Sr Director Software Engineering-Merchandising/Pricing/Promotions/AI Commerce"
+    ]
+   },
+   {
+    "company": "Aircall",
+    "n": 3,
+    "roles": [
+     "Engineering Director, AI Agents"
+    ]
+   },
+   {
+    "company": "Regeneron",
+    "n": 3,
+    "roles": [
+     "Executive Director - Data Management, Analytics, AI & Architecture"
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "n": 3,
+    "roles": [
+     "Applied AI ML Director - AI Agents and Agentic Systems",
+     "Senior Director of Software Engineering - Data and AI"
+    ]
+   },
+   {
+    "company": "North",
+    "n": 2,
+    "roles": [
+     "Director of Applied AI Engineering"
+    ]
+   },
+   {
+    "company": "Walmart",
+    "n": 2,
+    "roles": [
+     "Group Director, Product Management - Last Mile Optimization & AI",
+     "Senior Director, Data Science"
+    ]
+   },
+   {
+    "company": "Eliassen Group",
+    "n": 2,
+    "roles": [
+     "AI Strategy Director"
+    ]
+   },
+   {
+    "company": "Novartis",
+    "n": 2,
+    "roles": [
+     "Senior Director, Data & AI Products & Solutions"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Director - AI Product Management",
+    "company": "Vertexinc Referrals",
+    "date": "2026-12-09",
+    "days": "13"
+   },
+   {
+    "role": "Director of Data Science & Strategy",
+    "company": "Accordion",
+    "date": "2026-12-07",
+    "days": "14"
+   },
+   {
+    "role": "Director of Applied AI Engineering",
+    "company": "North",
+    "date": "2026-12-04",
+    "days": "42"
+   },
+   {
+    "role": "Director, Product Management - Data & AI Platform",
+    "company": "Sailpoint Technologies",
+    "date": "2026-12-04",
+    "days": "10"
+   },
+   {
+    "role": "Director, AI Product Development",
+    "company": "Databook",
+    "date": "2026-12-03",
+    "days": "20"
+   },
+   {
+    "role": "Director AI/ML Platforms and Shared Services",
+    "company": "Hyatt",
+    "date": "2026-12-03",
+    "days": "3"
+   }
+  ]
+ },
+ "Joel Weiss": {
+  "level": "MANAGER",
+  "func": "DATA",
+  "n60": 27,
+  "median_days": 13,
+  "top": [
+   {
+    "company": "Visa",
+    "n": 2,
+    "roles": [
+     "Senior Manager, Data Engineering"
+    ]
+   },
+   {
+    "company": "Tesla",
+    "n": 2,
+    "roles": [
+     "Sr. Manager, Service Engineering Intelligence & Analytics"
+    ]
+   },
+   {
+    "company": "Meta",
+    "n": 2,
+    "roles": [
+     "Data Foundations and Infrastructure Manager",
+     "Data Platform & Governance Manager"
+    ]
+   },
+   {
+    "company": "Amazon",
+    "n": 1,
+    "roles": [
+     "Manager, Data Engineering, GMT Global Operations Engineering and Support"
+    ]
+   },
+   {
+    "company": "Apple",
+    "n": 1,
+    "roles": [
+     "Senior Data Governance Manager, Marcom"
+    ]
+   },
+   {
+    "company": "McLane Company, Inc.",
+    "n": 1,
+    "roles": [
+     "Sr Data Engineering Manager"
+    ]
+   },
+   {
+    "company": "Midea America",
+    "n": 1,
+    "roles": [
+     "Senior Manager, Enterprise Data & Analytics"
+    ]
+   },
+   {
+    "company": "Realtor.com",
+    "n": 1,
+    "roles": [
+     "Senior Manager, Data Governance"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Manager, Data Engineering, GMT Global Operations Engineering and Support",
+    "company": "Amazon",
+    "date": "2027-01-04",
+    "days": "55"
+   },
+   {
+    "role": "Senior Data Governance Manager, Marcom",
+    "company": "Apple",
+    "date": "2026-12-04",
+    "days": "17"
+   },
+   {
+    "role": "Sr Data Engineering Manager",
+    "company": "McLane Company, Inc.",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Senior Manager, Enterprise Data & Analytics",
+    "company": "Midea America",
+    "date": "2026-12-04",
+    "days": "17"
+   },
+   {
+    "role": "Senior Manager, Data Governance",
+    "company": "Realtor.com",
+    "date": "2026-12-01",
+    "days": "14"
+   },
+   {
+    "role": "Senior Manager, Data Systems, AIMS",
+    "company": "Netflix",
+    "date": "2026-11-30",
+    "days": "18"
+   }
+  ]
+ },
+ "Martin Uria": {
+  "level": "DIRECTOR",
+  "func": "DATA",
+  "n60": 85,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Asurion",
+    "n": 5,
+    "roles": [
+     "Director, Data Engineering",
+     "Director, Product Management - Data Platform"
+    ]
+   },
+   {
+    "company": "Alight Solutions",
+    "n": 5,
+    "roles": [
+     "Sr. Director Data Engineering & Analytics - Virtual"
+    ]
+   },
+   {
+    "company": "Oscar Health",
+    "n": 3,
+    "roles": [
+     "Director of Analytics Engineering",
+     "Director, Analytics Engineering"
+    ]
+   },
+   {
+    "company": "Credit Acceptance",
+    "n": 3,
+    "roles": [
+     "Director, Data Platform"
+    ]
+   },
+   {
+    "company": "McDonald's",
+    "n": 3,
+    "roles": [
+     "Sr Director, Data Engineering - Consumer Data & Analytics"
+    ]
+   },
+   {
+    "company": "KPMG US",
+    "n": 2,
+    "roles": [
+     "Managing Director, Data Engineering & Platform Architecture",
+     "Managing Director, Databricks"
+    ]
+   },
+   {
+    "company": "Visa",
+    "n": 2,
+    "roles": [
+     "Director, Data Engineering",
+     "Director, Data Platform"
+    ]
+   },
+   {
+    "company": "Elastic",
+    "n": 2,
+    "roles": [
+     "Director of Data and Analytics",
+     "Sr. Director, Enterprise Data"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Director Marketing Analytics",
+    "company": "Pacific Life",
+    "date": "2026-12-08",
+    "days": "18"
+   },
+   {
+    "role": "Director - Financial Crimes Investigation Data",
+    "company": "American Express",
+    "date": "2026-12-07",
+    "days": "61"
+   },
+   {
+    "role": "Managing Director, Data Engineering & Platform Architecture",
+    "company": "KPMG US",
+    "date": "2026-12-07",
+    "days": "4"
+   },
+   {
+    "role": "Director, Data Engineering",
+    "company": "Asurion",
+    "date": "2026-12-04",
+    "days": "11"
+   },
+   {
+    "role": "CX & Analytics Strategy Senior Director",
+    "company": "Clutch",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Director of Growth Analytics",
+    "company": "Delaware North",
+    "date": "2026-12-04",
+    "days": "7"
+   }
+  ]
+ },
+ "Kristopher Rucker": {
+  "level": "DIRECTOR",
+  "func": "ENGINEERING",
+  "n60": 81,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Lightspeed Commerce",
+    "n": 4,
+    "roles": [
+     "Senior Director, Agentic Engineering"
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "n": 3,
+    "roles": [
+     "Director of Software Engineering - DPR Portfolio Lead",
+     "Director of Software Engineering [Multiple Positions Available]"
+    ]
+   },
+   {
+    "company": "Coupang",
+    "n": 3,
+    "roles": [
+     "Director of Backend Engineering",
+     "Director, Back-end Engineering"
+    ]
+   },
+   {
+    "company": "Meta",
+    "n": 3,
+    "roles": [
+     "Director Software Engineering - Central Integrity",
+     "Director, Technical Program Management - Ads Infra Foundations"
+    ]
+   },
+   {
+    "company": "Elastic",
+    "n": 3,
+    "roles": [
+     "Director of Software Engineering",
+     "Director of Software Engineering - Distributed Systems, Serverless - Elasticsearch"
+    ]
+   },
+   {
+    "company": "Nubank",
+    "n": 2,
+    "roles": [
+     "Global Engineering Director - US"
+    ]
+   },
+   {
+    "company": "The Depository Trust & Clearing Corporation (DTCC)",
+    "n": 2,
+    "roles": [
+     "Software Engineering Executive Director"
+    ]
+   },
+   {
+    "company": "OneStream Software",
+    "n": 2,
+    "roles": [
+     "Director, Software Engineering",
+     "Senior Director, Software and Quality Engineering"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Software Engineering Executive Director",
+    "company": "DTCC",
+    "date": "2026-12-07",
+    "days": "5"
+   },
+   {
+    "role": "Director, Digital Customer Experience Technologies",
+    "company": "Prologis",
+    "date": "2026-12-07",
+    "days": "33"
+   },
+   {
+    "role": "Director of Engineering - Global, Remote",
+    "company": "TJM Labs",
+    "date": "2026-12-07",
+    "days": "33"
+   },
+   {
+    "role": "Sr. Director, Engineering, DSPM",
+    "company": "Netskope",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Executive Director, Semantic and Knowledge Engineering",
+    "company": "Novartis",
+    "date": "2026-12-04",
+    "days": "78"
+   },
+   {
+    "role": "Senior Director, Enterprise Engineering Solutions (EES)",
+    "company": "CareSource",
+    "date": "2026-12-03",
+    "days": "1"
+   }
+  ]
+ },
+ "Yuri Bernstein": {
+  "level": "MANAGER",
+  "func": "PLATFORM",
+  "n60": 24,
+  "median_days": 9,
+  "top": [
+   {
+    "company": "Oracle",
+    "n": 4,
+    "roles": [
+     "Senior Manager, Core Infrastructure Engineering",
+     "Senior Manager, Platform Software Engineering"
+    ]
+   },
+   {
+    "company": "LinkedIn",
+    "n": 2,
+    "roles": [
+     "Senior Software Engineering Manager - Systems and Infrastructure"
+    ]
+   },
+   {
+    "company": "Netflix",
+    "n": 2,
+    "roles": [
+     "Engineering Manager - Asset Personalization Platform"
+    ]
+   },
+   {
+    "company": "Roblox",
+    "n": 1,
+    "roles": [
+     "Engineering Manager (Reliability Engineering)"
+    ]
+   },
+   {
+    "company": "NVIDIA",
+    "n": 1,
+    "roles": [
+     "Engineering Manager, Reliability Engineering Flywheel - EDA Infrastructure"
+    ]
+   },
+   {
+    "company": "Shippo",
+    "n": 1,
+    "roles": [
+     "Site Reliability Engineering Manager"
+    ]
+   },
+   {
+    "company": "Rippling",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager, Platform"
+    ]
+   },
+   {
+    "company": "Snowflake",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager - Control Plane & Regulatory and Sovereign Cloud"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Software Engineering Manager - Systems and Infrastructure",
+    "company": "LinkedIn",
+    "date": "2026-12-08",
+    "days": "12"
+   },
+   {
+    "role": "Engineering Manager (Reliability Engineering)",
+    "company": "Roblox",
+    "date": "2026-12-05",
+    "days": "10"
+   },
+   {
+    "role": "Engineering Manager, Reliability Engineering Flywheel - EDA Infrastructure",
+    "company": "NVIDIA",
+    "date": "2026-12-02",
+    "days": "6"
+   },
+   {
+    "role": "Senior Manager, Core Infrastructure Engineering",
+    "company": "Oracle",
+    "date": "2026-12-01",
+    "days": "13"
+   },
+   {
+    "role": "Site Reliability Engineering Manager",
+    "company": "Shippo",
+    "date": "2026-12-01",
+    "days": "5"
+   },
+   {
+    "role": "Senior Manager, Platform Software Engineering",
+    "company": "Oracle",
+    "date": "2026-11-26",
+    "days": "6"
+   }
+  ]
+ },
+ "Jessica Kirkham": {
+  "level": "DIRECTOR",
+  "func": "PRODUCT",
+  "n60": 53,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Snap Inc.",
+    "n": 4,
+    "roles": [
+     "Director, Software Engineering, Product Eng"
+    ]
+   },
+   {
+    "company": "ServiceNow",
+    "n": 3,
+    "roles": [
+     "Director of Regional Product Management"
+    ]
+   },
+   {
+    "company": "Teradata",
+    "n": 3,
+    "roles": [
+     "Senior Director Product Management, Agents and Tera",
+     "Senior Director Product Management, Product Led Growth"
+    ]
+   },
+   {
+    "company": "Connect America",
+    "n": 2,
+    "roles": [
+     "Director of Product Management"
+    ]
+   },
+   {
+    "company": "Motive",
+    "n": 2,
+    "roles": [
+     "Director of Product, Safety",
+     "Director, Product Management"
+    ]
+   },
+   {
+    "company": "Air",
+    "n": 2,
+    "roles": [
+     "Director of Product, Mission Solutions"
+    ]
+   },
+   {
+    "company": "Conduent",
+    "n": 2,
+    "roles": [
+     "Director, Business Product Management"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 2,
+    "roles": [
+     "Director, Product Management - OCI Application Management",
+     "Senior Director, Product Management"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Director, Product Management - Splunk Observability",
+    "company": "Cisco",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Director, Product Strategy",
+    "company": "BNY",
+    "date": "2026-12-04",
+    "days": "29"
+   },
+   {
+    "role": "Director of Product Management",
+    "company": "Connect America",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director of Product, Safety",
+    "company": "Motive",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director, Wealth Product Strategy",
+    "company": "Orion",
+    "date": "2026-12-04",
+    "days": "21"
+   },
+   {
+    "role": "Director of Regional Product Management",
+    "company": "ServiceNow",
+    "date": "2026-12-04",
+    "days": "7"
+   }
+  ]
+ },
+ "Rob Lajeunesse": {
+  "level": "DIRECTOR",
+  "func": "PRODUCT",
+  "n60": 53,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "Snap Inc.",
+    "n": 4,
+    "roles": [
+     "Director, Software Engineering, Product Eng"
+    ]
+   },
+   {
+    "company": "ServiceNow",
+    "n": 3,
+    "roles": [
+     "Director of Regional Product Management"
+    ]
+   },
+   {
+    "company": "Teradata",
+    "n": 3,
+    "roles": [
+     "Senior Director Product Management, Agents and Tera",
+     "Senior Director Product Management, Product Led Growth"
+    ]
+   },
+   {
+    "company": "Connect America",
+    "n": 2,
+    "roles": [
+     "Director of Product Management"
+    ]
+   },
+   {
+    "company": "Motive",
+    "n": 2,
+    "roles": [
+     "Director of Product, Safety",
+     "Director, Product Management"
+    ]
+   },
+   {
+    "company": "Air",
+    "n": 2,
+    "roles": [
+     "Director of Product, Mission Solutions"
+    ]
+   },
+   {
+    "company": "Conduent",
+    "n": 2,
+    "roles": [
+     "Director, Business Product Management"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 2,
+    "roles": [
+     "Director, Product Management - OCI Application Management",
+     "Senior Director, Product Management"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Director, Product Management - Splunk Observability",
+    "company": "Cisco",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Director, Product Strategy",
+    "company": "BNY",
+    "date": "2026-12-04",
+    "days": "29"
+   },
+   {
+    "role": "Director of Product Management",
+    "company": "Connect America",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director of Product, Safety",
+    "company": "Motive",
+    "date": "2026-12-04",
+    "days": "8"
+   },
+   {
+    "role": "Director, Wealth Product Strategy",
+    "company": "Orion",
+    "date": "2026-12-04",
+    "days": "21"
+   },
+   {
+    "role": "Director of Regional Product Management",
+    "company": "ServiceNow",
+    "date": "2026-12-04",
+    "days": "7"
+   }
+  ]
+ },
+ "Brian Hansen": {
+  "level": "MANAGER",
+  "func": "PRODUCT",
+  "n60": 28,
+  "median_days": 8,
+  "top": [
+   {
+    "company": "ComPsych",
+    "n": 2,
+    "roles": [
+     "Senior Technical Product Manager"
+    ]
+   },
+   {
+    "company": "First American (India)",
+    "n": 1,
+    "roles": [
+     "Senior Product Manager"
+    ]
+   },
+   {
+    "company": "Merge",
+    "n": 1,
+    "roles": [
+     "Group Product Manager"
+    ]
+   },
+   {
+    "company": "Atlassian",
+    "n": 1,
+    "roles": [
+     "Senior Principal Outbound Product Manager, Service Collection"
+    ]
+   },
+   {
+    "company": "Athelas (Commure - company name)",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager, Ambient Product"
+    ]
+   },
+   {
+    "company": "Bank of America",
+    "n": 1,
+    "roles": [
+     "Global Financial Crimes Product Manager"
+    ]
+   },
+   {
+    "company": "Hippocratic AI",
+    "n": 1,
+    "roles": [
+     "Lead Product Manager, Orchestrators"
+    ]
+   },
+   {
+    "company": "Render",
+    "n": 1,
+    "roles": [
+     "Senior Engineering Manager, Product"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Senior Product Manager",
+    "company": "First American (India)",
+    "date": "2026-12-01",
+    "days": "27"
+   },
+   {
+    "role": "Group Product Manager",
+    "company": "Merge",
+    "date": "2026-12-01",
+    "days": "20"
+   },
+   {
+    "role": "Senior Principal Outbound Product Manager, Service Collection",
+    "company": "Atlassian",
+    "date": "2026-11-24",
+    "days": "11"
+   },
+   {
+    "role": "Senior Engineering Manager, Ambient Product",
+    "company": "Athelas (Commure - company name)",
+    "date": "2026-11-19",
+    "days": "3"
+   },
+   {
+    "role": "Global Financial Crimes Product Manager",
+    "company": "Bank of America",
+    "date": "2026-11-19",
+    "days": "14"
+   },
+   {
+    "role": "Lead Product Manager, Orchestrators",
+    "company": "Hippocratic AI",
+    "date": "2026-11-18",
+    "days": "5"
+   }
+  ]
+ },
+ "Austin Hughes": {
+  "level": "MANAGER",
+  "func": "ENGINEERING",
+  "n60": 58,
+  "median_days": 9,
+  "top": [
+   {
+    "company": "Microsoft",
+    "n": 2,
+    "roles": [
+     "Senior Technical Program Manager",
+     "Software Engineering Manager"
+    ]
+   },
+   {
+    "company": "Spotify",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Agentic Products"
+    ]
+   },
+   {
+    "company": "Amazon",
+    "n": 2,
+    "roles": [
+     "Senior Software Dev Manager, S3",
+     "Software Development Manager, Management Plane"
+    ]
+   },
+   {
+    "company": "DigitalOcean",
+    "n": 2,
+    "roles": [
+     "Senior Manager of Engineering, Compute"
+    ]
+   },
+   {
+    "company": "Snowflake",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Bedrock"
+    ]
+   },
+   {
+    "company": "CVS Health",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Digital Engineering",
+     "Senior Manager - Software Development Engineering"
+    ]
+   },
+   {
+    "company": "Walmart Global Tech",
+    "n": 2,
+    "roles": [
+     "Senior Manager, Software Engineering"
+    ]
+   },
+   {
+    "company": "Airbnb",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Guest & Host (Host Listings & Quality)"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Software Engineering Manager",
+    "company": "Microsoft",
+    "date": "2026-12-08",
+    "days": "25"
+   },
+   {
+    "role": "Senior Engineering Manager, Protect",
+    "company": "SoFi",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Embedded Software Engineering Manager",
+    "company": "Echodyne",
+    "date": "2026-12-07",
+    "days": "7"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Trilon Group",
+    "date": "2026-12-07",
+    "days": "38"
+   },
+   {
+    "role": "Manager, Global Technology - Accounting in the ECP",
+    "company": "Expeditors",
+    "date": "2026-12-02",
+    "days": "27"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Nametag",
+    "date": "2026-12-02",
+    "days": "34"
+   }
+  ]
+ },
+ "Scott Latsa": {
+  "level": "MANAGER",
+  "func": "ENGINEERING",
+  "n60": 58,
+  "median_days": 9,
+  "top": [
+   {
+    "company": "Microsoft",
+    "n": 2,
+    "roles": [
+     "Senior Technical Program Manager",
+     "Software Engineering Manager"
+    ]
+   },
+   {
+    "company": "Spotify",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Agentic Products"
+    ]
+   },
+   {
+    "company": "Amazon",
+    "n": 2,
+    "roles": [
+     "Senior Software Dev Manager, S3",
+     "Software Development Manager, Management Plane"
+    ]
+   },
+   {
+    "company": "DigitalOcean",
+    "n": 2,
+    "roles": [
+     "Senior Manager of Engineering, Compute"
+    ]
+   },
+   {
+    "company": "Snowflake",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Bedrock"
+    ]
+   },
+   {
+    "company": "CVS Health",
+    "n": 2,
+    "roles": [
+     "Senior Engineering Manager - Digital Engineering",
+     "Senior Manager - Software Development Engineering"
+    ]
+   },
+   {
+    "company": "Walmart Global Tech",
+    "n": 2,
+    "roles": [
+     "Senior Manager, Software Engineering"
+    ]
+   },
+   {
+    "company": "Airbnb",
+    "n": 2,
+    "roles": [
+     "Engineering Manager, Guest & Host (Host Listings & Quality)"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Software Engineering Manager",
+    "company": "Microsoft",
+    "date": "2026-12-08",
+    "days": "25"
+   },
+   {
+    "role": "Senior Engineering Manager, Protect",
+    "company": "SoFi",
+    "date": "2026-12-08",
+    "days": "21"
+   },
+   {
+    "role": "Senior Embedded Software Engineering Manager",
+    "company": "Echodyne",
+    "date": "2026-12-07",
+    "days": "7"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Trilon Group",
+    "date": "2026-12-07",
+    "days": "38"
+   },
+   {
+    "role": "Manager, Global Technology - Accounting in the ECP",
+    "company": "Expeditors",
+    "date": "2026-12-02",
+    "days": "27"
+   },
+   {
+    "role": "Engineering Manager",
+    "company": "Nametag",
+    "date": "2026-12-02",
+    "days": "34"
+   }
+  ]
+ },
+ "Alexander Weisman": {
+  "level": "MANAGER",
+  "func": "DATA",
+  "n60": 27,
+  "median_days": 13,
+  "top": [
+   {
+    "company": "Visa",
+    "n": 2,
+    "roles": [
+     "Senior Manager, Data Engineering"
+    ]
+   },
+   {
+    "company": "Tesla",
+    "n": 2,
+    "roles": [
+     "Sr. Manager, Service Engineering Intelligence & Analytics"
+    ]
+   },
+   {
+    "company": "Meta",
+    "n": 2,
+    "roles": [
+     "Data Foundations and Infrastructure Manager",
+     "Data Platform & Governance Manager"
+    ]
+   },
+   {
+    "company": "Amazon",
+    "n": 1,
+    "roles": [
+     "Manager, Data Engineering, GMT Global Operations Engineering and Support"
+    ]
+   },
+   {
+    "company": "Apple",
+    "n": 1,
+    "roles": [
+     "Senior Data Governance Manager, Marcom"
+    ]
+   },
+   {
+    "company": "McLane Company, Inc.",
+    "n": 1,
+    "roles": [
+     "Sr Data Engineering Manager"
+    ]
+   },
+   {
+    "company": "Midea America",
+    "n": 1,
+    "roles": [
+     "Senior Manager, Enterprise Data & Analytics"
+    ]
+   },
+   {
+    "company": "Realtor.com",
+    "n": 1,
+    "roles": [
+     "Senior Manager, Data Governance"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Manager, Data Engineering, GMT Global Operations Engineering and Support",
+    "company": "Amazon",
+    "date": "2027-01-04",
+    "days": "55"
+   },
+   {
+    "role": "Senior Data Governance Manager, Marcom",
+    "company": "Apple",
+    "date": "2026-12-04",
+    "days": "17"
+   },
+   {
+    "role": "Sr Data Engineering Manager",
+    "company": "McLane Company, Inc.",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Senior Manager, Enterprise Data & Analytics",
+    "company": "Midea America",
+    "date": "2026-12-04",
+    "days": "17"
+   },
+   {
+    "role": "Senior Manager, Data Governance",
+    "company": "Realtor.com",
+    "date": "2026-12-01",
+    "days": "14"
+   },
+   {
+    "role": "Senior Manager, Data Systems, AIMS",
+    "company": "Netflix",
+    "date": "2026-11-30",
+    "days": "18"
+   }
+  ]
+ },
+ "Steve Caprara": {
+  "level": "DIRECTOR",
+  "func": "PLATFORM",
+  "n60": 63,
+  "median_days": 7,
+  "top": [
+   {
+    "company": "Veeam Software",
+    "n": 4,
+    "roles": [
+     "Sr. Director, DevOps"
+    ]
+   },
+   {
+    "company": "Credit Acceptance",
+    "n": 4,
+    "roles": [
+     "Director of Software Engineering, Platform Services"
+    ]
+   },
+   {
+    "company": "Oracle",
+    "n": 3,
+    "roles": [
+     "Director, Platform Software Engineering",
+     "Senior Director, Core Infrastructure Engineering"
+    ]
+   },
+   {
+    "company": "Signet Jewelers",
+    "n": 3,
+    "roles": [
+     "Senior Director Platform Engineering",
+     "Senior Director, Platform Engineering (Hybrid)"
+    ]
+   },
+   {
+    "company": "MDaudit",
+    "n": 2,
+    "roles": [
+     "Director, Cloud Infrastructure and Platform Engineering"
+    ]
+   },
+   {
+    "company": "Aerospike",
+    "n": 2,
+    "roles": [
+     "Director of Developer Infrastructure",
+     "Director of Engineering, Cloud Product Engineering"
+    ]
+   },
+   {
+    "company": "PwC",
+    "n": 2,
+    "roles": [
+     "Engineering Director, Google Cloud"
+    ]
+   },
+   {
+    "company": "Trase Systems",
+    "n": 2,
+    "roles": [
+     "Director, Production and Infrastructure Engineering"
+    ]
+   }
+  ],
+  "recent": [
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-04",
+    "days": "3"
+   },
+   {
+    "role": "Site Reliability Director",
+    "company": "Market Street Talent, Inc.",
+    "date": "2026-12-04",
+    "days": "9"
+   },
+   {
+    "role": "Director, AIOps - Applications & Infrastructure",
+    "company": "USAA",
+    "date": "2026-12-04",
+    "days": "4"
+   },
+   {
+    "role": "Director of Engineering - Platform & Integrations",
+    "company": "ZenBusiness",
+    "date": "2026-12-04",
+    "days": "2"
+   },
+   {
+    "role": "Director, Cloud Infrastructure and Platform Engineering",
+    "company": "MDaudit",
+    "date": "2026-12-02",
+    "days": "1"
+   },
+   {
+    "role": "Senior Director, Platform Software Engineering",
+    "company": "Oracle",
+    "date": "2026-12-01",
+    "days": "20"
+   }
+  ]
+ }
+}

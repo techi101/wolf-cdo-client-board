@@ -1,0 +1,86 @@
+{
+ "name": "Scott Latsa",
+ "location": "Greater Orlando, Florida, US",
+ "headline": "Hands-on Engineering Leader | Built A360, an AI payment integrity platform live for Arizona Medicaid | Python, FastAPI, React, Kubernetes | Open to Head or Director of Engineering",
+ "total_experience": "19 years 4 months",
+ "employers": [
+  {
+   "company": "Alivia Analytics",
+   "domain": "aliviaanalytics.com",
+   "title": "Vice President of Engineering",
+   "from": "2025-11",
+   "to": "2026-10",
+   "note": "Led a team of 12; built the A360 payment integrity platform in 10 weeks, live July 2026 as Arizona Medicaid's AI prepayment claims review system; release effort cut from 5 to 8 people over 4 to 6 hours to 1 person in 10 minutes. Position eliminated (post)."
+  },
+  {
+   "company": "Alivia Analytics",
+   "domain": "aliviaanalytics.com",
+   "title": "Director of Technology",
+   "from": "2025-05",
+   "to": "2025-11",
+   "note": "Prototyped an event-driven notification service (FastAPI, React, Kafka) next to the legacy Java app; helped build the SDLC."
+  },
+  {
+   "company": "Optumtek, LLC",
+   "domain": null,
+   "title": "Owner",
+   "from": "2025-01",
+   "to": "2025-06",
+   "note": "Independent consulting: websites, AWS hosting and APIs for small clients."
+  },
+  {
+   "company": "Rev.io (Odin, formerly Park Bench Solutions)",
+   "domain": "rev.io",
+   "title": "Architect, formerly Director of Engineering",
+   "from": "2022-04",
+   "to": "2025-04",
+   "note": "Technical leadership over 28 developers; API-driven SaaS platform; integrated 5 acquired firms with single sign-on; cut billing onboarding time 90%."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Product engineering",
+  "use_cases": [
+   {
+    "problem": "Alivia needed a new platform and a new payment integrity product for a state Medicaid customer.",
+    "did": "Built A360 in 10 weeks with a four-developer core team; it went live in July 2026 as Arizona Medicaid's (AHCCCS) AI prepayment claims review system."
+   },
+   {
+    "problem": "Releases took 5 to 8 people and 4 to 6 hours, and code review was slow.",
+    "did": "Built build-once, promote-everywhere pipelines and an AI-assisted review harness: one person, 10 minutes per release, review time cut 50%."
+   },
+   {
+    "problem": "At Park Bench and Rev.io, VoIP provisioning took 2 weeks and 5 acquired firms ran separate logins.",
+    "did": "Wrapped the BroadWorks softswitch in a REST API (2 weeks to 2 hours for 1,000 users), scaled GCP Kubernetes from 2 to 9 clusters, and unified sign-on across the acquired firms."
+   }
+  ],
+  "who_for": "Outside customers: a state Medicaid agency (AHCCCS) and, earlier, telecom and billing SaaS customers. Claims volume or dollar value reviewed by A360 not stated (null).",
+  "level": "Manager",
+  "level_evidence": "Led 12 people at Alivia (upper end of one team, edge of Senior Manager) and hired 7. The 28 developers at Rev.io were technical leadership as Architect, not stated as reports. VP title at a 50 to 90 person company (profile says 90, company data 50 to 60).",
+  "industry": "Healthcare payment integrity (health tech, Medicaid); earlier telecom billing SaaS",
+  "size_stage": "Alivia small, 50 to 90 employees, PE-backed. Rev.io size not in profile.",
+  "recent": "All listed work (2022 to Oct 2026) counts fully. Earlier IoT, fintech and e-commerce work is only named in the About."
+ },
+ "title_vs_scope": "VP of Engineering at a 50 to 90 person company leading 12 people is Manager scope, close to Senior Manager.",
+ "wise_wolf": "Sell the A360 build (10 weeks, live for a state Medicaid agency) at his true size: Head or Director of Engineering at a startup, not VP at a big company.",
+ "target_roles": [
+  "Head of Engineering (Series B to C startup, 10 to 30 engineers)",
+  "Director of Engineering, healthcare or payment integrity SaaS (small company)",
+  "Senior Engineering Manager, Product Engineering (hands-on)"
+ ],
+ "avoid_roles": [
+  "VP of Engineering at a mid or large company leading managers of managers: trap 4, level jump",
+  "Director of Machine Learning or Applied AI: trap 1, matching words 'AI'; he built the product and the AI gateway, not the models"
+ ],
+ "pitch": "Scott built A360 at Alivia Analytics in 10 weeks with a four-person core team, and in July 2026 it went live as Arizona Medicaid's AI prepayment claims review system. He led 12 engineers, still writes code, and cut release effort from a team of people over hours to one person in 10 minutes.",
+ "risks": [
+  "Level: VP title but 12 people at a small company; Director at a mid-size company would be a step up.",
+  "Short recent tenures (Alivia 17 months, consulting gap in 2025).",
+  "Location: Orlando; wants remote or hybrid in the Southeast or US."
+ ],
+ "kickoff_questions": [
+  "At Rev.io, did the 28 developers report to you as their people manager?",
+  "How many claims or how many dollars does A360 review for AHCCCS?",
+  "Head of Engineering at a startup or Director at a bigger company: which do we search first?"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Rob Lajeunesse",
+ "location": "Austin, Texas, US",
+ "headline": "Senior Director of Product Management | AI Customer Experiences, CX Data Platforms & Agentic Automation | Angi | Ex-Deloitte Digital",
+ "total_experience": "13 years 6 months",
+ "employers": [
+  {
+   "company": "Angi",
+   "domain": "angi.com",
+   "title": "Senior Director of Product Management",
+   "from": "2023-08",
+   "to": "present (profile); Nov 2026 post says the role ended",
+   "note": "Leads a global PM team owning Operations Tools and Pro Platform Integrations; GenAI and agentic AI for customers and reps; API integrations with ServiceTitan, Jobber, Housecall Pro, Workiz; built an agentic Jira triage tool."
+  },
+  {
+   "company": "Angi",
+   "domain": "angi.com",
+   "title": "Director, Sales and Care Technology",
+   "from": "2022-02",
+   "to": "2023-08",
+   "note": "Owned the technology roadmap (Salesforce, Zendesk, Playvox, AI tools) for a 1,000+ person global CX function; AI chatbot raised CSAT 20%+ and cut CX costs 45%+."
+  },
+  {
+   "company": "Deloitte",
+   "domain": "deloitte.com",
+   "title": "Manager, Experience Management",
+   "from": "2020-06",
+   "to": "2022-02",
+   "note": "Built an Experience Management practice to $50M+ ARR; delivered customer data platforms and AI decisioning for enterprise clients."
+  },
+  {
+   "company": "Deloitte Digital",
+   "domain": "deloittedigital.com",
+   "title": "Senior Consultant, Experience Management",
+   "from": "2018-07",
+   "to": "2020-06",
+   "note": "Founding team member of the practice (rest of entry truncated in profile)."
+  }
+ ],
+ "resume": {
+  "function": "Product",
+  "subfunction": "Platform product",
+  "use_cases": [
+   {
+    "problem": "Angi's 1,000+ person CX operation was costly and customers could not serve themselves.",
+    "did": "Drove an AI chatbot and automation program: CSAT up 20%+, self-service up 30 to 40%, CX costs down 45%+."
+   },
+   {
+    "problem": "Service pros used separate business tools that did not talk to Angi.",
+    "did": "Owned API-first integrations with ServiceTitan, Jobber, Housecall Pro and Workiz."
+   },
+   {
+    "problem": "Reps were slow and platform migrations were pending.",
+    "did": "Delivered migrations and GenAI rep tools: 25% workforce efficiency, 25% less post-call handle time, 30% more self-serve; built an agentic ticket triage tool now in Angi's internal AI marketplace."
+   }
+  ],
+  "who_for": "Mostly inside: tools for a 1,000+ person global CX function (company-wide ops). Also outside: service pros through platform integrations (number of pros not stated, null).",
+  "level": "Director",
+  "level_evidence": "Leads 'a global team of PMs' (count null) and owns two roadmaps (Operations Tools, Pro Platform Integrations). That is Director scope by ownership. Senior Director title at a 1,000 to 2,000 person company; no sign PM managers report to him.",
+  "industry": "Home services marketplace (consumer internet)",
+  "size_stage": "Mid-size, 1,000 to 2,000 employees, mature public company (founded 1995). Earlier Deloitte: large, mature.",
+  "recent": "Angi (2022 to 2026) and Deloitte (2018 to 2022) all ended within 7 years and count fully."
+ },
+ "title_vs_scope": null,
+ "wise_wolf": "Keep him in Product, platform product for support and operations tools with AI; his post also says strategy, and chasing strategy roles changes the function.",
+ "target_roles": [
+  "Director of Product Management, Customer Support and CX Platforms",
+  "Senior Director of Product, Internal Tools and AI Automation",
+  "Director of Product, AI Customer Experience"
+ ],
+ "avoid_roles": [
+  "Director of CX Operations or Head of Customer Support: trap 1, matching words 'customer operations'; he builds the tools, he does not run the support floor",
+  "Head of Strategy or Corporate Strategy: different function; his last five years are product work"
+ ],
+ "pitch": "Rob led product for the tools behind Angi's 1,000+ person customer service operation through 2026. His AI chatbot and automation work raised CSAT by more than 20% and cut service costs by more than 45%, and he owned Angi's integrations with the software service pros use, such as ServiceTitan and Jobber.",
+ "risks": [
+  "Post asks for product or strategy: two functions, needs one.",
+  "PM team size unknown; Senior Director title may be read high or low.",
+  "Location: remote or Austin only."
+ ],
+ "kickoff_questions": [
+  "How many PMs report to you, and are any of them managers?",
+  "How many reps used your operations tools, and how many pros use the integrations?",
+  "Product or strategy: which one do we search first?"
+ ]
+}

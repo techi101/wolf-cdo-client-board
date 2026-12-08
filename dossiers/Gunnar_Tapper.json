@@ -1,0 +1,94 @@
+{
+  "name": "Gunnar Tapper",
+  "location": "Colorado Springs, Colorado, United States",
+  "headline": "Global Engineering Executive | Senior Director of Software Engineering | Leading a 175-Person Global Organization | ~$120M Data Streaming & Security Portfolio",
+  "total_experience": "43 years 11 months (profile figure, includes overlapping roles)",
+  "employers": [
+    {
+      "company": "Cloudera",
+      "domain": "cloudera.com",
+      "title": "Senior Director of Software Engineering",
+      "from": "2021-08",
+      "to": "2026-11 (laid off, per Nov 2026 post)",
+      "note": "Led a 175-person global org (employees and contractors) building Kafka, NiFi, MiNiFi and Flink products worth about $120M a year, plus platform security, identity and observability."
+    },
+    {
+      "company": "Cloudera",
+      "domain": "cloudera.com",
+      "title": "Director of Software Engineering",
+      "from": "2018-11",
+      "to": "2021-08",
+      "note": "Led a 45-person global org delivering enterprise data-platform products; built managers and senior technical leaders."
+    },
+    {
+      "company": "Cloudera",
+      "domain": "cloudera.com",
+      "title": "Senior Software Development Manager",
+      "from": "2017-04",
+      "to": "2018-11",
+      "note": "Built and led distributed development teams for data-platform products."
+    },
+    {
+      "company": "The Apache Software Foundation",
+      "domain": "apache.org",
+      "title": "Apache Committer",
+      "from": "2012-02",
+      "to": "2021-10",
+      "note": "Apache Trafodion committer from 2016; wrote its Committer's Guide and docs; worked with HP Legal on open-source licensing."
+    },
+    {
+      "company": "Esgyn",
+      "domain": "esgyn.com",
+      "title": "Professional Services Manager & Senior Software Architect",
+      "from": null,
+      "to": null,
+      "note": "Dates and detail cut off in profile text."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Product engineering",
+    "use_cases": [
+      {
+        "problem": "Cloudera needed its streaming and data movement products (Kafka, NiFi, MiNiFi, Flink) built and shipped to enterprise customers.",
+        "did": "Led the 175-person global org that builds them, products worth about $120M a year, now (to 2026)."
+      },
+      {
+        "problem": "The wider Cloudera platform needed shared security: identity and access, cryptography, observability.",
+        "did": "His org owned those platform security capabilities used across the product."
+      },
+      {
+        "problem": "A 45-person global team delivering data-platform products had uneven delivery.",
+        "did": "As Director (2018 to 2021) he built managers and leads and improved delivery predictability and quality."
+      }
+    ],
+    "who_for": "Outside customers: enterprises that buy Cloudera's streaming products (about $120M a year). Security pieces serve the whole Cloudera platform. Number of customers not stated.",
+    "level": "Senior Director",
+    "level_evidence": "175 people including contractors, across the Americas, Europe and India, with directors and managers under him: Senior Director in scope (100 to 300). Title and scope agree. Contractor share of the 175 is not stated.",
+    "industry": "Enterprise data and AI software (vendor).",
+    "size_stage": "Mid, mature: Cloudera 2,000-3,000 employees, founded 2008, about $800M-$900M revenue.",
+    "recent": "Cloudera 2017 to 2026 counts fully, including the Director role. Apache committer work ended 2021 and counts. Esgyn and older work is more than 7 years ago and counts for less."
+  },
+  "title_vs_scope": null,
+  "wise_wolf": "He builds data streaming products that customers buy, which is Software Engineering, product engineering; do not file him as Data, data engineering just because the words Kafka and Flink appear.",
+  "target_roles": [
+    "Senior Director of Engineering, Streaming / Data Platform products (data infrastructure vendor)",
+    "VP of Engineering at a mid-size data infrastructure software company",
+    "Senior Director of Engineering, Platform Security and Identity (software vendor)"
+  ],
+  "avoid_roles": [
+    "Director or Head of Data Engineering inside a non-software company (running its own warehouse and pipelines): same words, different function (trap 1)",
+    "VP Engineering of a 600+ person org at a large company: a big jump in size (trap 4, level both ways)"
+  ],
+  "pitch": "Gunnar ran a 175-person global engineering org at Cloudera that builds the Kafka, NiFi and Flink streaming products, about $120M a year in revenue, plus the platform's security pieces. He did this until late 2026 and grew into it from a 45-person Director role. He leads directors and managers across the US, Europe and India.",
+  "risks": [
+    "Vendor-side product engineering does not transfer cleanly to in-house data platform jobs",
+    "Remote-only Senior Director and VP roles are scarce; many hybrid roles sit on the coasts",
+    "Contractor share of the 175 is unknown, which may matter to VP hiring managers"
+  ],
+  "kickoff_questions": [
+    "Of the 175, how many were employees, how many managers and directors reported to you directly?",
+    "Do you want to stay on the vendor side building data products, or run a platform inside a company?",
+    "Will you accept a Director or Senior Director title if scope is right, and is relocation or hybrid ever possible?"
+  ]
+}

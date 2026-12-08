@@ -1,0 +1,94 @@
+{
+  "name": "Vinny DeGenova",
+  "location": "Greater Philadelphia, United States",
+  "headline": "Head of ML, Agentic Shopping @ Shopify",
+  "total_experience": "14 years 6 months",
+  "employers": [
+    {
+      "company": "Shopify",
+      "domain": "shopify.com",
+      "title": "Head of ML, Agentic Shopping",
+      "from": "2026-02",
+      "to": "present (open to work per Oct 2026 post)",
+      "note": "Leads ML for Shopify's consumer shopping agent (Shop Agent), leading software and ML engineers (post); team size not stated."
+    },
+    {
+      "company": "Wayfair",
+      "domain": "wayfair.com",
+      "title": "Head of Catalog Science",
+      "from": "2022-09",
+      "to": "2026-02",
+      "note": "Led a 20+ person catalog ML science org: multimodal models turning billions of images into structured product data."
+    },
+    {
+      "company": "Wayfair",
+      "domain": "wayfair.com",
+      "title": "Associate Director, Machine Learning, Search & Recommendations",
+      "from": "2021-08",
+      "to": "2022-09",
+      "note": "Built and led the team scaling personalization across web, app, email and push."
+    },
+    {
+      "company": "Wayfair",
+      "domain": "wayfair.com",
+      "title": "Senior Data Science Manager / Data Science Manager (Personalization)",
+      "from": "2018-03",
+      "to": "2021-08",
+      "note": "Led 7, then 11, ML scientists on recommendation systems worth $100M+, then $250M+ a year in incremental revenue."
+    },
+    {
+      "company": "BAE Systems, Inc.",
+      "domain": "baesystems.com",
+      "title": "Machine Learning Research Engineer",
+      "from": "2014-06",
+      "to": "2017-04",
+      "note": "Built multimodal vision and language deep learning models for defense intelligence."
+    }
+  ],
+  "resume": {
+    "function": "AI and ML",
+    "subfunction": "Modeling and science",
+    "use_cases": [
+      {
+        "problem": "Shopify buyers need an AI agent that connects them to the right merchants and products.",
+        "did": "Leads ML for the Shop Agent, with software and ML engineers (since Feb 2026; team size not stated)."
+      },
+      {
+        "problem": "Wayfair's catalog data from billions of supplier and customer images was messy and unstructured.",
+        "did": "Led a 20+ person science org building multimodal models that turn it into structured, trusted product data (2022 to 2026)."
+      },
+      {
+        "problem": "Wayfair's recommendations were siloed and rule-based.",
+        "did": "Built and led the team behind a unified personalization platform, $250M+ a year in incremental revenue (2018 to 2022)."
+      }
+    ],
+    "who_for": "Outside customers: shoppers (millions of active users at Wayfair; Shopify's buyers and merchants). Company-wide surfaces, not one team.",
+    "level": "Senior Manager",
+    "level_evidence": "Largest stated team is a 20+ person org at Wayfair, which sits in the Senior Manager range (15 to 40); whether managers reported to him is not stated. Titles (Head of, Associate Director) are Director-level, and the Shopify team size is null, so scope may be Director once confirmed.",
+    "industry": "E-commerce and retail (Shopify, Wayfair); earlier defense.",
+    "size_stage": "Large: Shopify 10,000-20,000 employees, public, growing about 20% a year; Wayfair 6,000-7,000, public, mature.",
+    "recent": "All Wayfair and Shopify work (2017 to now) is within 7 years and counts fully. BAE work ended 2017, more than 7 years ago."
+  },
+  "title_vs_scope": "Head of and Associate Director titles read Director, but the only stated team is 20+ people, which reads Senior Manager to Director until his Shopify headcount and managers are confirmed.",
+  "wise_wolf": "He builds models (recommendations, multimodal catalog, agent ML), so keep him in AI and ML, modeling and science or AI products, and confirm his team size before pitching Director.",
+  "target_roles": [
+    "Director of Machine Learning, Personalization and Recommendations (e-commerce)",
+    "Head of Applied ML, AI Shopping Agents",
+    "Senior Manager, Applied Science, Search and Recommendations (large company)"
+  ],
+  "avoid_roles": [
+    "Director of Data Science / Analytics (dashboards and business questions): shares 'data science' words but is Data, analytics (the data science trap, trap 1)",
+    "Director of ML Platform (training and serving infrastructure): different subfunction, he builds the models, not the machinery (trap 1)"
+  ],
+  "pitch": "Vinny leads ML for Shopify's shopping agent today, and before that ran Wayfair's 20+ person catalog science org. He built Wayfair's personalization team, whose recommendation models brought in $250M+ a year. All of this is within the last eight years at large e-commerce companies.",
+  "risks": [
+    "Short tenure at Shopify (9 months) needs a clear story",
+    "Team size at Shopify unknown; Director pitch may be a small level jump",
+    "Wants 'engineering / applied AI leadership': pure engineering leadership roles would pull him out of modeling"
+  ],
+  "kickoff_questions": [
+    "How many people, and how many managers, report to you at Shopify, and did managers report to you at Wayfair?",
+    "What can we say about Shop Agent's scale and results so far?",
+    "Why leave Shopify after 9 months, and do you want to lead models or a whole AI product?"
+  ]
+}

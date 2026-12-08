@@ -1,0 +1,94 @@
+{
+  "name": "Tim McCune",
+  "location": "Los Angeles, California, United States",
+  "headline": "Engineering Manager at Waymo",
+  "total_experience": "27 years 8 months",
+  "employers": [
+    {
+      "company": "Waymo",
+      "domain": "waymo.com",
+      "title": "Engineering Manager",
+      "from": "2022-06",
+      "to": "present (leaving; post says available January)",
+      "note": "Leads through managers; built internal platforms other teams depend on, plus a Gemini agent that now triages driving events that were triaged by hand (post)."
+    },
+    {
+      "company": "Google",
+      "domain": "google.com",
+      "title": "Technical Lead / Manager",
+      "from": "2016-06",
+      "to": "2022-06",
+      "note": "Technical lead and manager; no detail in profile. Post counts Google plus Waymo as ten years at Alphabet."
+    },
+    {
+      "company": "QLess, Inc.",
+      "domain": "qless.com",
+      "title": "Chief Technology Officer",
+      "from": "2011-04",
+      "to": "2016-06",
+      "note": "CTO of a 40-50 person queuing software company; hired and ran all of engineering, org grew about 168% a year, revenue grew about 80% a year."
+    },
+    {
+      "company": "Yahoo",
+      "domain": "yahoo.com",
+      "title": "Principal Technical Yahoo",
+      "from": "2006-09",
+      "to": "2011-04",
+      "note": "In charge of the Java Platform Team: core Java infrastructure used by hundreds of Yahoo developers on 14,000+ servers."
+    },
+    {
+      "company": "Adapt Technologies",
+      "domain": null,
+      "title": "Technical Lead",
+      "from": "2005-11",
+      "to": "2006-08",
+      "note": "Tech lead of a search engine marketing platform; managed 8 developers."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Platform engineering",
+    "use_cases": [
+      {
+        "problem": "Teams at Waymo triaged driving events by hand.",
+        "did": "Built a Gemini agent that now does that triage (post; volume and users not stated)."
+      },
+      {
+        "problem": "Other Waymo engineering teams needed shared internal platforms to build on.",
+        "did": "Led the organization, through managers, that builds those platforms (team size not stated)."
+      },
+      {
+        "problem": "Hundreds of Yahoo developers needed a safe, standard Java stack on 14,000+ servers.",
+        "did": "Ran the Java Platform Team that built and hardened it (ended 2011, more than 7 years ago)."
+      }
+    ],
+    "who_for": "Inside customers: other engineering teams at Waymo. How many teams or engineers use the platforms is not stated. QLess (outside customers, 50M+ people served) ended in 2016.",
+    "level": "Director",
+    "level_evidence": "Title is Engineering Manager, but the post says he leads through managers, which is Director in scope (the material's 'Senior Manager at a giant company' case). People count is not stated anywhere (null). Earlier CTO title was at a 40-50 person company, so Manager to Senior Manager in scope.",
+    "industry": "Autonomous vehicles (Waymo), inside Alphabet; earlier queue management software (QLess) and web (Yahoo).",
+    "size_stage": "Mid, fast-growing: Waymo 3,000-4,000 employees, +40% a year. Before that Google (Large, mature) and QLess (Small young company, 40-50).",
+    "recent": "Waymo (2022 to now) and Google (to 2022) count fully. QLess CTO ended 2016 and Yahoo platform work ended 2011: both more than 7 years ago, count for less."
+  },
+  "title_vs_scope": "Title says Engineering Manager, but he leads managers at Waymo, so his scope reads Director; the headcount still has to be confirmed.",
+  "wise_wolf": "Pitch him as an internal platform leader who added AI agents to that platform, not as an ML infrastructure or customer AI product leader, and get his real headcount before aiming at Senior Director.",
+  "target_roles": [
+    "Director of Engineering, Developer Platform",
+    "Director, AI Platform Engineering (internal agent and tooling platform)",
+    "Head of Platform Engineering (mid-size company)"
+  ],
+  "avoid_roles": [
+    "Director, ML Platform (GPU training and model serving): shares the words 'AI' and 'platform' but is a different subfunction (trap 1, matching words)",
+    "Senior Director of Engineering, customer-facing AI agent product: his customer product work (QLess) ended more than 7 years ago (trap 5, old work) and the subfunction is product engineering"
+  ],
+  "pitch": "Tim leads, through managers, the engineering org that builds the internal platforms Waymo's teams depend on, and this year added a Gemini agent that took over manual triage of driving events. He has done this at Alphabet for ten years and is available in January. Before that he was CTO of a queue software company and ran Yahoo's Java platform.",
+  "risks": [
+    "Headcount unknown: Engineering Manager title may read as a level down to recruiters",
+    "Agentic AI roles that are customer-facing products or ML infrastructure pull away from his main use case",
+    "Location: Los Angeles or remote only"
+  ],
+  "kickoff_questions": [
+    "How many managers and engineers report to you at Waymo, and how many teams use your platforms?",
+    "How many events or users does the Gemini triage agent handle, and what did it save?",
+    "Do you want an internal platform role or a customer-facing AI product role, and would you take a role that is half hands-on?"
+  ]
+}

@@ -1,0 +1,250 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CDO Week Zero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ef;--paper:#fffdf8;--ink:#1d1b18;--mute:#6b665d;--line:#e3ded3;--acc:#1f4d3a;--good:#1f6b45;--avg:#9a6a00;--bad:#a23b2a;--tint:#eef3ef}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14130f;--paper:#1c1b17;--ink:#ece8df;--mute:#a39e93;--line:#34312a;--acc:#8fc9a9;--good:#7fd1a2;--avg:#e0b453;--bad:#f08a76;--tint:#1f2a24}}
+:root[data-theme="dark"]{--bg:#14130f;--paper:#1c1b17;--ink:#ece8df;--mute:#a39e93;--line:#34312a;--acc:#8fc9a9;--good:#7fd1a2;--avg:#e0b453;--bad:#f08a76;--tint:#1f2a24}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Public Sans",system-ui,sans-serif}
+header{background:var(--paper);border-bottom:1px solid var(--line);padding:28px 16px 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+h1{font:650 30px/1.15 Fraunces,Georgia,serif;margin:0 0 6px} h2{font:600 22px/1.2 Fraunces,Georgia,serif;margin:0 0 4px}
+h3{font:600 20px/1.2 Fraunces,Georgia,serif;margin:0 0 12px} h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+.lede{color:var(--mute);max-width:760px;margin:0 0 18px}
+nav{display:flex;gap:4px;overflow-x:auto} nav a{padding:10px 14px;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;font-weight:600}
+nav a:hover{border-color:var(--acc)}
+main section.part{padding:34px 0;border-bottom:1px solid var(--line)}
+.note{color:var(--mute);font-size:13.5px;max-width:820px}
+.tablewrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:8px;margin-top:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px} th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);background:var(--paper);position:sticky;top:0}
+td a{color:var(--ink);font-weight:700} .sub{color:var(--mute);font-size:12.5px} .num{text-align:right;font-variant-numeric:tabular-nums} .n,.d{color:var(--mute);white-space:nowrap}
+tr.tB td:first-child{border-left:3px solid var(--avg)} tr.tA td:first-child{border-left:3px solid var(--good)}
+.tag{margin-left:6px;font-size:11px;background:var(--tint);color:var(--acc);padding:1px 6px;border-radius:10px;font-weight:600}
+.client{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:22px}
+.prof{display:grid;grid-template-columns:120px 1fr;gap:4px 14px;margin:0;font-size:14px} .prof dt{color:var(--mute)} .prof dd{margin:0}
+.judg{background:var(--tint);padding:10px 12px;border-radius:6px;font-size:14px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:26px} @media(max-width:860px){.cols{grid-template-columns:1fr}.prof{grid-template-columns:1fr}}
+.jobs{list-style:none;padding:0;margin:0} .jobs li{border-left:3px solid var(--line);padding:6px 0 6px 12px;margin-bottom:10px}
+.jobs li p{margin:3px 0 0;font-size:13.5px;color:var(--mute)} .jh{font-size:14px}
+.verdict{font:600 11px "JetBrains Mono",monospace;padding:1px 6px;border-radius:4px;margin-right:6px;color:#fff}
+.vGOOD{border-color:var(--good)!important} .vGOOD .verdict{background:var(--good)} .vAVERAGE{border-color:var(--avg)!important} .vAVERAGE .verdict{background:var(--avg)} .vBAD .verdict{background:var(--bad)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .verdict{color:#14130f}}
+.pick,.trap{font-size:11px;margin-left:6px;padding:1px 6px;border-radius:10px;border:1px solid var(--line);color:var(--mute)} .pick{border-color:var(--good);color:var(--good)}
+pre{white-space:pre-wrap;font:13px/1.5 "Public Sans",sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px;margin:0}
+.kick{padding-left:18px;font-size:13.5px;margin:0}
+.finds{display:grid;gap:16px;margin-top:16px} .find{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+.find h3{font-size:17px;margin-bottom:6px} .find p{margin:6px 0} .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px} @media(max-width:700px){.pair{grid-template-columns:1fr}}
+.pair table td,.pair table th{padding:5px 8px} .ask{border-left:3px solid var(--acc);padding-left:10px;font-style:italic}
+.ok li{margin-bottom:4px} footer{padding:26px 16px;color:var(--mute);font-size:12.5px}
+</style></head><body>
+<header><div class="wrap"><h1>CDO week zero</h1>
+<p class="lede">The Client Delivery Owner job, done once on real public data before the interview: find people Wolf could serve, work three of them up with Wolf's own fit method, and check the quality of Wolf's public interview feed. Nitesh Kumar Yadav · prepared for Raghav S Kumar · 8 Dec 2026.</p>
+<nav><a href="#leads">1 · 20 real leads</a><a href="#work">2 · Three clients worked up</a><a href="#quality">3 · Feed quality check</a></nav></div></header>
+<main class="wrap">
+<section class="part" id="leads"><h2>20 senior US tech leaders who said publicly they are looking</h2>
+<p class="note">Names and post links removed in this shared copy. From their own LinkedIn posts, Oct to Nov 2026, found with web search and read one by one. US-based only; two non-US people dropped. Nobody was contacted. <b>Wolf demand</b> = interviews Wolf's public feed shows at the same level and discipline in the last 90 days, a rough check that Wolf can deliver for that person. Green edge = clear target and level; amber = needs a positioning call first.</p>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>Person</th><th>Level · discipline</th><th>Wants / where</th><th class="num">Wolf demand</th><th>Posted</th><th>CDO note</th></tr></thead><tbody><tr class="tA"><td class="n">1</td>
+<td><b>Client A (eng leader, ex-Waymo)</b><span class="tag">worked up</span><div class="sub">Engineering leader, Waymo (Alphabet, 10 yrs); ex-CTO QLess</div></td>
+<td>Director · Platform</td>
+<td>Director, Sr Director or Head of Engineering in agentic AI or platform engineering<div class="sub">Los Angeles or remote</div></td>
+<td class="num">92</td><td class="d">11-06</td><td class="sub">Leads through managers; built internal platforms + a Gemini agent that triages driving events. Available January.</td></tr>
+<tr class="tA"><td class="n">2</td>
+<td><b>Client B (Sr Director, ex-Cloudera)</b><span class="tag">worked up</span><div class="sub">Senior Director of Engineering, Cloudera (9.5 yrs)</div></td>
+<td>Director · Data</td>
+<td>Senior Director, VP or Head of Engineering: data platforms, streaming, distributed systems<div class="sub">Colorado; US or EU, remote OK</div></td>
+<td class="num">115</td><td class="d">11-13</td><td class="sub">Global org of ~175 across Kafka, NiFi, Flink, observability, security.</td></tr>
+<tr class="tA"><td class="n">3</td>
+<td><b>Client C (product leader, ex-FloQast)</b><span class="tag">worked up</span><div class="sub">Senior Director of Product and BU lead, FloQast (6 yrs)</div></td>
+<td>Director · Product</td>
+<td>Remote VP of Product, Head of Product or Senior Director, mission-driven B2B SaaS<div class="sub">Remote</div></td>
+<td class="num">63</td><td class="d">11-10</td><td class="sub">Grew Director to Sr Director and BU lead in accounting software.</td></tr>
+<tr class="tA"><td class="n">4</td>
+<td><b>Lead 4</b><div class="sub">Head of ML, Agentic Shopping, Shopify</div></td>
+<td>Director · AI & ML</td>
+<td>Engineering / applied AI leadership<div class="sub">Philadelphia area or remote</div></td>
+<td class="num">150</td><td class="d">10-19</td><td class="sub">Led software + ML engineers building Shopify&#x27;s Shop Agent.</td></tr>
+<tr class="tA"><td class="n">5</td>
+<td><b>Lead 5</b><div class="sub">Senior Director, Infrastructure and Platform Engineering</div></td>
+<td>Director · Platform</td>
+<td>Full-time VP or Director of infrastructure / platform<div class="sub">Not in snippet</div></td>
+<td class="num">92</td><td class="d">11-13</td><td class="sub">Role eliminated in restructure; says exactly which titles he wants.</td></tr>
+<tr class="tA"><td class="n">6</td>
+<td><b>Lead 6</b><div class="sub">VP of Engineering (ex-Comcast, DreamVu)</div></td>
+<td>VP · Engineering</td>
+<td>VP or Head of Engineering: software, cloud, data platforms<div class="sub">US remote or Philadelphia hybrid</div></td>
+<td class="num">101</td><td class="d">11-17</td><td class="sub">Founded a 28-person team across US/India/UK; cut incident time 40%.</td></tr>
+<tr class="tA"><td class="n">7</td>
+<td><b>Lead 7</b><div class="sub">Senior Director of Engineering, Homecare Homebase</div></td>
+<td>Director · Engineering</td>
+<td>VP, Sr Director or Director of Engineering<div class="sub">NW Arkansas hybrid or remote</div></td>
+<td class="num">116</td><td class="d">11-10</td><td class="sub">Healthcare SaaS, 3 teams, mobile + platform.</td></tr>
+<tr class="tA"><td class="n">8</td>
+<td><b>Lead 8</b><div class="sub">Co-founder &amp; CTO, Aon Intelligence; 19 yrs Microsoft</div></td>
+<td>C-level · AI & ML</td>
+<td>Director of Engineering leading a team that builds production AI<div class="sub">Greater Seattle hybrid or remote</div></td>
+<td class="num">11</td><td class="d">11-03</td><td class="sub">Shipped an AI medical scribe to 140 users; wants a hands-on team, not a big org chart.</td></tr>
+<tr class="tA"><td class="n">9</td>
+<td><b>Lead 9</b><div class="sub">Sr. Director, AI &amp; Innovation, Privia Health</div></td>
+<td>Director · AI & ML</td>
+<td>Director, Sr Director or VP in healthcare AI<div class="sub">Not in post excerpt</div></td>
+<td class="num">150</td><td class="d">10-03</td><td class="sub">Built an enterprise AI governance model; Geisinger, UiPath background.</td></tr>
+<tr class="tA"><td class="n">10</td>
+<td><b>Lead 10</b><div class="sub">VP, Data and AI, Macquarie</div></td>
+<td>VP · Data</td>
+<td>Next data / AI governance role<div class="sub">New York</div></td>
+<td class="num">26</td><td class="d">10-28</td><td class="sub">Stood up a regional data governance function. Note: bank VP titles often sit below tech VP scope.</td></tr>
+<tr class="tA"><td class="n">11</td>
+<td><b>Lead 11</b><div class="sub">SVP, Software Engineering, Publicis Media</div></td>
+<td>VP · Data</td>
+<td>Software engineering leadership<div class="sub">Not in post</div></td>
+<td class="num">26</td><td class="d">11-12</td><td class="sub">8 yrs running the data platform behind Publicis PeopleCloud. Post names no target role yet.</td></tr>
+<tr class="tA"><td class="n">12</td>
+<td><b>Lead 12</b><div class="sub">VP of Software Development</div></td>
+<td>VP · Engineering</td>
+<td>Full-time executive engineering role<div class="sub">Remote or hybrid</div></td>
+<td class="num">101</td><td class="d">11-03</td><td class="sub">100+ person orgs; generic post with no company or target named.</td></tr>
+<tr class="tA"><td class="n">13</td>
+<td><b>Lead 13</b><div class="sub">Head of Infrastructure &amp; AI Platform, Supio</div></td>
+<td>Director · Platform</td>
+<td>Infra / SRE leadership<div class="sub">Not in post</div></td>
+<td class="num">92</td><td class="d">11-11</td><td class="sub">Built the function in 10 months; agentic SRE.</td></tr>
+<tr class="tA"><td class="n">14</td>
+<td><b>Lead 14</b><div class="sub">Product Director, Charles Schwab (6.5 yrs)</div></td>
+<td>Director · Product</td>
+<td>Product leadership, transformation<div class="sub">Not in post</div></td>
+<td class="num">63</td><td class="d">11-16</td><td class="sub">Platform modernization and legacy retirement across operations, retail, data.</td></tr>
+<tr class="tB"><td class="n">15</td>
+<td><b>Lead 15</b><div class="sub">Customer operations and global product leader, Angi</div></td>
+<td>Director · Product</td>
+<td>Product or strategy leadership<div class="sub">Remote or Austin</div></td>
+<td class="num">63</td><td class="d">11-10</td><td class="sub">Ops + product mix; ex-Deloitte.</td></tr>
+<tr class="tB"><td class="n">16</td>
+<td><b>Lead 16</b><div class="sub">Director of Product Management, YouScience</div></td>
+<td>Director · Product</td>
+<td>Product leadership (edtech)<div class="sub">Utah (from post)</div></td>
+<td class="num">63</td><td class="d">11-02</td><td class="sub">Merged three acquired products into one platform.</td></tr>
+<tr class="tB"><td class="n">17</td>
+<td><b>Lead 17</b><div class="sub">Engineering leader across core suites, Salesloft</div></td>
+<td>Director · Engineering</td>
+<td>Director of Engineering, Sr EM or Staff Engineer<div class="sub">Not in post</div></td>
+<td class="num">116</td><td class="d">11-16</td><td class="sub">Open to a step down to Staff IC: a CDO would first agree one target level.</td></tr>
+<tr class="tB"><td class="n">18</td>
+<td><b>Lead 18</b><div class="sub">Engineering leader, Alivia (AI payment integrity)</div></td>
+<td>Director · AI & ML</td>
+<td>Engineering leadership<div class="sub">Not in snippet</div></td>
+<td class="num">150</td><td class="d">11-19</td><td class="sub">Built A360, live for Arizona Medicaid. Post page did not load; snippet only.</td></tr>
+<tr class="tB"><td class="n">19</td>
+<td><b>Lead 19</b><div class="sub">Enterprise analytics and strategy leader</div></td>
+<td>Director · Data</td>
+<td>Lead in analytics<div class="sub">Not in snippet</div></td>
+<td class="num">115</td><td class="d">11-14</td><td class="sub">Analytics &amp; BI subfunction. Post page did not load; snippet only.</td></tr>
+<tr class="tB"><td class="n">20</td>
+<td><b>Lead 20</b><div class="sub">Sr. Director, Platform (per headline)</div></td>
+<td>Director · Platform</td>
+<td>Engineering, Platform or Quality Engineering leadership<div class="sub">Not in post</div></td>
+<td class="num">92</td><td class="d">11-09</td><td class="sub">Three different directions in one post: a CDO would narrow this first.</td></tr></tbody></table></div></section>
+<section class="part" id="work"><h2>Three clients worked up with Wolf's method</h2>
+<p class="note">Read the work, not the title. Five questions in order: function, subfunction, main use case in the last 7 years, level, real must-haves. Every role below was open on the employer's own system on 5–6 Dec 2026 (Greenhouse, Ashby, Lever or Workday API). Profiles use only what each person posted; open questions go to the kickoff list.</p>
+<nav class="sub" style="margin-top:8px"><a href="#c0">Client A (eng leader, ex-Waymo)</a><a href="#c1">Client B (Sr Director, ex-Cloudera)</a><a href="#c2">Client C (product leader, ex-FloQast)</a></nav>
+<section class="client" id="c0"><h3>Client A (eng leader, ex-Waymo)</h3>
+<dl class="prof"><dt>Function</dt><dd>Software Engineering</dd><dt>Subfunction</dt><dd>Platform engineering (internal platforms + AI tooling other teams adopt)</dd>
+<dt>Main use case</dt><dd>Built internal platforms and moved a tooling org to agentic AI; a Gemini agent now triages driving events that used to be manual</dd><dt>Level</dt><dd>Director in scope: leads through managers (team size not in post)</dd>
+<dt>Industry</dt><dd>Autonomous vehicles (Waymo); earlier CTO of QLess (queue software, &gt;7 yrs ago)</dd><dt>Constraints</dt><dd>LA or remote; available January</dd></dl>
+<div class="cols"><div><h4>10 live roles, rated (checked 5–6 Dec)</h4><ol class="jobs"><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Life360</b> Director, AI Platforms <span class="pick">pick 1</span></div><p>Same function and subfunction: shared AI platform other engineers adopt (model routing, agent runtime, evals, &#x27;paved paths&#x27;). His main use case, done now. Director level, remote US. One must only partly shown: AI inference in production (serving, provider management). Lean Perfect if his Waymo agent ran on owned inference.</p></li><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>BILL</b> Director of Developer Productivity <span class="pick">pick 2</span></div><p>Same subfunction: internal developer platform plus rolling out AI coding tools across 300+ engineers. That is his adoption story. Tool musts (Kubernetes, ArgoCD, GitLab CI) not shown in his post. Open since July: CDO should reach the hiring manager, not just apply.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Samsara</b> Director, GTM AI Engineering <span class="pick">pick 3</span></div><p>Internal AI platform for Sales and Support is close to his use case, but the role is 50-60% hands-on coding and serves one business function. He leads through managers. Ask him first.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Podium</b> Senior Director of Engineering, AI Agents <span class="trap">trap 1 + 5</span></div><p>Shares the words (agents, evals) but the main job is a customer-facing AI product at revenue scale. His recent work is internal tooling. His customer product work (QLess) ended more than 7 years ago.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Snap</b> Director, ML &amp; AI Platform Engineering <span class="trap">trap 1</span></div><p>In LA, so tempting. But the main job is ML training and serving infrastructure (PyTorch, Ray, GPU serving) for hundreds of ML engineers, with 4+ years leading managers of managers in 50+ orgs. &#x27;Platform&#x27; and &#x27;AI&#x27; match as words only. Same as the material&#x27;s ML-platform example.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Hex</b> Engineering Director, Agent &amp; Analytics </div><p>Customer-facing agent product, and the post text says SF office 2 days a week (Ashby&#x27;s &#x27;remote&#x27; tag disagrees). Fails his location constraint.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Pinterest</b> Director, Agentic Ads Business Platform </div><p>Ads product for advertisers (core product, not internal platform), SF or Palo Alto office, no relocation help.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>GitLab</b> Director of Eng, Dedicated Infrastructure &amp; Platforms </div><p>Different subfunction (running single-tenant SaaS infrastructure) and FedRAMP / GovCloud delivery is a must he does not show.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Temporal</b> Director of Engineering, Compute </div><p>Compute fleet ownership with 10+ years live-site people management. Different main job. Also open since June.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Lyft</b> Senior Director, Infrastructure Engineering <span class="trap">trap 4</span></div><p>About 200 people across hosting, networking, storage, data and ML infra, reporting to the CTO. A big jump up in scope and a wider infra job than his.</p></li></ol></div>
+<aside><h4>Kickoff questions</h4><ol class="kick"><li>How many people and managers reported to you at Waymo? (decides Director vs Sr Director targets)</li><li>Would you take a 50% hands-on role? (Samsara asks for it)</li><li>Is LA office 4 days a week OK? (Snap) Is SF hybrid ever OK?</li><li>Customer-facing AI product or internal platform: which do you want more?</li></ol>
+<h4>Week 1 update to the client</h4><pre>Hi,
+
+Week 1 update.
+
+I went through 10 open roles in agentic AI and platform engineering that are LA or remote. Two fit you well, and I&#x27;d like your OK to go after them this week:
+
+1. Life360, Director of AI Platforms (remote). They&#x27;re building a shared AI platform that other engineering teams adopt. That is close to what you did at Waymo.
+2. BILL, Director of Developer Productivity (remote). They&#x27;re rolling out AI coding tools across 300+ engineers. It has been open since July, so we&#x27;ll reach the hiring manager directly as well as applying.
+
+I&#x27;m skipping Snap&#x27;s ML platform role even though it&#x27;s in LA. It&#x27;s mostly GPU training and serving infrastructure, which isn&#x27;t the work you&#x27;ve been doing, and it would weaken your story.
+
+Three quick questions so I can widen the search: how many people and managers reported to you at Waymo, would you consider a role that&#x27;s half hands-on coding, and is an SF hybrid role ever an option?
+
+Next update Friday.</pre>
+<h4>Follow-up to the hiring manager</h4><pre>Hi, I&#x27;m following up on Client A (eng leader, ex-Waymo)&#x27;s application for Director, AI Platforms. They led engineering through managers at Waymo, building internal platforms and AI tooling that other teams adopted, including a Gemini agent that took over manual triage of driving events. That&#x27;s close to the paved-path platform in your post. Is there a good time to talk this week?</pre></aside></div></section><section class="client" id="c1"><h3>Client B (Sr Director, ex-Cloudera)</h3>
+<dl class="prof"><dt>Function</dt><dd>Software Engineering building data infrastructure products (vendor side) / Data</dd><dt>Subfunction</dt><dd>Data streaming and movement platforms (Kafka, NiFi, MiNiFi, Flink), plus observability and security</dd>
+<dt>Main use case</dt><dd>Led the teams that build and ship streaming and data-movement products to Cloudera&#x27;s customers</dd><dt>Level</dt><dd>Senior Director: global org of ~175 across the Americas, Europe and India</dd>
+<dt>Industry</dt><dd>Enterprise data software vendor (Cloudera)</dd><dt>Constraints</dt><dd>Colorado; US or EU; remote OK; also interim or advisory</dd></dl><p class="judg"><b>Judgment call to check with you:</b> Vendor building Kafka products vs company running Kafka internally: same function? I treated it as the same function with a different main use case. This is the call I&#x27;d most like Raghav to check.</p>
+<div class="cols"><div><h4>10 live roles, rated (checked 5–6 Dec)</h4><ol class="jobs"><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Nike</b> Sr Director, SWE: Data Streaming Platforms &amp; Operational DBs <span class="pick">pick 1</span></div><p>Same level (lead through leaders, global) and the core is his: Kafka platforms, stream processing, schema management, replication. Not Perfect: operational databases at scale are half the role and he shows streaming only. Location Beaverton, remote not stated.</p></li><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Yugabyte</b> VP, Engineering (DBaaS) <span class="pick">pick 2</span></div><p>A data infrastructure vendor like Cloudera, owning production plus Security and SRE (he led observability and security). It asks for 35+ engineer orgs, and he has ~175, so the VP title is a fair step. Open-source company experience is a nice-to-have he has. Sunnyvale hybrid 2-3 days is the open question.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Pendo</b> Director of Engineering, Data Platform <span class="pick">pick 3</span></div><p>Main use case matches well: real-time ingestion at 50B events a day, Kafka. But it&#x27;s one level down (multiple teams vs his 175), and Raleigh hybrid. Worth it only if he says yes to Director.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Thomson Reuters</b> Sr. Director, Data Platform Engineering </div><p>Level fits and he has led India teams (delivery is centred in India). But hands-on Snowflake and AWS FinOps is a must he does not show, and the platform is an internal warehouse, not streaming.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Yugabyte</b> Director of Engineering, Core Database </div><p>The post says streaming and messaging leaders count, which helps. But it&#x27;s one level down, C/C++ systems depth is preferred, and it&#x27;s been open about 9 months.</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Lyft</b> Senior Director, Infrastructure Engineering </div><p>Level matches (~200 vs his ~175). But the job covers all infrastructure (networking, storage, Kubernetes hosting, mobile infra), and data is only one part. SF hybrid.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>GitLab</b> Director of Eng, Database Excellence <span class="trap">trap 4</span></div><p>3 EMs plus an operations manager is far below his scope, and hands-on PostgreSQL at scale is a must.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Chime</b> Director, Data Engineering </div><p>Internal data foundations for analytics and ML, one level down, SF onsite.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Lambda</b> Engineering Director, Storage <span class="trap">trap 1</span></div><p>&#x27;Data&#x27; and &#x27;platform&#x27; overlap, but the job is storage protocols and RDMA for GPU clusters. A different main use case.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>LeafLink</b> Head of Engineering <span class="trap">trap 2</span></div><p>&#x27;Head of Engineering&#x27; at an ~80-person marketplace company: the whole product engineering org for a different use case. The title sounds big but the scope is smaller.</p></li></ol></div>
+<aside><h4>Kickoff questions</h4><ol class="kick"><li>Would you relocate or commute for hybrid (Beaverton OR, Sunnyvale CA)?</li><li>Will you take a Director title if the scope is right? Most remote options are one level down.</li><li>Do you want to stay vendor-side (building the product) or move to running a platform inside a company?</li><li>Have you run operational databases (Postgres, NoSQL), or only streaming?</li></ol>
+<h4>Week 1 update to the client</h4><pre>Hi,
+
+Week 1 update.
+
+I looked at 10 open senior roles in data platforms and streaming. The closest match is Nike&#x27;s Senior Director of Data Streaming Platforms. It&#x27;s Kafka-centred, leading through leaders at your level. Yugabyte&#x27;s VP of Engineering is the other strong one: a data infrastructure vendor like Cloudera, and it asks for 35+ engineer orgs where you have run about 175.
+
+One honest note: I couldn&#x27;t find a single remote VP or Senior Director role in streaming this week. The remote ones are a level down. So I need two answers from you: would you do hybrid in Oregon or California, and would you take a Director title if the scope is right?
+
+Next update Friday.</pre>
+<h4>Follow-up to the hiring manager</h4><pre>Hi, I&#x27;m following up on Client B (Sr Director, ex-Cloudera)&#x27;s application for Senior Director, Data Streaming Platforms. They led a global org of about 175 at Cloudera that built Kafka, NiFi and Flink products for enterprise customers. Your team runs those same systems for Nike&#x27;s commerce and supply chain. Would a short call this week work?</pre></aside></div></section><section class="client" id="c2"><h3>Client C (product leader, ex-FloQast)</h3>
+<dl class="prof"><dt>Function</dt><dd>Product</dd><dt>Subfunction</dt><dd>Core product (customer-facing B2B SaaS)</dd>
+<dt>Main use case</dt><dd>Grew a business unit&#x27;s product at FloQast: software that helps accounting teams close the books (reconciliation, close management)</dd><dt>Level</dt><dd>Senior Director and BU lead (PM team size not in post)</dd>
+<dt>Industry</dt><dd>Accounting / finance SaaS</dd><dt>Constraints</dt><dd>Remote; VP, Head of Product or Sr Director; mission-driven B2B SaaS</dd></dl>
+<div class="cols"><div><h4>10 live roles, rated (checked 5–6 Dec)</h4><ol class="jobs"><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Affirm</b> Sr Director, Product Management (Financial Platforms) <span class="pick">pick 1</span></div><p>Her strongest match. The musts include financial ledgers or accounting systems, settlement, reconciliation and reporting. That is what FloQast&#x27;s product does, and she did it in the last 7 years at the same level. Not Perfect until she confirms leading ~15 PMs including managers, and 15+ years in PM.</p></li><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Foundant</b> VP, Product Management <span class="pick">pick 2</span></div><p>Mission-driven (software for grantmakers and nonprofits), remote, multi-product B2B SaaS. A step up in title but a portfolio scope close to a BU lead&#x27;s. One must to confirm: led PM, Product Owners and Design together.</p></li><li class="vGOOD"><div class="jh"><span class="verdict">GOOD</span>
+<b>Cayuse</b> VP of Product Management <span class="pick">pick 3</span></div><p>Remote, B2B multi-product, builds a PM team. Financial compliance in sponsored research is a nice-to-have she partly has. Research-admin domain is only a nice-to-have, so industry doesn&#x27;t block it (trap 3).</p></li><li class="vAVERAGE"><div class="jh"><span class="verdict">AVERAGE</span>
+<b>Distru</b> VP of Product (first) </div><p>ERP and accounting is a nice-to-have she has, but shipping AI product lines (MCP, agent builders) to production is a must she hasn&#x27;t shown. Team of 4 growing to 8, so the title is bigger than the scope.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Edmentum</b> VP of Product (Platform) <span class="trap">trap 2</span></div><p>Same title family, different subfunction: an internal platform and developer-facing product reporting to the CTO (APIs, data infrastructure). Her work is customer-facing product.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Mercury</b> Head of Product, Business Banking </div><p>Banking is the job itself (KYB, ACH, wire, FedNow). That&#x27;s a must, not industry colour. Finance adjacency isn&#x27;t enough.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>ServiceTitan</b> Head of Product, Fintech </div><p>Must: 10+ years in payments or consumer financing, plus P&amp;L and processor deal-making. A different main job.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>6sense</b> VP PM, Data </div><p>Data product strategy (vendors, licensing, entity matching), with 5+ years in data as a must.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>LaunchDarkly</b> VP, Product Management <span class="trap">trap 4</span></div><p>Runs the whole PM org with prior 20+ PM orgs required, at a developer-tools company. A big jump from a BU lead.</p></li><li class="vBAD"><div class="jh"><span class="verdict">BAD</span>
+<b>Patch</b> VP, Product </div><p>Also leads Engineering, in an ads and marketplace business. A different role shape.</p></li></ol></div>
+<aside><h4>Kickoff questions</h4><ol class="kick"><li>How many PMs and managers of PMs did you lead? (Affirm asks for ~15 including managers)</li><li>Did Design or Product Ops report to you? (Foundant must)</li><li>Have you shipped an AI product line to production? (Distru must)</li><li>What does &#x27;mission-driven&#x27; mean for you: nonprofit and education buyers, or more broadly?</li></ol>
+<h4>Week 1 update to the client</h4><pre>Hi,
+
+Week 1 update.
+
+I went through 10 open remote product leadership roles. Three fit you well:
+
+1. Affirm, Senior Director of Product, Financial Platforms. Their must-haves include ledgers, reconciliation and reporting, which is your FloQast work almost word for word.
+2. Foundant, VP Product Management. Software for grantmakers and nonprofits, so mission-driven, and a multi-product portfolio.
+3. Cayuse, VP Product Management. Research administration software, remote.
+
+To position you right for Affirm, I need one number: how many PMs, and managers of PMs, did you lead at FloQast? And did Design report to you? Foundant asks for that.
+
+Next update Friday.</pre>
+<h4>Follow-up to the hiring manager</h4><pre>Hi, I&#x27;m following up on Client C (product leader, ex-FloQast)&#x27;s application for Senior Director, Product Management (Financial Platforms). At FloQast, the client grew from Director to Senior Director and business unit lead, building reconciliation and close software for accounting teams. Your post asks for ledgers, reconciliation and reporting. Could we find 20 minutes this week?</pre></aside></div></section></section>
+<section class="part" id="quality"><h2>Quality check of the public interview feed</h2>
+<p class="note">wolfmentoring.com/interviews, read 5 Dec 2026: 4,760 records in the page data (4,741 unique), page headline 4,872+. Seen from outside, so some of this may be intentional. Script: src/audit.py.</p>
+<div class="finds">
+<div class="find"><h3>1. The "By company" ranking splits the same company</h3><p>JPMorganChase 25 + JPMC 6 + Jpmorganchase 1. Merged, JPMorgan has 32, which is #2, not #3. Amazon (Amazon 16 + Amazon Web Services (AWS) 6 + AWS 2 + Amazon (AWS) 1) has 25 and is missing from the top 8. 63 companies appear under more than one spelling.</p>
+<div class="pair"><div><h4>As shown</h4><table><tr><td>Visa</td><td class='num'>34</td></tr><tr><td>Capital One</td><td class='num'>28</td></tr><tr><td>JPMorganChase</td><td class='num'>26</td></tr><tr><td>Salesforce</td><td class='num'>25</td></tr><tr><td>Oracle</td><td class='num'>24</td></tr><tr><td>Walmart</td><td class='num'>23</td></tr><tr><td>American Express</td><td class='num'>21</td></tr><tr><td>Meta</td><td class='num'>21</td></tr></table></div><div><h4>Spellings merged</h4><table><tr><td>Visa</td><td class='num'>34</td></tr><tr><td>JPMorganChase</td><td class='num'>32</td></tr><tr><td>Capital One</td><td class='num'>28</td></tr><tr><td>Amazon</td><td class='num'>25</td></tr><tr><td>Salesforce</td><td class='num'>25</td></tr><tr><td>Oracle</td><td class='num'>24</td></tr><tr><td>Walmart</td><td class='num'>23</td></tr><tr><td>American Express</td><td class='num'>21</td></tr></table></div></div></div>
+<div class="find"><h3>2. Several clients on the same role</h3><p>96 roles since 1 Oct show two or more different application dates for the same company and title (250 all time); 5 of them have 3 or more application dates inside two weeks. Different apply dates suggest different clients, though big companies can reuse a title for separate openings.</p><ul><li><b>AXS</b>, SVP Data Engineering Data Science Analytics: 4 application dates, 10-26 to 11-02</li><li><b>SignalFire</b>, Head of Engineering Director VP VC Backed Startups: 4 application dates, 11-17 to 11-23</li><li><b>PayPal</b>, Director Debit Money Management Engineering: 3 application dates, 09-29 to 10-01</li><li><b>Salesforce</b>, Senior Manager Software Engineering REMOTE: 3 application dates, 09-29 to 10-02</li></ul>
+<p class="ask">Question for you: when two clients target one role, is there a rule for who goes, and does the hiring manager outreach change?</p></div>
+<div class="find"><h3>3. Interviews that fall out of the filters</h3><p>233 interviews have no discipline and 84 no seniority, so they never appear under "By discipline" or "By seniority". Examples: VP, Payments Strategy; Senior Manager - Member Foundations &amp; Innovation DE; Vice President, Intelligent Banking; Director, Packaging &amp; Monetization Strategy - Employee Experience Group. 60 records have no job link, and 2,045 have no "days after applying".</p></div>
+<div class="find"><h3>4. Marketing roles labelled Product</h3><p>15 product marketing roles sit under Product. The study material's six functions have no marketing, so by Wolf's own map these are outside Product.</p><ul><li>Director of Product Marketing | N-Power Medicine, Inc.</li><li>Director of Product Management and Marketing | PIC Wire &amp; Cable</li><li>Director of Radiology, Product Marketing | Aidoc</li><li>VP of Product Marketing | Motive</li><li>Director of Product Marketing | Exiger</li><li>Director of Product Marketing, XP Radiography and Fluoroscopy (RF) | Siemens Healthineers</li></ul></div>
+<div class="find"><h3>Checked and fine</h3><ul class="ok">
+<li>"450 in the last 30 days" matches: 452 in the feed, counting 31 interviews already scheduled after today.</li>
+<li>No negative or impossible timings. Median 10 days from applying to interview across 2,696 records with timing (day 7: 37% · day 10: 53% · day 14: 66% · day 21: 78% · day 30: 87% · day 36: 91%). Same shape as my 14 Nov read, so the follow-up rule holds: nudge on days 8–20, last nudge by day 36.</li>
+<li>Every record has a role, company and date.</li></ul></div>
+</div></section></main>
+<footer class="wrap">Shared copy: people are shown by role only. Full sources available on request. Sources: jobs/*.md (job checks), audit.json, leads.json.</footer>
+</body></html>

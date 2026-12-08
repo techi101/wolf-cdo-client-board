@@ -1,0 +1,636 @@
+[
+  {
+    "co": "Nike",
+    "domain": "nike.com",
+    "title": "Senior Director, Software Engineering - Data Streaming Platforms & Operational DBs",
+    "url": "https://careers.nike.com/en/senior-director-software-engineering-data-streaming-platforms-operational-dbs/job/R-92373",
+    "location": "Beaverton, Oregon (remote/hybrid policy not stated)",
+    "pay": "not stated",
+    "post": {
+      "function": "Data (runs the platforms that move and store company data)",
+      "subfunction": "Data engineering: streaming, integration and operational databases",
+      "main_use_case": "Set strategy, engineering and operations for Nike's Kafka-based streaming, data integration and operational database platforms used across commerce, supply chain and marketing.",
+      "level": "Senior Director; leads through leaders across geographies; size not stated",
+      "must_haves": [
+        "12+ years software, platform or data-infra engineering",
+        "5+ years leading orgs through managers and senior leaders, global/matrixed",
+        "Distributed systems, real-time platforms, high-volume transactions",
+        "Kafka platforms, stream processing, schema management, data contracts, replication",
+        "Relational and NoSQL databases at scale"
+      ],
+      "nice_to_haves": [
+        "Advanced degree in CS/SE/IS"
+      ],
+      "industry_size": "Public global sportswear company; size not stated. Industry not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Data: internal streaming and DB platforms",
+        "mark": "~"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Streaming, integration, operational DBs run for internal teams",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security",
+        "post": "Kafka streaming platforms and stream processing at scale",
+        "mark": "✓"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Senior Director leading through leaders, global",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Databases at scale only via Apache Trafodion (SQL engine) committer, 2016-21",
+        "post": "Relational + NoSQL at scale is a must",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": null,
+    "rationale": "GOOD. Close function: his teams build Kafka, NiFi and Flink products at Cloudera; Nike runs those same systems as an internal data platform. The streaming core is his work now, since 2021. Level matches: Senior Director of 175 across three regions, leading directors and managers, against a Senior Director leading through leaders globally. Not Perfect: operational databases at scale are half the role, and he shows only Apache Trafodion committer work (2016-21). Sportswear is not a must. Remote status not stated.",
+    "pick": 1,
+    "cdo_action": "Apply and reach the hiring manager; ask Gunnar first whether Beaverton on-site is OK.",
+    "changed": null
+  },
+  {
+    "co": "Yugabyte",
+    "domain": "yugabyte.com",
+    "title": "VP, Engineering (DBaaS)",
+    "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4727253006",
+    "location": "Sunnyvale, CA, hybrid 2-3 days a week",
+    "pay": "$280,000-$310,000 cash incl. variable + equity",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering + reliability of a managed database service",
+      "main_use_case": "Lead the teams that build and run every managed form of YugabyteDB, own production, and own the Security and SRE charters for the DBaaS org.",
+      "level": "VP of a global org of engineers, managers and SREs; headcount not stated; must: prior orgs of 35+; reports to SVP Engineering",
+      "must_haves": [
+        "15+ years SWE; several years leading managers and orgs of 35+ across locations",
+        "Built and operated a mission-critical cloud service/SaaS, ideally data infra",
+        "Owned or partnered with Security and SRE (incidents, SLOs, SOC 2/ISO 27001)",
+        "Distributed systems and fault-tolerant design",
+        "Public cloud, K8s, Terraform, Prometheus, CI/CD, PostgreSQL"
+      ],
+      "nice_to_haves": [
+        "Stateful distributed systems or databases",
+        "BYOC or hybrid deployment",
+        "Open-source company experience"
+      ],
+      "industry_size": "Venture-backed distributed database company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering at a data-infra vendor",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Build and run a managed database service",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security; operating a cloud service not shown",
+        "post": "Build and operate DBaaS, own production + Security/SRE",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "VP; must 35+ engineer orgs",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "K8s, Terraform, Prometheus, PostgreSQL, SOC 2 not shown; open source (Apache committer) is a nice-to-have he has",
+        "post": "Tool stack is a must",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": null,
+    "rationale": "GOOD. Same function: Software Engineering at a data-infrastructure vendor, like Cloudera. His teams build distributed data products and platform security now (IAM, cryptography, since 2021), close to owning DBaaS production plus the Security and SRE charters. Level fits: the must is orgs of 35+ and he leads 175, so VP is a fair step. Not Perfect: running a live cloud service, SOC 2 and the K8s/Terraform/PostgreSQL stack are not shown. Open-source experience is a nice-to-have he has (Apache committer, 2012-21).",
+    "pick": 2,
+    "cdo_action": "Ask Gunnar about Sunnyvale hybrid 2-3 days; if yes, apply and reach the SVP Engineering.",
+    "changed": null
+  },
+  {
+    "co": "Pendo",
+    "domain": "pendo.io",
+    "title": "Director of Engineering, Data Platform",
+    "url": "https://job-boards.greenhouse.io/pendo/jobs/8822008002",
+    "location": "Raleigh, NC, hybrid 3 days a week",
+    "pay": "$235,000-$280,000 (North Carolina)",
+    "post": {
+      "function": "Data",
+      "subfunction": "Data engineering (ingestion, batch, query engine behind the product)",
+      "main_use_case": "Lead the teams that own Pendo's data platform: real-time ingestion, batch pipelines and the analytics query engine at 50B+ events a day.",
+      "level": "Director of 'multiple engineering teams'; size not stated",
+      "must_haves": [
+        "Several years managing managers or multiple teams in high-growth SaaS",
+        "Large-scale data-intensive distributed systems (~50B+ events/day, PB scale)",
+        "Real-time ingestion, batch and query systems",
+        "Infra cost and financial acumen",
+        "Pub/Sub, Kafka, SQS; Kubernetes; multi-cloud (GCP valued)"
+      ],
+      "nice_to_haves": [
+        "Firestore or similar"
+      ],
+      "industry_size": "Venture-backed product analytics SaaS; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Data: platform behind a SaaS product",
+        "mark": "~"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Data engineering: ingestion and query",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security",
+        "post": "Real-time ingestion with Kafka at 50B events/day",
+        "mark": "✓"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Director of multiple teams, size not stated",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Infra cost acumen, Kubernetes, GCP not shown",
+        "post": "Musts",
+        "mark": "~"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": "4. Level, both ways (one down)",
+    "rationale": "AVERAGE. Close function: Pendo's platform moves and queries event data with Kafka, the streaming his Cloudera teams build products for, now. The main use case, real-time ingestion at 50B+ events a day, fits his Kafka and NiFi work. But the level is one down: a Director of 'multiple teams', size not stated, against his Senior Director role over 175 people and directors. Infra cost acumen and Kubernetes are musts he does not show. Raleigh hybrid, 3 days a week.",
+    "pick": 3,
+    "cdo_action": "Ask Gunnar if he takes a Director title and Raleigh hybrid; apply only on yes.",
+    "changed": null
+  },
+  {
+    "co": "Thomson Reuters",
+    "domain": "thomsonreuters.com",
+    "title": "Sr. Director, Data Platform Engineering",
+    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Sr-Director--Data-Platform-Engineering_JREQ205255",
+    "location": "New York, NY or Eagan, MN; hybrid",
+    "pay": "$158,900-$295,100 base (most US); $183,100-$340,000 (higher-cost locations)",
+    "post": {
+      "function": "Data",
+      "subfunction": "Data engineering (enterprise data platform)",
+      "main_use_case": "Own end-to-end delivery of TR's enterprise data platform: ingestion, data trust and certification, governed access for CRM and AI agents, Snowflake cost and chargeback.",
+      "level": "Senior Director; leaders of leaders across US and India (delivery centred in India); size not stated",
+      "must_haves": [
+        "15+ years data platform engineering",
+        "5+ years leading multi-team, multi-geo orgs incl. leaders of leaders",
+        "Ran production data platforms to SLAs with incident management",
+        "Hands-on Snowflake and AWS incl. FinOps and chargeback",
+        "Vendor and contract negotiation; budget work with Finance"
+      ],
+      "nice_to_haves": [
+        "Ingestion across batch, streaming and SaaS sources",
+        "Data contracts and governed access for AI agents",
+        "Data quality and lineage"
+      ],
+      "industry_size": "Public information company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Data: internal enterprise data platform",
+        "mark": "~"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Data engineering: warehouse, governance, cost",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security; no internal warehouse or Snowflake work shown",
+        "post": "Run an internal Snowflake platform end to end",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21); teams in Bengaluru, Mumbai, Pune",
+        "post": "Leaders of leaders, US + India",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Snowflake, AWS FinOps and SLA operation not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": null,
+    "rationale": "AVERAGE. Close function, but the main job is running an internal enterprise data platform on Snowflake: data trust, governed access and cost chargeback. His Cloudera teams build streaming products; streaming ingestion is only a nice-to-have here. Level matches well: Senior Director leading leaders across US and India, against his 175-person org with major teams in Bengaluru, Mumbai and Pune. Hands-on Snowflake and AWS FinOps, plus running platforms to SLAs, are musts he does not show. Hybrid NY or Eagan.",
+    "pick": null,
+    "cdo_action": "Ask Gunnar if he has Snowflake/AWS cost work not on LinkedIn; otherwise skip.",
+    "changed": null
+  },
+  {
+    "co": "Yugabyte",
+    "domain": "yugabyte.com",
+    "title": "Director of Engineering, Core Database",
+    "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4655788006",
+    "location": "Sunnyvale, CA",
+    "pay": "$220,000-$250,000 cash incl. variable + equity",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering of the core database engine",
+      "main_use_case": "Own the architecture and delivery of YugabyteDB's core layers: storage engine, distributed transactions, Raft consensus, multi-region replication.",
+      "level": "Director or senior EM over 'high-performing engineering teams'; size not stated",
+      "must_haves": [
+        "10+ years SWE; 3+ years as Director or senior EM",
+        "Led teams building large-scale distributed backend systems (streaming/messaging platforms count; no DB build needed)",
+        "Owns production quality end to end",
+        "Deep systems background (replication, consensus, transactions) or DB internals",
+        "C/C++ systems programming (strongly preferred)"
+      ],
+      "nice_to_haves": [
+        "not captured"
+      ],
+      "industry_size": "Venture-backed distributed database company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering at a DB vendor",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Product engineering of DB core",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security; Apache Trafodion SQL engine committer 2016-21",
+        "post": "Core DB layers; streaming leaders explicitly count",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Director, team size not stated",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "C/C++ not shown (strongly preferred, not a hard must)",
+        "post": "Systems depth",
+        "mark": "~"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": "4. Level, both ways (one down)",
+    "rationale": "AVERAGE. Same function and close subfunction: product engineering at a database vendor, like his Cloudera work. The post says streaming and messaging leaders count, which fits his Kafka and Flink products now, and he was an Apache Trafodion SQL engine committer until 2021. But the level is one down: a Director over teams of unstated size, against his 175-person org. C/C++ systems depth is strongly preferred and not shown. Open about 9 months, Sunnyvale.",
+    "pick": null,
+    "cdo_action": "Ask Gunnar about a Director title and Sunnyvale; low priority.",
+    "changed": null
+  },
+  {
+    "co": "Lyft",
+    "domain": "lyft.com",
+    "title": "Senior Director, Infrastructure Engineering",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8957597002",
+    "location": "San Francisco, CA; hybrid in-office",
+    "pay": "$246,560-$308,200 base (SF) + equity + bonus",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering (all infrastructure)",
+      "main_use_case": "Lead all of Lyft's infrastructure (hosting/K8s, data infra and databases, developer platform, mobile infra, AI/ML infra) and its cloud budget.",
+      "level": "Senior Director: about 200 engineers, EMs and senior leaders; reports to the CTO",
+      "must_haves": [
+        "High-availability infra (networking, storage, K8s)",
+        "Deep experience in several of: data infra, developer platforms, mobile infra, ML/AI infra",
+        "Owned a large cloud budget with efficiency results",
+        "Led managers of managers at comparable scale through migrations"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Public rideshare company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Platform engineering across all infra",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Cloudera, Aug 2021-now: leads engineering for Kafka, NiFi, Flink products (~$120M revenue) plus platform security; data infra only, as a vendor",
+        "post": "Run all infra; data is one part",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Senior Director, about 200 people",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Cloud budget ownership and networking/storage/K8s not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": null,
+    "rationale": "AVERAGE. Same function, and the level matches: Senior Director of about 200 people leading managers of managers, against his 175-person global org. But the main job covers all of Lyft's infrastructure: networking, storage, Kubernetes hosting, developer platform, mobile and ML infra. Data infra, his area, is only one part, and he built it as a vendor product rather than running it. Owning a large cloud budget is a must he does not show. SF hybrid.",
+    "pick": null,
+    "cdo_action": "Ask Gunnar about SF hybrid and cloud-budget ownership; apply only if both are yes.",
+    "changed": null
+  },
+  {
+    "co": "LeafLink",
+    "domain": "leaflink.com",
+    "title": "Head of Engineering",
+    "url": "https://job-boards.greenhouse.io/leaflink/jobs/8713754002",
+    "location": "Remote",
+    "pay": "$240,000-$270,000 base",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering (whole engineering org of a B2B marketplace)",
+      "main_use_case": "Lead the whole engineering org (architecture, org design, budget, SOC 2, culture) for a B2B wholesale marketplace on event-driven, distributed K8s/AWS systems.",
+      "level": "Head of Engineering reporting to executive leadership; headcount not stated, culture 'past 80 people'",
+      "must_haves": [
+        "12+ years SWE, 7+ years leading engineering managers",
+        "Marketplaces or enterprise platforms; large-scale infra or distributed systems",
+        "Built an eng org from the ground up or through a scaling inflection",
+        "Technical vision trusted by execs and board"
+      ],
+      "nice_to_haves": [
+        "E-commerce, B2B SaaS or marketplace experience"
+      ],
+      "industry_size": "B2B cannabis wholesale platform; size not stated. Industry is only nice to have."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Product engineering of a marketplace app",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Runs a 175-person enterprise-platform eng org (2021-now); built teams from scratch (2017-18)",
+        "post": "Run the whole eng org of a B2B marketplace",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Head of the whole org, 'past 80 people'",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "7+ years leading managers (since 2017), enterprise platforms, distributed systems: shown",
+        "post": "Musts",
+        "mark": "✓"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": "2. Matching titles",
+    "rationale": "AVERAGE. Same function, Software Engineering, and he meets the musts as far as shown: about 9 years leading managers at Cloudera (2017-now), enterprise platforms and distributed systems, and building teams from scratch. The main job, running a whole marketplace engineering org, differs from his data-infrastructure products, and the 'Head of Engineering' title hides a smaller org: 'past 80 people' against his 175. Marketplace experience is only nice to have. Remote, but posted in August.",
+    "pick": null,
+    "cdo_action": "Ask Gunnar if a smaller whole-org Head role interests him; if yes, apply and reach the CEO.",
+    "changed": "BAD to AVERAGE: the profile shows he meets the musts (7+ years leading managers, enterprise platforms, distributed systems, built teams from scratch); the gaps are use case and size, not a different job."
+  },
+  {
+    "co": "GitLab",
+    "domain": "gitlab.com",
+    "title": "Director of Engineering, Database Excellence",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8853843002",
+    "location": "Remote, US or Canada",
+    "pay": "$230,400-$345,600 (US)",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Reliability and operations (production datastores)",
+      "main_use_case": "Set direction for, and own capacity and availability of, the datastores behind GitLab.com, self-managed and Dedicated, PostgreSQL first.",
+      "level": "Director: 3 Engineering Managers plus an Operations Manager; reports to the VP of Data Engineering",
+      "must_haves": [
+        "Led managers of managers",
+        "Hands-on PostgreSQL at scale",
+        "Led backend teams owning production infra with SRE practices",
+        "Software customers self-manage",
+        "Led globally distributed remote teams; async writing"
+      ],
+      "nice_to_haves": [
+        "Redis, ClickHouse, OpenSearch, GCP, K8s, Terraform, Chef, FinOps, AI-assisted engineering"
+      ],
+      "industry_size": "Public DevSecOps company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Running production datastores",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "No PostgreSQL operation shown",
+        "post": "Own PostgreSQL capacity and availability",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "3 EMs + 1 Ops Manager",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Self-managed software and global teams: yes; hands-on PostgreSQL: no",
+        "post": "Musts",
+        "mark": "~"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "4. Level, both ways",
+    "rationale": "BAD. Same function, but the main job is running GitLab's production datastores, PostgreSQL first, which is reliability and operations, not the streaming products his Cloudera teams build. Hands-on PostgreSQL at scale is a must he does not show. The level is well down: 3 Engineering Managers and an Operations Manager, against his 175-person org with directors under him. He does fit the self-managed software and global remote musts, but they do not close the gap.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Chime",
+    "domain": "chime.com",
+    "title": "Director, Data Engineering",
+    "url": "https://boards.greenhouse.io/chime/jobs/8765690002",
+    "location": "San Francisco, CA (onsite)",
+    "pay": "$269,000-$373,000 base",
+    "post": {
+      "function": "Data",
+      "subfunction": "Data engineering (internal data foundations)",
+      "main_use_case": "Lead Data Foundations & Insights, the internal data foundations that Chime's product, analytics and AI work runs on.",
+      "level": "Director leading EMs and staff engineers; size not stated",
+      "must_haves": [
+        "Led eng orgs through managers",
+        "Senior cross-functional partnerships",
+        "Modern data architecture: ingestion to serving for analytics and ML/AI",
+        "Multi-year technical strategy and investment case to execs",
+        "Architecture tradeoffs (batch vs real-time, build vs buy)"
+      ],
+      "nice_to_haves": [
+        "Data foundations for AI/LLM tools",
+        "Fintech or regulated industry"
+      ],
+      "industry_size": "Public consumer fintech; size not stated. Fintech is only nice to have."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Data: internal data foundations",
+        "mark": "~"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Data engineering for analytics and ML",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Builds data products for customers; no internal analytics/ML data foundations shown",
+        "post": "Internal data foundations for analytics and AI",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Director, EMs and staff engineers, size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Leading through managers, strategy to execs: shown",
+        "post": "Musts",
+        "mark": "✓"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": null,
+    "rationale": "BAD. Close function, different main job: Chime wants internal data foundations that its analytics and AI teams use, from ingestion to serving. His Cloudera work, now, builds streaming products for outside customers; he shows no internal analytics or ML data platform. The level is likely down: a Director of EMs and staff engineers, size not stated, against his 175-person org. He meets the leadership musts. Fintech is only nice to have. SF onsite, far from Colorado.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Lambda",
+    "domain": "lambda.ai",
+    "title": "Engineering Director - Storage",
+    "url": "https://jobs.ashbyhq.com/Lambda/ffa7f597-3138-40b9-8144-564d8b739ab0",
+    "location": "Bellevue, WA office (Ashby: hybrid)",
+    "pay": "$378K-$560K (multiple ranges)",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering (storage for GPU AI cloud)",
+      "main_use_case": "Own strategy, architecture and operations of Lambda's storage platform (high-performance, object, block, control plane) for GPU AI workloads.",
+      "level": "Director; 'build and lead the team', size not stated",
+      "must_haves": [
+        "10+ years SWE and storage infra, 5+ in management",
+        "Led at least one storage protocol reliably at scale (object, block, parallel/distributed FS)",
+        "Network fundamentals for storage, especially RDMA",
+        "Cross-org communication; product mindset"
+      ],
+      "nice_to_haves": [
+        "AI training workloads",
+        "Exabyte-scale storage",
+        "NVIDIA hardware roadmap"
+      ],
+      "industry_size": "AI cloud, 500+ employees (per post). Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds data-infrastructure products Cloudera sells)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Product engineering of streaming/data-movement + security products (Kafka, NiFi, MiNiFi, Flink, IAM, cryptography)",
+        "post": "Storage platform for GPU clusters",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "No storage protocol or RDMA work shown",
+        "post": "Object/block/parallel FS storage at scale",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director, 175-person global org (Americas, Europe, India), develops directors and managers (2021-now); Director of 45 (2018-21)",
+        "post": "Director, size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Storage protocols, RDMA not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('data', 'platform')",
+    "rationale": "BAD. Same function, different main job: storage protocols and RDMA networking for GPU clusters, not data streaming. His Cloudera teams, now, build Kafka, NiFi and Flink products; he shows no object, block or parallel file system storage at scale, which is a must, and no RDMA. Level is unclear: a Director building a team of unstated size, against his 175-person org. 'Data platform' words overlap, but the job does not. Bellevue office.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  }
+]

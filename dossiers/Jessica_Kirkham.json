@@ -1,0 +1,95 @@
+{
+ "name": "Jessica Kirkham",
+ "location": "Celina, Texas, US",
+ "headline": "Director of Product Transformation: Organizing the Chaos",
+ "total_experience": "16 years 3 months",
+ "employers": [
+  {
+   "company": "Charles Schwab",
+   "domain": "schwab.com",
+   "title": "Director of Product, Schwab Data",
+   "from": "2024-01",
+   "to": "2026-11",
+   "note": "Led modernisation of critical data platforms and retirement of legacy technology; set governance, operating model and roadmaps; directed product strategy for enterprise data capabilities. Role ended in a restructuring (post)."
+  },
+  {
+   "company": "Charles Schwab",
+   "domain": "schwab.com",
+   "title": "Director of Product, Segmentation Optimization",
+   "from": "2022-12",
+   "to": "2024-01",
+   "note": "Led a Tier 1 initiative across 10 technology platforms for client segmentation and eligibility."
+  },
+  {
+   "company": "Charles Schwab",
+   "domain": "schwab.com",
+   "title": "Director of Product, Business Strategy",
+   "from": "2020-06",
+   "to": "2022-12",
+   "note": "Managed product managers transforming banking, brokerage and investment operations across 8 platforms and 12+ engineering teams; found $15M potential efficiency over 24 months."
+  },
+  {
+   "company": "Hilton",
+   "domain": "hilton.com",
+   "title": "Senior Manager Enterprise Data and Analytics",
+   "from": "2018-02",
+   "to": "2020-06",
+   "note": "Led senior project managers and Scrum Masters delivering 15 enterprise data and analytics initiatives."
+  },
+  {
+   "company": "Hilton",
+   "domain": "hilton.com",
+   "title": "Senior Manager IT Training",
+   "from": "2017-07",
+   "to": "2018-02",
+   "note": "Designed enterprise-wide Agile and product delivery training."
+  }
+ ],
+ "resume": {
+  "function": "Product",
+  "subfunction": "Platform product",
+  "use_cases": [
+   {
+    "problem": "Schwab's critical data platforms ran on legacy technology.",
+    "did": "Led the modernisation and retirement of legacy tech, set governance, delivery standards and roadmaps, and owned product priorities for enterprise data capabilities."
+   },
+   {
+    "problem": "Client segmentation and eligibility were spread across 10 technology platforms.",
+    "did": "Led the Tier 1 initiative to enable better segmentation and differentiated client experiences, with backlog, dependency and cross-team planning."
+   },
+   {
+    "problem": "Banking, brokerage and investment operations (account opening, transfers) were manual and slow.",
+    "did": "Led PMs across 8 platforms and 12+ engineering teams on automation, identifying $15M potential efficiency over 24 months."
+   }
+  ],
+  "who_for": "Mostly inside customers: operations, business and data teams at a 20,000 to 30,000 person firm; company-wide data platforms. Segmentation work served outside clients' experiences. Users or teams served by the data platform: not stated (null).",
+  "level": "Director",
+  "level_evidence": "Owns a whole area (enterprise data capabilities) at a large firm, which is Director scope by ownership. But she 'built and managed PMs' with no count (null), and her latest role says it ran on 'significant indirect leadership'; by people she may be Senior Manager. 12+ engineering teams were influenced, not led.",
+  "industry": "Financial services (brokerage, banking); earlier hospitality (Hilton)",
+  "size_stage": "Large, mature enterprise: Charles Schwab 20,000 to 30,000 employees; Hilton 20,000 to 30,000.",
+  "recent": "Schwab (2020 to Nov 2026) and Hilton enterprise data role (ended June 2020) count fully. Hilton training and portfolio roles ended 2017 to Feb 2018, more than 7 years ago, so they count for less."
+ },
+ "title_vs_scope": "Director title, but the latest role names no direct reports and leans on indirect leadership; confirm PM headcount before searching Director-of-PMs roles.",
+ "wise_wolf": "Decide if hiring managers will read her as a product leader or a program and transformation leader; her bullets lean to governance and roadmaps, so lead with the product decisions she made on Schwab's data platform.",
+ "target_roles": [
+  "Director of Product Management, Data Platform",
+  "Director, Platform Product (internal operations and data platforms, financial services)",
+  "Director of Product, Enterprise Data and Modernization"
+ ],
+ "avoid_roles": [
+  "Director of Data Engineering: trap 1, matching words 'data platform'; she directed product and programs, not the engineers who build pipelines",
+  "VP Product for a consumer app (Core product): different subfunction and a level jump (trap 4)"
+ ],
+ "pitch": "Jessica ran product for Schwab's enterprise data platforms until November 2026, retiring legacy technology and setting the roadmap and operating model across many technology and business teams at a 20,000 person firm. Before that she led a Tier 1 segmentation program across 10 platforms and an operations automation portfolio across 12+ engineering teams.",
+ "risks": [
+  "Reads as program management: bullets stress governance and alignment more than product choices.",
+  "No PM headcount; level could be read as Senior Manager.",
+  "Location: Celina, Texas; remote or DFW preference not stated."
+ ],
+ "kickoff_questions": [
+  "How many product managers reported to you directly in each Schwab role?",
+  "Which legacy data platforms did you retire, and how many teams or users moved to the new ones?",
+  "Product leadership or transformation and program leadership: which do you want us to search first?",
+  "Remote only, or DFW onsite too?"
+ ]
+}

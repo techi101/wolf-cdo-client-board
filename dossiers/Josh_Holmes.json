@@ -1,0 +1,94 @@
+{
+  "name": "Josh Holmes",
+  "location": "Duvall, Washington, United States (Greater Seattle)",
+  "headline": "Mission-Driven Tech Leader | Architecting Equity Through Innovation | CTO | Microsoft Veteran | Nonprofit Champion",
+  "total_experience": "30 years 5 months",
+  "employers": [
+    {
+      "company": "Aon Intelligence",
+      "domain": null,
+      "title": "CTO (co-founder, per post)",
+      "from": "2025-07",
+      "to": "present (looking, per Nov 2026 post)",
+      "note": "1-10 person firm; architect and hands-on lead for a GenAI platform (RAG, evaluation, Azure ML) for a global industrial client; post says he shipped an AI medical scribe to 140 users."
+    },
+    {
+      "company": "Seattle GiveCamp",
+      "domain": "seattlegivecamp.org",
+      "title": "President (volunteer)",
+      "from": "2019-12",
+      "to": "present",
+      "note": "Runs a volunteer nonprofit hackathon serving 20+ nonprofits with 200+ volunteers a year."
+    },
+    {
+      "company": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "Principal Engineering Manager, Media and Communications, CSE",
+      "from": "2022-07",
+      "to": "2024-07",
+      "note": "Led dev teams across the Americas building with Fortune 100 media and communications customers; then Architect (2024 to 2025)."
+    },
+    {
+      "company": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "Principal Software Engineer Lead",
+      "from": "2019-07",
+      "to": "2022-07",
+      "note": "Led a team coding hand in hand with customers on their biggest projects."
+    },
+    {
+      "company": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "Chief Engineer, Commercial Software Engineering Americas",
+      "from": "2017-07",
+      "to": "2018-03",
+      "note": "Drove engineering excellence across 250 engineers (influence; reporting lines not stated)."
+    }
+  ],
+  "resume": {
+    "function": "AI and ML",
+    "subfunction": "AI products",
+    "use_cases": [
+      {
+        "problem": "Clinicians spent time writing notes by hand.",
+        "did": "Shipped an AI medical scribe to 140 users (post; 2025 to 2026)."
+      },
+      {
+        "problem": "A global industrial client's product teams could not find answers across SharePoint, Confluence, wikis and PDFs.",
+        "did": "Architected a GenAI platform with retrieval (RAG), traceable citations and model evaluation, and advised its build hands-on (2025 to now)."
+      },
+      {
+        "problem": "Microsoft's Fortune 100 media and communications customers needed hard engineering projects delivered.",
+        "did": "Led dev teams across the Americas building with them (2022 to 2024; team size not stated)."
+      }
+    ],
+    "who_for": "Outside customers: the industrial client's enterprise product teams, 140 scribe users, and Microsoft's Fortune 100 customers. Client team sizes not stated.",
+    "level": "Manager",
+    "level_evidence": "Recent people leadership: Principal Engineering Manager at Microsoft, team size not stated. CTO title is at a 1-10 person firm, so Manager or below in scope. The 250-engineer Chief Engineer role was influence, not stated reports, and ended 2018. He says he wants a hands-on team, not a big org.",
+    "industry": "IT services and AI consulting; customers in industrial technology, healthcare and media.",
+    "size_stage": "Aon Intelligence: Small young startup (1-10, founded 2024). Microsoft: Large, mature.",
+    "recent": "Aon Intelligence and Microsoft from 2019 count fully. The 250-engineer Chief Engineer role ended March 2018, more than 7 years ago, and counts for less."
+  },
+  "title_vs_scope": "CTO title at a 1-10 person firm; scope is architect plus small hands-on team, which is Manager level.",
+  "wise_wolf": "Sell him for what he asks for, a hands-on Director or Engineering Manager role over one AI product team, using the shipped scribe and RAG platform; do not let the CTO title push him toward big org charts.",
+  "target_roles": [
+    "Director of Engineering, Applied AI (startup, one to two teams)",
+    "Principal Engineering Manager, Generative AI",
+    "Engineering Manager, AI Products (healthcare AI)"
+  ],
+  "avoid_roles": [
+    "CTO or VP Engineering at a scale-up: the title matches but scope is far bigger than his recent teams (trap 2)",
+    "Director of ML Platform or Modeling (training models, GPU infra): shares 'ML' and 'AI' words but he builds apps on top of models (trap 1)"
+  ],
+  "pitch": "Josh shipped an AI medical scribe to 140 users and architected a GenAI search platform with cited answers for a global industrial company in the last year. Before that he led customer engineering teams at Microsoft for Fortune 100 media and communications companies. He wants to lead a hands-on team that builds production AI.",
+  "risks": [
+    "CTO title may confuse recruiters about level; recent team sizes unknown",
+    "Much of his Microsoft work was consulting-style engineering with customers, not owning one product",
+    "Location: Greater Seattle hybrid or remote"
+  ],
+  "kickoff_questions": [
+    "How many engineers did you lead at Microsoft and at Aon Intelligence?",
+    "For the medical scribe: who were the 140 users, what did it save, and what did you build yourself?",
+    "Are you open to Engineering Manager titles at large companies if the team builds production AI?"
+  ]
+}

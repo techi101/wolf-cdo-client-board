@@ -1,0 +1,94 @@
+{
+ "name": "Alexander Weisman",
+ "location": "St. Louis, Missouri, US",
+ "headline": "Enterprise Analytics & Strategy Leader | AI-Enabled Transformation | Executive Decision Support | BI & Data Governance | Operational Excellence",
+ "total_experience": "12 years (profile; About says 13+)",
+ "employers": [
+  {
+   "company": "Wells Fargo",
+   "domain": "wellsfargo.com",
+   "title": "Senior Analytics Consultant",
+   "from": "2024-05",
+   "to": "present",
+   "note": "Current role; no duties listed."
+  },
+  {
+   "company": "PRA Group",
+   "domain": "pragroup.com",
+   "title": "Team Lead, Investment Analytics",
+   "from": "2022-09",
+   "to": "2024-04",
+   "note": "Led 3 analysts forecasting bid pricing on 300+ charged-off debt portfolios worth $130M; Power BI, Python, R, SQL, dbt."
+  },
+  {
+   "company": "Schnucks Markets",
+   "domain": "schnucks.com",
+   "title": "Data Scientist",
+   "from": "2021-09",
+   "to": "2022-09",
+   "note": "Forecast employee attrition within +/- 3%; automated manual reporting (Alteryx, Snowflake); executive dashboards in Tableau and Power BI."
+  },
+  {
+   "company": "MilliporeSigma",
+   "domain": "sigmaaldrich.com",
+   "title": "Pricing Business Partner, Global MSX",
+   "from": "2019-06",
+   "to": "2021-09",
+   "note": "Automated pricing scorecards that raised average selling price realisation 4.3% a year; KPIs in Tableau."
+  },
+  {
+   "company": "Vanliner Insurance Company",
+   "domain": "vanliner.com",
+   "title": "Underwriter",
+   "from": "2016-08",
+   "to": "2019-05",
+   "note": "Pricing and risk analysis; secured $2M+ new premium in 12 months."
+  }
+ ],
+ "resume": {
+  "function": "Data",
+  "subfunction": "Analytics & BI",
+  "use_cases": [
+   {
+    "problem": "PRA Group had to price bids on charged-off debt portfolios.",
+    "did": "Led 3 analysts forecasting bid pricing on 300+ portfolios worth $130M, with Power BI, Python and R dashboards."
+   },
+   {
+    "problem": "Schnucks reporting was manual and attrition was hard to plan for.",
+    "did": "Automated reporting with Alteryx and Snowflake and forecast attrition within +/- 3%."
+   },
+   {
+    "problem": "MilliporeSigma pricing lacked clear scorecards.",
+    "did": "Automated pricing scorecards, raising average selling price realisation 4.3% a year."
+   }
+  ],
+  "who_for": "Inside customers: investment, pricing and executive teams; single teams rather than whole-company platforms. Number of dashboard users not stated (null).",
+  "level": "Manager",
+  "level_evidence": "Peak scope is a team lead of 3 analysts (below the Manager band of 5 to 10); current Wells Fargo role is an individual contributor title. The headline 'Enterprise Analytics Leader' and the lead file's Director tag are well above the evidence.",
+  "industry": "Financial services (banking, debt buying); earlier grocery retail, life sciences pricing, insurance",
+  "size_stage": "Wells Fargo large, mature, 100,000 to 200,000; PRA Group mid, 1,000 to 2,000, mature public; Schnucks size not in profile.",
+  "recent": "Wells Fargo, PRA, Schnucks and MilliporeSigma (2019 to now) count fully. Vanliner underwriting ended May 2019, more than 7 years ago, so it counts for less."
+ },
+ "title_vs_scope": "Headline says enterprise analytics leader, but the most people he has led is 3 and his current role is individual contributor.",
+ "wise_wolf": "Target at his real level, an analytics manager or lead in financial services; a Director or Head of Analytics search fails on level.",
+ "target_roles": [
+  "Analytics Manager (financial services)",
+  "Manager, Business Intelligence",
+  "Lead Analytics Consultant, Credit or Pricing Analytics"
+ ],
+ "avoid_roles": [
+  "Director or Head of Analytics: trap 2 and 4, matching the headline title; he has led 3 people",
+  "Data Governance lead: trap 1, matching words in the headline; no governance work is shown"
+ ],
+ "pitch": "Alexander turns financial data into pricing decisions. At PRA Group he led 3 analysts forecasting bid prices on more than 300 debt portfolios worth $130M, and he now works as a senior analytics consultant at Wells Fargo. He builds his own models and dashboards in SQL, Python, R and Power BI.",
+ "risks": [
+  "Level: headline and lead tag say leader or Director; evidence says team lead of 3.",
+  "Current Wells Fargo role has no description.",
+  "Location: St. Louis; remote preference not stated."
+ ],
+ "kickoff_questions": [
+  "What do you do at Wells Fargo, and does anyone report to you?",
+  "Who used your PRA dashboards and forecasts, and how many people?",
+  "Do you want to manage a team or stay a senior individual contributor? St. Louis or remote?"
+ ]
+}

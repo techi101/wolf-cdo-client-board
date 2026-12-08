@@ -1,0 +1,86 @@
+{
+  "name": "Tony Bartolucci",
+  "location": "Philadelphia, Pennsylvania, United States",
+  "headline": "VP of Engineering | Software, Cloud & Data Platforms | Global Teams | Modernization & Reliability | Ex-Comcast & DreamVu",
+  "total_experience": "19 years 9 months",
+  "employers": [
+    {
+      "company": "DreamVu AI",
+      "domain": "dreamvu.com",
+      "title": "Vice President of Engineering",
+      "from": "2026-06",
+      "to": "2026-10",
+      "note": "Reported to CEO and CTO at a 20-30 person physical AI company; built DVMS, the system of record for a 1.1 PB training-video library, and halved IBM Cloud spend."
+    },
+    {
+      "company": "Comcast",
+      "domain": "comcast.com",
+      "title": "Director, VOD Center of Excellence",
+      "from": "2016-06",
+      "to": "2025-07",
+      "note": "Founded and led a 28-person platform engineering org; delivered VDM, a content-tracking platform used by Comcast, Sky, Charter, Cox, Rogers and others."
+    },
+    {
+      "company": "Comcast",
+      "domain": "comcast.com",
+      "title": "Director, Video Product Engineering",
+      "from": "2014-02",
+      "to": "2017-06",
+      "note": "Launched Instant VOD (StartOver, Restart, LookBack), removing the need for DVR hardware."
+    },
+    {
+      "company": "Comcast",
+      "domain": "comcast.com",
+      "title": "Director, Video Operations",
+      "from": "2012-10",
+      "to": "2014-10",
+      "note": "Video operations; no detail."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Platform engineering",
+    "use_cases": [
+      {
+        "problem": "Comcast, Sky and partner operators could not quickly find and track 204M media files.",
+        "did": "Delivered VDM, a platform indexing 1.1B+ records from 4M+ Kafka messages a day that finds any file in under a second, used by 8 operators (to 2025)."
+      },
+      {
+        "problem": "Comcast and Sky video systems had to work together after the acquisition.",
+        "did": "Led the engineering to connect them in a new EU cloud, which helped launch Sky Glass in 2021."
+      },
+      {
+        "problem": "DreamVu's 1.1 PB AI training-video library had no system of record and cloud costs were high.",
+        "did": "Built DVMS with data residency controls and cut IBM Cloud spend 50%, $60K to $30K (2026, 4 months)."
+      }
+    ],
+    "who_for": "Mostly outside and partner customers: Comcast plus Sky, Charter, Cox, Rogers, Shaw and Videotron used VDM; also internal video operations and executives. At DreamVu, the whole 20-30 person company.",
+    "level": "Senior Manager",
+    "level_evidence": "Comcast: 28 people (employees and contractors), Director title; 28 sits in the Senior Manager range (15 to 40) and he leads teams, not stated managers. DreamVu: VP title at a 20-30 person company, so Manager to Senior Manager in scope. Titles run one to two levels above scope.",
+    "industry": "Media and cable TV (video on demand); most recently physical AI and robotics data.",
+    "size_stage": "Comcast: Large, mature. DreamVu: Small young startup, 20-30 employees.",
+    "recent": "Comcast work to 2025 and DreamVu 2026 count fully. Instant VOD launch (to 2017) is just under 9 years ago and counts for less; it was extended to Rogers and Sky through 2025."
+  },
+  "title_vs_scope": "VP and Director titles, but the largest stated team is 28 people, which is Senior Manager in scope.",
+  "wise_wolf": "Lead with the Comcast VDM platform at 28 people and pitch him at Director of a small-to-mid company, not VP of a large org, because his titles run ahead of his headcount.",
+  "target_roles": [
+    "Director of Platform Engineering (media, streaming or video)",
+    "Head of Engineering at a 50 to 300 person startup",
+    "Senior Engineering Manager, Video Platform (large company)"
+  ],
+  "avoid_roles": [
+    "VP of Engineering over 200+ engineers at a large company: a big level jump (trap 2 and 4, matching titles and level)",
+    "Head of Data Engineering or Data Platform: 'data platforms' is in his headline, but his work is a content-tracking platform, not a company data warehouse (trap 1)"
+  ],
+  "pitch": "Tony founded and ran a 28-person platform engineering team at Comcast that built VDM, which tracks 204M media files for Comcast, Sky and six other operators and finds any of them in under a second. He also connected Comcast and Sky systems after the acquisition, helping launch Sky Glass. Most recently, as VP at a small AI company, he built the system for a 1.1 PB training-video library and halved cloud spend.",
+  "risks": [
+    "Level: asks for VP or Head, but stated scope is 28 people",
+    "Short 4-month VP stint needs a clear story",
+    "Industry: most work in cable video; fine unless a post insists on another"
+  ],
+  "kickoff_questions": [
+    "Did any managers report to you at Comcast, and how many people at DreamVu, including contractors?",
+    "Why did DreamVu end after 4 months?",
+    "Would you take Director or Head of Engineering at a smaller company over VP, and is Philadelphia hybrid or remote both fine?"
+  ]
+}

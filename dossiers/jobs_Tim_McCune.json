@@ -1,0 +1,634 @@
+[
+  {
+    "co": "Life360",
+    "domain": "life360.com",
+    "title": "Director, AI Platforms",
+    "url": "https://job-boards.greenhouse.io/life360/jobs/8893035002",
+    "location": "Remote, USA",
+    "pay": "$216,500-$318,500 base + RSUs",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering (shared AI platform for other engineers)",
+      "main_use_case": "Build and lead the AI Platforms team that gives engineers a shared platform (model routing, agent runtime, MCP, evals, cost controls) as Life360 moves AI from internal work into the product.",
+      "level": "Director; team size not stated ('scale the team to full capacity'); reports to the CISO",
+      "must_haves": [
+        "10+ years engineering; 5+ years leading teams that build platforms used by other engineers",
+        "Built and operated production AI systems (agents, LLM integrations, retrieval, evals)",
+        "Working knowledge of MCP and agent orchestration",
+        "AI inference in production (serving, latency, provider management, cost)",
+        "Drove adoption of new engineering practices across a large org"
+      ],
+      "nice_to_haves": [
+        "Consumer-scale mobile or privacy-sensitive data"
+      ],
+      "industry_size": "Public family-safety app company; size not stated. Industry is only nice to have (consumer mobile)."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Platform engineering: shared AI platform with 'paved paths'",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post)",
+        "post": "Shared AI platform engineers adopt",
+        "mark": "✓"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "Director, team size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Production agent shown; MCP and owned inference not shown",
+        "post": "MCP, AI inference in production are musts",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": null,
+    "rationale": "GOOD. Same function and subfunction: Software Engineering, platform engineering. The main job, a shared AI platform other engineers adopt, is what he does now at Waymo: internal platforms plus a Gemini agent that triages driving events. Level is uncertain: his titles are Engineering Manager (Waymo, 2022-now) and TL/Manager (Google, 2016-22), and neither side states a team size. Two musts are not shown: MCP and running AI inference in production. Consumer mobile is only nice to have. Closest job on the list.",
+    "pick": 1,
+    "cdo_action": "Apply and reach the hiring manager (reports to the CISO); first ask Tim his Waymo headcount and whether he ran inference/MCP.",
+    "changed": null
+  },
+  {
+    "co": "BILL",
+    "domain": "bill.com",
+    "title": "Director of Developer Productivity",
+    "url": "https://job-boards.greenhouse.io/billcom/jobs/6113507004",
+    "location": "United States (zones include LA County)",
+    "pay": "Zone 1 (incl. LA County) $243,200-$304,000; Zone 2 $218,900-$273,600; Zone 3 $206,700-$258,400",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering (developer platform and tooling)",
+      "main_use_case": "Lead the developer experience and infrastructure platform org and roll out an AI-native developer experience (coding assistants, code-review agents) across the SDLC.",
+      "level": "Director; org size not stated; wants experience across 300+ engineer orgs and 5+ years at Director level",
+      "must_haves": [
+        "12+ years engineering/infra; 5+ years leading platform, DevX or infra teams at Director level",
+        "Implemented, scaled and measured AI dev tools across 300+ engineers",
+        "Led org-wide change (standards, tooling, migrations)",
+        "Production Kubernetes, ArgoCD, GitLab CI/CD (AWS preferred)",
+        "Coding assistants deployed safely in regulated fintech"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Public SMB fintech; size not stated. Regulated fintech appears inside a must (safe deployment)."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Developer platform and tooling",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post); no numbers on how many engineers adopted it",
+        "post": "AI dev tools measured across 300+ engineers",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated; last Director+ title was CTO of a 40-50 person company, ended Jun 2016",
+        "post": "5+ years at Director level",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Kubernetes, ArgoCD, GitLab CI and fintech not shown",
+        "post": "Those tools are musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": "4. Level, both ways (Director-level years not shown)",
+    "rationale": "AVERAGE. Same function and subfunction: Software Engineering, platform engineering. The main job, rolling out AI developer tools across 300+ engineers, is close to his Waymo internal platform and agent work, but he gives no adoption numbers. The post insists on 5+ years at Director level; his LinkedIn shows Engineering Manager (2022-now) and TL/Manager (2016-22), with his only Director+ role, QLess CTO, ended 2016. Kubernetes, ArgoCD and GitLab CI are musts he does not show. Worth it only if his scope proves Director.",
+    "pick": 2,
+    "cdo_action": "Ask Tim his headcount and managers-of-managers first; if Director scope, apply and reach the hiring manager (open since July).",
+    "changed": "GOOD to AVERAGE: profile titles are Manager-level since 2016, while the post insists on 5+ years at Director level and 300+ engineer rollouts; his tool musts are also not shown."
+  },
+  {
+    "co": "Samsara",
+    "domain": "samsara.com",
+    "title": "Director, GTM AI Engineering",
+    "url": "https://job-boards.greenhouse.io/samsara/jobs/8261007",
+    "location": "Remote - US",
+    "pay": "$182,000-$325,000 base + RSU + bonus",
+    "post": {
+      "function": "Software Engineering (AI products built on models, inside the ML/AI/Analytics & Data org)",
+      "subfunction": "AI products / platform for internal GTM users",
+      "main_use_case": "Run a hands-on AI engineering team that builds agents, copilots and a shared GTM AI platform for Sales, Customer Success and Support.",
+      "level": "Director, hands-on (50-60% building, 40-50% leading); team size not stated",
+      "must_haves": [
+        "10+ years in SWE/ML/data with leadership; still writes code regularly",
+        "Shipped LLM apps and agentic workflows to production",
+        "Production full-stack and cloud (Python or TypeScript, AWS, Databricks)",
+        "Designed and ran eval frameworks for LLM or agent systems",
+        "Daily use of AI agents and coding assistants"
+      ],
+      "nice_to_haves": [
+        "AI for GTM functions",
+        "CRM/support systems wired to agents via MCP",
+        "Agent SDKs and eval tools"
+      ],
+      "industry_size": "Public IoT company; size not stated. GTM domain is only nice to have."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering building AI agents and a platform",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Internal AI platform plus agents for Sales/CS/Support",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post)",
+        "post": "Agents and copilots for internal GTM teams",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "Hands-on Director, 50-60% coding, team size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Regular coding, Python/TS + AWS + Databricks, eval frameworks: not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": null,
+    "rationale": "AVERAGE. Same function: Software Engineering building agents and an internal AI platform. His Waymo Gemini agent and internal platforms, done now, are close, but this platform serves one business area, Sales and Support. Level is uncertain on both sides: a hands-on Director, 50-60% coding, team size not stated, against his Engineering Manager title with no headcount; the hands-on split may suit him better than first thought. Musts not shown: writes code regularly, Python/TypeScript on AWS and Databricks, eval frameworks. GTM experience is only nice to have.",
+    "pick": 3,
+    "cdo_action": "Ask Tim if he still codes weekly and wants a 50% hands-on role; apply only on a yes.",
+    "changed": null
+  },
+  {
+    "co": "Hex",
+    "domain": "hex.tech",
+    "title": "Engineering Director, Agent & Analytics",
+    "url": "https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777",
+    "location": "San Francisco office, at least 2 days a week (Ashby also tags remote/hybrid)",
+    "pay": "$261,375-$375,000 + equity",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering (customer-facing agent and analytics product)",
+      "main_use_case": "Lead the multi-team org building Hex's agentic analytics and app platform: agent orchestration layer, chat and app building, MCP and CLI workflows.",
+      "level": "Director of a multi-team org growing to at least 15 engineers; manages EMs, tech leads and ICs",
+      "must_haves": [
+        "5+ years leading engineering teams on data-intensive or AI products or SaaS platforms",
+        "Designs the right technical abstractions",
+        "Intuition about AI agent behavior and context systems",
+        "People manager; manages (or can manage) engineering leaders",
+        "Deeply technical, hands-on when needed"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Venture-backed analytics startup; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Product engineering: agent features customers use",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post) (internal, not customer-facing)",
+        "post": "Agent orchestration inside a customer product",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "15+ engineers incl. EMs (Manager-of-managers scope)",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "5+ years leading teams on AI/platform work: yes (Google + Waymo since 2016)",
+        "post": "Musts met as far as shown",
+        "mark": "✓"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": null,
+    "rationale": "AVERAGE. Same function, Software Engineering, but a different subfunction: agent features in a customer product, not an internal platform. His Waymo Gemini agent, done now, covers the agent orchestration part. Level fits best of his list: 15+ engineers including EMs, against his Engineering Manager title leading through managers since 2022. Its musts (5+ years leading teams on AI or platform work, managing leaders) are met as far as shown. Blocker is his constraint, not fit: the post says SF office 2 days a week.",
+    "pick": null,
+    "cdo_action": "Ask Tim if SF 2 days a week is ever OK; skip on a no.",
+    "changed": "BAD to AVERAGE: the profile shows Manager-level titles, and Hex's 15-engineer org with EMs matches that scope; location is a client constraint, so it becomes an ask, not a fit failure."
+  },
+  {
+    "co": "Podium",
+    "domain": "podium.com",
+    "title": "Senior Director of Engineering, AI Agents",
+    "url": "https://job-boards.greenhouse.io/podium81/jobs/8209762",
+    "location": "Lehi, Utah, open to remote; Remote, US",
+    "pay": "not stated",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering (customer-facing AI agents product)",
+      "main_use_case": "Own the architecture and roadmap of Podium's AI Agents product (orchestration, tool use, memory, evals) and scale it as agent infrastructure for local businesses.",
+      "level": "Senior Director; 'leading and growing a team of engineers', size not stated",
+      "must_haves": [
+        "10+ years SWE incl. significant Director/Head-of-Eng-level leadership",
+        "Production LLM/agent systems at real volume",
+        "Applied AI architecture (orchestration, tool calling, RAG, latency/cost/quality)",
+        "Built and scaled eval systems for non-deterministic software",
+        "0-to-1 and 1-to-scale; hands-on with AI coding tools"
+      ],
+      "nice_to_haves": [
+        "Agents for revenue-critical customer workflows",
+        "Voice or real-time multimodal AI",
+        "High-growth vertical SaaS"
+      ],
+      "industry_size": "AI agents for local businesses: 60,000+ businesses, $150M+ AI ARR (per post). Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Product engineering: AI agents sold to 60,000+ businesses",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post); customer product only at QLess, ended Jun 2016",
+        "post": "Customer AI agent product at $150M+ ARR scale",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated; Director+ only as QLess CTO (40-50 people), ended 2016",
+        "post": "Senior Director; 'significant Director-level leadership' is a must",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Eval systems for non-deterministic software not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words (agents, evals) + 4. Level",
+    "rationale": "BAD. Same function, Software Engineering, but a different subfunction: a customer-facing AI agents product at $150M+ AI ARR, not an internal platform. His Waymo agent is internal; his customer product work, QLess CTO, ended in 2016, more than 7 years ago. Level is a jump: Senior Director with 'significant Director-level leadership' as a must, against Engineering Manager and TL/Manager titles since 2016. Eval systems at scale are a must he does not show. Shared words like 'agents' do not make it his job.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": "AVERAGE to BAD: the profile shows Manager-level titles since 2016, so the Senior Director level and the 'significant Director-level leadership' must add a level gap to the subfunction gap."
+  },
+  {
+    "co": "Snap Inc.",
+    "domain": "snap.com",
+    "title": "Director, ML & AI Platform Engineering",
+    "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Director--ML---AI-Platform-Engineering_R0047688",
+    "location": "Los Angeles, CA (also Bellevue WA, Sunnyvale CA); office 4+ days a week",
+    "pay": "Zone A $334k-$500k; Zone B $317k-$475k; Zone C $284k-$425k",
+    "post": {
+      "function": "AI and ML",
+      "subfunction": "ML platform",
+      "main_use_case": "Lead Bento, Snap's ML and AI platform (training data, features, training, inference, LLM platform) for hundreds of ML engineers, and modernize it.",
+      "level": "Director leading EMs and Staff+ across 3 sites; must: 4+ years leading managers of managers in 50+ engineer orgs",
+      "must_haves": [
+        "10+ years SWE",
+        "8+ years eng management incl. 4+ leading managers of managers in 50+ orgs",
+        "Led ML platform/infra orgs for production ranking, recommendation or gen AI",
+        "Large-scale ML systems (PyTorch, Ray, GPU serving, LLM inference, post-training)"
+      ],
+      "nice_to_haves": [
+        "Large platform migrations",
+        "GPU fleets under capacity limits",
+        "LLM platforms or agentic developer tools"
+      ],
+      "industry_size": "Public social media company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "AI and ML",
+        "mark": "✗"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "ML platform (training and serving models)",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Uses models in an agent; no model training or GPU serving shown",
+        "post": "ML training and inference platform for hundreds of MLEs",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "4+ years leading managers of managers, 50+ engineers",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "PyTorch, Ray, GPU serving not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('platform', 'AI')",
+    "rationale": "BAD. Different function: AI and ML, ML platform. The main job is the system that trains and serves models for hundreds of ML engineers (PyTorch, Ray, GPU serving); his Waymo work uses a model inside an agent and builds internal platforms, but never trains or serves models. The level asks 4+ years leading managers of managers in 50+ orgs, against his Engineering Manager title with no headcount. LA location is tempting, but shared words like 'platform' and 'AI' do not make it the same job.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Pinterest",
+    "domain": "pinterest.com",
+    "title": "Director, Engineering - Agentic Ads Business Platform",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8376163",
+    "location": "San Francisco or Palo Alto, CA; office 1-2x a week; no relocation help",
+    "pay": "$285,452-$499,541 (US)",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Product engineering (advertiser-facing agent product)",
+      "main_use_case": "Grow the ads business through a self-serve agentic Business Assistant for advertisers and MCP-based ad buying.",
+      "level": "Director; 'lead a growing team' of ICs, size not stated",
+      "must_haves": [
+        "LLM and agentic harness architecture depth",
+        "Partnerships with infra, ML and product teams",
+        "Cross-functional work with monetization teams at scale",
+        "Direct management of ICs",
+        "BS in CS or equivalent"
+      ],
+      "nice_to_haves": [
+        "Advanced degree"
+      ],
+      "industry_size": "Public social/ads company; size not stated. Monetization work is in the musts."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Product engineering: advertiser-facing ads product",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Waymo, now: internal platforms plus a Gemini agent that triages driving events (his post) (internal, not revenue)",
+        "post": "Agent product that grows ads revenue",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "Director managing ICs, size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Monetization at scale not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('agentic')",
+    "rationale": "BAD. Same function, but a different subfunction: an advertiser-facing ads product, not an internal platform. The main job is growing ads revenue through an agentic assistant and MCP-based buying; his Waymo Gemini agent is internal triage, with no revenue or monetization work shown, and monetization at scale is a must. Level is unclear on both sides: a Director managing ICs, team size not stated. It also fails his LA-or-remote constraint: SF or Palo Alto office with no relocation help.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "GitLab",
+    "domain": "gitlab.com",
+    "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
+    "location": "Remote: US, Canada, UK",
+    "pay": "$212,000-$290,000 (US)",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Reliability and operations (running single-tenant SaaS infrastructure)",
+      "main_use_case": "Lead the org that builds and runs GitLab Dedicated, a single-tenant enterprise and public-sector SaaS, and scale it to a growth target.",
+      "level": "Director of an org of managers and engineers in 5 focus areas; headcount not stated",
+      "must_haves": [
+        "Led orgs running enterprise SaaS infra and cloud platforms at scale",
+        "Measurably improved reliability, toil or infra cost",
+        "Cloud-native and cellular architectures, IaC",
+        "Delivered under FedRAMP or AWS GovCloud",
+        "Led org change incl. AI-enabled workflows"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Public DevSecOps company; size not stated. Public-sector compliance is a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Reliability and operations of customer SaaS infra",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "No SaaS infra operation shown; Yahoo Java platform on 14,000 servers ended 2011",
+        "post": "Run single-tenant SaaS at scale",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "Director of managers, 5 areas, headcount not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "FedRAMP / GovCloud not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": null,
+    "rationale": "BAD. Same function, different subfunction: running a single-tenant SaaS infrastructure for enterprise and public-sector customers, which is reliability and operations, not internal developer platforms. He shows no SaaS infra operations; his closest work, the Yahoo Java platform on 14,000 servers, ended in 2011, well over 7 years ago. Level is unclear: Director of managers across 5 areas, headcount not stated. FedRAMP or GovCloud delivery is a must he does not show.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Temporal Technologies",
+    "domain": "temporal.io",
+    "title": "Director of Engineering, Compute",
+    "url": "https://jobs.ashbyhq.com/temporal/8a65908d-4f38-4b19-a0ed-453904180469",
+    "location": "United States (Remote)",
+    "pay": "$214,400-$351,750 + equity",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering / reliability (multi-tenant compute fleet)",
+      "main_use_case": "Own the multi-tenant compute layer that customers' agents run on: strategy, operations, capacity and unit economics.",
+      "level": "Director; 'lead, hire and grow a high-ownership team', size not stated",
+      "must_haves": [
+        "Led teams that build and operate large-scale compute platforms or fleets",
+        "15+ years software/infra; 10+ years people management with live-site ownership",
+        "Built, scaled and operationalized an infra or compute platform"
+      ],
+      "nice_to_haves": [
+        "not captured"
+      ],
+      "industry_size": "Venture-backed durable-execution platform; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Compute fleet platform and live-site ops",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "No compute fleet or capacity ownership shown",
+        "post": "Run a large multi-tenant compute fleet",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "People management since 2003 (5-8 devs), CTO 2011-16, Manager titles since 2016; counts not stated",
+        "post": "Director, 10+ years people management",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Live-site ownership not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('agents', 'platform')",
+    "rationale": "BAD. Same function, Software Engineering, but the main job is owning a multi-tenant compute fleet: capacity, live-site operations and unit economics. He shows internal platforms and an agent at Waymo, but no compute fleet or live-site ownership. He does have the people-management years (teams since 2003, CTO 2011-16, Manager titles since 2016), but that is not the gap. 'The world's agents run on it' shares a word with his work, not the job. Open since June.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Lyft",
+    "domain": "lyft.com",
+    "title": "Senior Director, Infrastructure Engineering",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8957597002",
+    "location": "San Francisco, CA; hybrid in-office",
+    "pay": "$246,560-$308,200 base (SF) + equity + bonus",
+    "post": {
+      "function": "Software Engineering",
+      "subfunction": "Platform engineering (all infrastructure)",
+      "main_use_case": "Lead the org that builds and runs all of Lyft's platforms (hosting/Kubernetes, data, developer, mobile, AI/ML infra) and owns a large cloud budget.",
+      "level": "Senior Director: about 200 engineers, EMs and senior leaders; reports to the CTO",
+      "must_haves": [
+        "High-availability infra (networking, storage, Kubernetes)",
+        "Several of: data infra, developer platforms, mobile infra, ML/AI infra",
+        "Owned a large cloud budget with efficiency results",
+        "Led managers of managers at comparable scale through migrations"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Public rideshare company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Software Engineering (builds internal platforms and AI tooling, per his post)",
+        "post": "Software Engineering",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Platform engineering: internal platforms other teams adopt",
+        "post": "Platform engineering across all infra",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Internal platforms shown; no networking/storage/K8s or cloud budget shown",
+        "post": "Run all infra and a large cloud budget",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Title 'Engineering Manager' (Waymo, Jun 2022-now), 'Technical Lead / Manager' (Google 2016-22); post says he leads through managers; people count not stated",
+        "post": "Senior Director, about 200 people, managers of managers",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Cloud budget ownership not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "4. Level, both ways",
+    "rationale": "BAD. Same function, and platform engineering overlaps his internal-platform work, but the main job is all of Lyft's infrastructure: networking, storage, Kubernetes hosting, data, mobile and ML infra, plus a large cloud budget. He shows none of the infra layers or budget ownership. The level is a big jump: Senior Director of about 200 people, leading managers of managers, against his Engineering Manager title with no headcount. It is also SF hybrid, outside his LA-or-remote constraint.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  }
+]

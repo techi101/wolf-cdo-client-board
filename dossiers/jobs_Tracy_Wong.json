@@ -1,0 +1,638 @@
+[
+  {
+    "co": "Affirm",
+    "domain": "affirm.com",
+    "title": "Senior Director, Product Management (Financial Platforms)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7999793003",
+    "location": "Remote US",
+    "pay": "$340k-$375k (CA, CT, NJ, NY, WA); $305k-$340k (other US states)",
+    "post": {
+      "function": "Product",
+      "subfunction": "Platform product (financial systems: ledger, loans, payments)",
+      "main_use_case": "Lead the product portfolio behind how loans are created, recorded, funded, serviced and repaid, including modernizing Affirm's ledger and downstream financial pipelines.",
+      "level": "Senior Director of ~15 PMs, including experienced people managers",
+      "must_haves": [
+        "15+ years PM, incl. leading large teams of PMs and managers",
+        "Manager-of-managers experience",
+        "Domain depth in several of: lending, capital markets, banking, financial ledgers or accounting systems, money movement, payments",
+        "Led platform transformations of high-stakes financial systems",
+        "Settlement, reconciliation, reporting and operational controls"
+      ],
+      "nice_to_haves": [
+        "Multi-country financial products",
+        "AI-assisted tools"
+      ],
+      "industry_size": "Public pay-over-time fintech; size not stated. Financial-systems domain is a must, not just industry."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Platform product for financial systems",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "FloQast, Mar 2020-now: product for accounting teams' month-end close; grew Director to Sr Director and BU lead (her post)",
+        "post": "Ledger, accounting and reconciliation systems",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "Senior Director of ~15 PMs incl. managers",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "15 years building products (About; PM since 2011); accounting systems: yes; managers of PMs and platform transformation: not shown",
+        "post": "Musts",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": null,
+    "rationale": "GOOD. Same function, Product. A must names financial ledgers or accounting systems, settlement and reconciliation, the domain of FloQast's month-end close software she has led since 2020, now as Senior Director and BU lead. She also meets 15+ years in product (since 2011). Not Perfect: the title matches, but the role leads about 15 PMs including managers, and her team size and manager-of-managers experience are not stated. Leading a platform transformation of financial systems is also not shown.",
+    "pick": 1,
+    "cdo_action": "Ask Tracy her PM headcount and managers under her; then apply and reach the hiring manager.",
+    "changed": null
+  },
+  {
+    "co": "Foundant Technologies",
+    "domain": "foundant.com",
+    "title": "VP, Product Management",
+    "url": "https://ats.rippling.com/foundant-careers/jobs/215ba05f-2170-4aab-a1d7-4004982aed7c",
+    "location": "Remote (United States)",
+    "pay": "not stated",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product (multi-product B2B SaaS portfolio)",
+      "main_use_case": "Own product management across Foundant's 5 SaaS products in 5 markets for grantmakers and nonprofits, and mature the PM function.",
+      "level": "VP leading PMs, Product Owners and Product Designers per product line; headcount not stated",
+      "must_haves": [
+        "10+ years PM incl. building and leading PM orgs at scale",
+        "Led PM, Product Ownership and Product Design together",
+        "Multi-product, multi-region SaaS portfolio (US, CA, UK, EU, AU)",
+        "Selected and scaled PM process and tooling",
+        "US work eligibility"
+      ],
+      "nice_to_haves": [
+        "MBA"
+      ],
+      "industry_size": "~350 people across six countries (per post); grant-management software. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Core product: B2B SaaS for grantmakers",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "FloQast, Mar 2020-now: product for accounting teams' month-end close; grew Director to Sr Director and BU lead (her post); FloQast sells in US, UK, Australia",
+        "post": "Own a multi-product B2B SaaS portfolio",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP over PMs, POs and Designers",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Leading Design alongside PM: not shown",
+        "post": "Must",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": null,
+    "rationale": "GOOD. Same function and subfunction: Product, core B2B SaaS. The main job, owning a multi-product portfolio and maturing the PM function, is close to her FloQast business-unit leadership, now, at a company of 700-800 people versus Foundant's ~350. Level fits: VP, against her Senior Director role plus an earlier VP title at Scorpion (2019-20). One must is not shown: leading Product Design alongside PM. Mission-driven, matching her search, and remote.",
+    "pick": 2,
+    "cdo_action": "Ask Tracy if Design reported to her; apply and reach the CEO or Chief Strategy Officer.",
+    "changed": null
+  },
+  {
+    "co": "Cayuse",
+    "domain": "cayuse.com",
+    "title": "VP of Product Management",
+    "url": "https://job-boards.greenhouse.io/cayuse/jobs/8790088002",
+    "location": "Remote",
+    "pay": "not stated",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product (B2B research-administration SaaS)",
+      "main_use_case": "Own the vision and multi-year roadmap for the Award Management suite (sponsored-research lifecycle) and build the PM team behind it.",
+      "level": "VP; 'build, lead and develop a team of product managers', size not stated",
+      "must_haves": [
+        "8+ years B2B PM, incl. leading a team of PMs",
+        "Strategy across a multi-product B2B SaaS portfolio",
+        "Agile across distributed teams",
+        "Platform migrations, consolidations or modernization",
+        "Roadmap prioritization by customer need and business impact"
+      ],
+      "nice_to_haves": [
+        "Research admin, higher-ed or grants software",
+        "Sponsored-project lifecycle incl. financial compliance",
+        "PE-backed ARR reporting",
+        "AI tools fluency"
+      ],
+      "industry_size": "Research-administration SaaS, likely PE-backed (not stated outright); size not stated. Industry is only nice to have."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Core product: B2B SaaS suite",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "FloQast, Mar 2020-now: product for accounting teams' month-end close; grew Director to Sr Director and BU lead (her post)",
+        "post": "Own a B2B suite roadmap and build a PM team",
+        "mark": "✓"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP, PM team size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "B2B PM leadership 8+ years: yes; platform migrations: not shown",
+        "post": "Musts",
+        "mark": "~"
+      }
+    ],
+    "verdict": "GOOD",
+    "trap": "3. Over-weighting industry (research admin is only nice to have)",
+    "rationale": "GOOD. Same function and subfunction: Product, core B2B SaaS. The main job, owning a suite roadmap and building the PM team, is what she does now at FloQast as Senior Director and BU lead, and she has led product since 2011. Level is likely right: a VP over a PM team of unstated size, against her Senior Director role and an earlier VP title. Platform migrations are a must she does not show. Research administration is only nice to have; financial compliance partly fits.",
+    "pick": 3,
+    "cdo_action": "Apply and reach the hiring manager; ask Tracy for a platform-migration example first.",
+    "changed": null
+  },
+  {
+    "co": "Distru",
+    "domain": "distru.com",
+    "title": "VP of Product",
+    "url": "https://jobs.lever.co/distru/6ab653a1-c547-4c48-898a-e03a05d50d8e",
+    "location": "Remote, Worldwide",
+    "pay": "$250,000-$400,000",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product (ERP plus a new AI product suite)",
+      "main_use_case": "Be the first VP of Product, owning direction across the ERP, Commerce, Order Agent, Analytics and a new AI suite (agent builder, MCP, headless).",
+      "level": "First VP of Product; team growing from 4 to 8+",
+      "must_haves": [
+        "10+ years PM, 4+ leading product teams",
+        "Built and ran a product org; took a product into new markets",
+        "Shipped AI product lines to production (MCPs, agent builders, copilots)",
+        "Technical depth in the modern SaaS and AI stack",
+        "Revenue focus; hands-on (PRDs, tools)"
+      ],
+      "nice_to_haves": [
+        "ERP, accounting, cannabis or supply-chain software",
+        "Took an AI product 0 to revenue",
+        "Founder"
+      ],
+      "industry_size": "Startup; '#1 ERP in the cannabis industry', $15B sales processed (per post). Industry is only nice to have."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Core product: B2B ERP",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "FloQast, Mar 2020-now: product for accounting teams' month-end close; grew Director to Sr Director and BU lead (her post); no AI product line shown",
+        "post": "ERP plus a new AI product suite",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP of a 4-8 person product team",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Shipped AI product lines: not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "AVERAGE",
+    "trap": null,
+    "rationale": "AVERAGE. Same function and subfunction: Product, core B2B software. ERP and accounting software is a nice-to-have she has from FloQast, now. But the main job includes launching a new AI product suite (agent builder, MCP), and shipping AI product lines to production is a must she does not show. The level is smaller than the title: a VP over 4 growing to 8, against her Senior Director and BU lead role. Remote worldwide.",
+    "pick": null,
+    "cdo_action": "Ask Tracy if she has shipped an AI product line; apply only on yes.",
+    "changed": null
+  },
+  {
+    "co": "Edmentum",
+    "domain": "edmentum.com",
+    "title": "VP of Product (Platform)",
+    "url": "https://job-boards.greenhouse.io/edmentum/jobs/6266677004",
+    "location": "United States (remote implied, office not stated)",
+    "pay": "$225,000-$260,000",
+    "post": {
+      "function": "Product",
+      "subfunction": "Platform product / Technical PM (internal shared services, APIs, data infrastructure)",
+      "main_use_case": "Own strategy and roadmap for the Edmentum Learning Framework platform (shared services, APIs, data infrastructure) that every product team uses.",
+      "level": "VP reporting to the CTO, leading the Technical PM team; size not stated",
+      "must_haves": [
+        "10+ years PM, 5+ leading PMs, TPMs or POs",
+        "Owned platform, infrastructure or developer-facing products at scale",
+        "Technically fluent (APIs, data models, AWS ECS/Aurora)",
+        "Led programs across multiple scaled agile teams",
+        "Data fluent (SQL, dashboards)"
+      ],
+      "nice_to_haves": [
+        "Prior software engineer or architect background"
+      ],
+      "industry_size": "K-12 digital-learning company; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Platform product for internal teams",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Customer-facing products; internal reporting platform at OpenX ended 2014",
+        "post": "Internal platform and APIs used by every product team",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP, Technical PM team, size not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Platform/developer-facing products and AWS fluency not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "2. Matching titles",
+    "rationale": "BAD. Same function, Product, but a different subfunction: an internal platform of shared services, APIs and data infrastructure that every Edmentum product team uses, run under the CTO. Her recent work, FloQast since 2020, is a customer-facing product; her one internal platform, OpenX reporting, ended in 2014, more than 7 years ago. Owning platform or developer-facing products and AWS fluency are musts she does not show. The VP title matches; the job does not.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Mercury",
+    "domain": "mercury.com",
+    "title": "Head of Product - Business Banking",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6187763004",
+    "location": "SF, NY, Portland, or Remote (US/Canada)",
+    "pay": "$289,700-$362,100 (US)",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product (business banking)",
+      "main_use_case": "Own the P&L, strategy and product for Mercury's business banking (accounts, payments, new rails, agents) and build the PM team.",
+      "level": "Head of Product; 'recruit and lead a high-performing PM team', size not stated",
+      "must_haves": [
+        "10+ years, ideally banking, payments or financial products",
+        "5+ years leading PMs",
+        "How business banking works (KYB, deposits, ACH/wire/RTP/FedNow)",
+        "Launched and scaled 0-1 financial products",
+        "Cross-functional leadership incl. risk, compliance, finance"
+      ],
+      "nice_to_haves": [
+        "AI and agent-powered products"
+      ],
+      "industry_size": "Venture-backed business banking fintech; size not stated. Banking knowledge is a must, not industry colour."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Core product: banking",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Accounting software for finance teams; no banking product or P&L shown",
+        "post": "Business banking product with P&L",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "Head of Product building a PM team",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "KYB, ACH/wire/FedNow, 0-1 financial products: not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('finance')",
+    "rationale": "BAD. Same function and subfunction, and the level fits: Head of Product building a PM team, against her Senior Director and BU lead role. But the main job is a business banking product with its own P&L, and the post insists on knowing how business banking works: KYB, deposits, ACH, wire and FedNow. Her FloQast software, now, serves accounting teams; it is finance-adjacent, not banking. Here the domain is a must, so it decides the fit.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "ServiceTitan",
+    "domain": "servicetitan.com",
+    "title": "Head of Product, Fintech",
+    "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Senior-Director--Product-Management---FinTech_JR115329-1",
+    "location": "US Remote",
+    "pay": "Zone 1 $290,800-$436,200; Zone 2 $271,800-$407,600",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product with business GM scope (payments and consumer financing)",
+      "main_use_case": "Own the money-in fintech business end to end (card, Tap to Pay, Pay by Bank, consumer financing), including P&L, processor and lender partnerships and GTM.",
+      "level": "Head of Product / Sr Director; team not stated",
+      "must_haves": [
+        "10+ years payments or consumer-financing expertise",
+        "P&L ownership with revenue and margin accountability",
+        "Negotiated deals with processors, banks or lenders",
+        "GTM and activation instincts",
+        "Cross-functional leadership; B2B2C"
+      ],
+      "nice_to_haves": [
+        "not stated"
+      ],
+      "industry_size": "Public software platform for the trades, $80B+ transaction volume (per post). Payments domain is a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Payments business with P&L",
+        "mark": "~"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "No payments product, P&L or processor deals shown",
+        "post": "Run a payments and financing business",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "Head of Product, team not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "10+ years payments: not shown",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('fintech')",
+    "rationale": "BAD. Same function, Product, but the main job is running a payments and consumer-financing business: card, Tap to Pay, Pay by Bank, with P&L, processor deals and GTM. The post insists on 10+ years in payments or consumer financing and on deals with processors, banks or lenders. Her FloQast product, now, is accounting close software; no payments work or P&L is shown. Level is unclear: team size not stated. 'Fintech' is a shared word, not the same job.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "6sense",
+    "domain": "6sense.com",
+    "title": "VP, Product Management - Data",
+    "url": "https://boards.greenhouse.io/6sense/jobs/8403276",
+    "location": "United States, Remote",
+    "pay": "$236,250-$346,500 base",
+    "post": {
+      "function": "Product",
+      "subfunction": "Technical / data product (data offerings, vendors, data ops)",
+      "main_use_case": "Own data product strategy: data offerings, extracts, streaming, data vendors and acquisition, data operations, plus three strategic initiatives.",
+      "level": "VP (or Sr Director with VP scope) leading PMs, data acquisition and data ops staff through managers; size not stated",
+      "must_haves": [
+        "10+ years product leadership, 5+ focused on data strategy",
+        "VP or Sr Director with VP scope; led through managers",
+        "Fluency in data platforms, APIs, streaming, AI/ML",
+        "Data acquisition, quality, entity matching; packaging data",
+        "Managed data vendors and licensing"
+      ],
+      "nice_to_haves": [
+        "B2B SaaS PM leadership"
+      ],
+      "industry_size": "Venture-backed B2B revenue-intelligence SaaS; size not stated. Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Data product: vendors, licensing, entity matching",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Data analysis/attribution at ReachLocal (ended 2014), internal reporting at OpenX (ended 2014)",
+        "post": "Data product strategy and vendor licensing",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP or Sr Director with VP scope",
+        "mark": "✓"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "5+ years data strategy, vendor licensing: not shown",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "1. Matching words ('product', 'B2B')",
+    "rationale": "BAD. Same function, Product, and the level fits: VP or Senior Director with VP scope. But the main job is data product strategy: buying and licensing data, entity matching and packaging data as extracts and APIs, with 5+ years in data strategy as a must. Her data work, ReachLocal attribution and OpenX internal reporting, ended in 2014, more than 7 years ago. Her FloQast product, now, is accounting software. B2B SaaS, which she has, is only nice to have.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "LaunchDarkly",
+    "domain": "launchdarkly.com",
+    "title": "VP, Product Management",
+    "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8042026003",
+    "location": "Remote - US",
+    "pay": "Zone 1 $424k-$583k; Zone 2 $381.6k-$524.7k",
+    "post": {
+      "function": "Product",
+      "subfunction": "Core product (whole PM org of a multi-product B2B developer platform)",
+      "main_use_case": "Run the whole PM org end to end (people, operating system, roadmap and commercial outcomes) under the CPO, as peer to the heads of Eng and Design.",
+      "level": "VP reporting to the CPO; must: led a PM org of 20+ PMs; 7+ years leading PMs and product leaders",
+      "must_haves": [
+        "15+ years PM, 7+ leading PMs and product leaders on a multi-product B2B platform",
+        "VP/SVP-level PM leadership",
+        "Led a PM org of 20+ PMs",
+        "Direct simplifier; strong writer; commercially grounded"
+      ],
+      "nice_to_haves": [
+        "not captured"
+      ],
+      "industry_size": "Venture-backed feature-management platform; 25%+ of the Fortune 500 are customers (per post). Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product",
+        "mark": "✓"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Core product: B2B developer platform",
+        "mark": "✓"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Leads a BU's product at FloQast; whole-org PM leadership not shown",
+        "post": "Run the entire PM org",
+        "mark": "~"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP of a 20+ PM org",
+        "mark": "✗"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "20+ PM org and VP/SVP-level tenure: not shown (VP title 11 months)",
+        "post": "Musts",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": "4. Level, both ways",
+    "rationale": "BAD. Same function and subfunction, but the level is a big jump. The post insists on having led a PM org of 20+ and on VP or SVP-level leadership across a multi-product B2B platform. Her PM team size at FloQast is not stated, she leads one business unit, and her only VP title, Scorpion, lasted 11 months (2019-20). She has the 15+ years in product, but not this size of org. Same title family, a far bigger job.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  },
+  {
+    "co": "Patch",
+    "domain": "patch.com",
+    "title": "Vice President, Product",
+    "url": "https://jobs.lever.co/patch/7ccc9ab9-ddcf-49ef-97d8-359eef4ed1f8",
+    "location": "Remote",
+    "pay": "$225,000-$275,000",
+    "post": {
+      "function": "Product + Software Engineering (leads both orgs)",
+      "subfunction": "Core product (consumer news platform) plus running Engineering",
+      "main_use_case": "Own the product roadmap, lead the Product and Engineering orgs, and drive AI across products and internal workflows.",
+      "level": "VP in Executive Leadership over Product and Engineering; sizes not stated",
+      "must_haves": [
+        "Built, shipped and scaled digital products with business impact",
+        "Technical credibility (engineer and/or managed eng teams)",
+        "Jobs-to-be-Done fluency",
+        "Strong prioritization; hands-on",
+        "Developed talent"
+      ],
+      "nice_to_haves": [
+        "SMB-scale digital products",
+        "Programmatic ads, marketplaces, subscriptions"
+      ],
+      "industry_size": "Hyperlocal news, 15,000 communities, 25M monthly users (per post). Not a must."
+    },
+    "five": [
+      {
+        "q": "Same function?",
+        "client": "Product",
+        "post": "Product and Engineering together",
+        "mark": "~"
+      },
+      {
+        "q": "Same subfunction?",
+        "client": "Core product: customer-facing B2B SaaS (FloQast accounting close software)",
+        "post": "Consumer media product",
+        "mark": "✗"
+      },
+      {
+        "q": "Done the main use case?",
+        "client": "Product only; managed developers/QA at ReachLocal, ended 2014",
+        "post": "Lead Product and Engineering orgs",
+        "mark": "✗"
+      },
+      {
+        "q": "Right level?",
+        "client": "Senior Director of PM since Aug 2022 + BU lead (her post); VP of Product at Scorpion 2019-20 (11 months); PM team size not stated",
+        "post": "VP, executive team, sizes not stated",
+        "mark": "~"
+      },
+      {
+        "q": "Anything it insists on?",
+        "client": "Technical credibility: eng management ended 2014, more than 7 years ago",
+        "post": "Must",
+        "mark": "✗"
+      }
+    ],
+    "verdict": "BAD",
+    "trap": null,
+    "rationale": "BAD. A different role shape: the VP leads Engineering as well as Product, for a consumer news platform with 25M monthly users. Her work is B2B product leadership, now at FloQast. Her only engineering management, a developer and QA team at ReachLocal, ended in 2014, more than 7 years ago, and technical credibility is a must. Her ads and SMB background (OpenX, ReachLocal, Scorpion) matches the nice-to-haves, but those are bonuses, not the reason to fit.",
+    "pick": null,
+    "cdo_action": "Skip.",
+    "changed": null
+  }
+]

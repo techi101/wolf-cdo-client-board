@@ -1,0 +1,94 @@
+{
+  "name": "Tim Bracken",
+  "location": "State College, Pennsylvania, United States",
+  "headline": "Healthcare AI & Automation Executive | Sr. Director, AI & Innovation | AI Governance, Revenue Cycle AI & Agentic Automation | Scaled COEs to $10M+ Value",
+  "total_experience": "21 years 5 months",
+  "employers": [
+    {
+      "company": "Privia Health",
+      "domain": "priviahealth.com",
+      "title": "Sr. Director, AI Innovation",
+      "from": "2026-04",
+      "to": "present (open to work per Oct 2026 post)",
+      "note": "Built an enterprise AI governance model (post); no profile detail or team size."
+    },
+    {
+      "company": "UiPath",
+      "domain": "uipath.com",
+      "title": "Customer Success Manager, Healthcare",
+      "from": "2023-10",
+      "to": "2026-04",
+      "note": "Customer success for healthcare automation customers; no detail."
+    },
+    {
+      "company": "Geisinger",
+      "domain": "geisinger.org",
+      "title": "Director of Automation, Innovation Institute",
+      "from": "2021-09",
+      "to": "2023-10",
+      "note": "Led automation at a health system; About text says he led a 30+ (rest cut off); headline says COEs scaled to $10M+ value."
+    },
+    {
+      "company": "Penn State University",
+      "domain": "psu.edu",
+      "title": "Manager, Education Technology Team",
+      "from": "2016-01",
+      "to": "2021-03",
+      "note": "Managed an education technology team, then ran Nittany AI Advance student AI projects (2021)."
+    },
+    {
+      "company": "Highmark",
+      "domain": "highmark.com",
+      "title": "Senior Software Engineer",
+      "from": "2013-01",
+      "to": "2014-05",
+      "note": "Software engineer at a health insurer."
+    }
+  ],
+  "resume": {
+    "function": "AI and ML",
+    "subfunction": "AI products",
+    "use_cases": [
+      {
+        "problem": "Privia needed rules for how AI is chosen and used safely across the company.",
+        "did": "Built an enterprise AI governance model (post; 2026)."
+      },
+      {
+        "problem": "Geisinger's revenue cycle and back-office work was manual.",
+        "did": "Led an automation center of excellence that scaled to $10M+ in value (headline; team size cut off at '30+', 2021 to 2023)."
+      },
+      {
+        "problem": "Healthcare customers needed to get value from UiPath automation.",
+        "did": "Customer success for healthcare accounts (2023 to 2026; no detail)."
+      }
+    ],
+    "who_for": "Inside customers: revenue cycle and operations teams at a health system (Geisinger) and physician network (Privia), company-wide governance. Outside customers at UiPath.",
+    "level": "Director",
+    "level_evidence": "Director title at Geisinger with a truncated '30+' in About (likely people; must confirm). Current Senior Director title has no team size (null). The UiPath role was Customer Success Manager, a step down in scope for 2.5 years.",
+    "industry": "Healthcare: health systems and physician networks; automation software vendor.",
+    "size_stage": "Privia Health: Mid, mature, 700-800 employees, public (IPO 2021). Geisinger: Large, mature health system. UiPath: Mid, 3,000-4,000, public.",
+    "recent": "All main work (Geisinger 2021 to 2023, UiPath, Privia) is within 7 years and counts fully. Software engineering at Highmark and Raytheon ended more than 7 years ago."
+  },
+  "title_vs_scope": "Senior Director title at Privia with no stated team, after a Customer Success Manager role; scope must be counted before pitching Senior Director.",
+  "wise_wolf": "Decide his function on the first call: if his work is automating hospital back-office processes with RPA, he fits IT or automation leadership; if he builds AI agents and models into products, he fits AI and ML; the healthcare industry is his strongest constant.",
+  "target_roles": [
+    "Director of Intelligent Automation (health system or payer)",
+    "Director, AI and Automation, Revenue Cycle",
+    "Head of AI Governance (healthcare provider)"
+  ],
+  "avoid_roles": [
+    "Director of Machine Learning or Data Science (building models): shares 'AI' words, he has not shown model building (trap 1)",
+    "VP of AI at a large health system: level jump, current team size unknown (trap 4)"
+  ],
+  "pitch": "Tim led automation at Geisinger, scaling a center of excellence to $10M+ in value in revenue cycle and operations, and this year built an enterprise AI governance model as Senior Director at Privia Health. He also spent two and a half years at UiPath helping healthcare customers get results from automation. He brings recent, healthcare-only AI and automation leadership.",
+  "risks": [
+    "Short Privia tenure (7 months) and an open-to-work post",
+    "Career zig-zag: Director to Customer Success Manager to Senior Director",
+    "Function may read as RPA (IT) rather than AI and ML; numbers are thin"
+  ],
+  "kickoff_questions": [
+    "How many people reported to you at Geisinger and at Privia, and did you lead managers?",
+    "What made up the $10M+ value, and how much of the work was RPA vs AI models or agents?",
+    "Where can you work: State College remote only, or hybrid somewhere?"
+  ]
+}

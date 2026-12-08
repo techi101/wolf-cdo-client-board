@@ -1,0 +1,95 @@
+{
+ "name": "Martin Uria",
+ "location": "Raleigh, North Carolina, US",
+ "headline": "SVP, Software Engineering at Publicis Media",
+ "total_experience": "19 years 10 months (profile)",
+ "employers": [
+  {
+   "company": "Publicis Media",
+   "domain": "publicismedia.com",
+   "title": "Senior Vice President, Software Engineering",
+   "from": "2026-01",
+   "to": "present",
+   "note": "Current role; the profile lists no duties for it."
+  },
+  {
+   "company": "Epsilon",
+   "domain": "epsilon.com",
+   "title": "VP Engineering",
+   "from": "2017-07",
+   "to": "2026-01",
+   "note": "Led the data assets and products behind Publicis PeopleCloud: onboarded client and agency data sets, built automated pipelines handling many terabytes a day, put data science models into those pipelines, ran a large AWS deployment."
+  },
+  {
+   "company": "Varick",
+   "domain": "varick.co",
+   "title": "VP, Product & Engineering",
+   "from": "2015-10",
+   "to": "2017-07",
+   "note": "Led development of Alveo, a meta DSP programmatic ad platform, at a 30 to 40 person agency; ran AWS and offshore development of a real-time bidding platform."
+  },
+  {
+   "company": "SmartAsset",
+   "domain": "smartasset.com",
+   "title": "Director of Engineering",
+   "from": "2015-04",
+   "to": "2015-10",
+   "note": "Built features in a Java Play app, ran AWS, built internal reporting and devops tools."
+  },
+  {
+   "company": "Ghostery",
+   "domain": "ghostery.com",
+   "title": "Software Development Manager",
+   "from": "2014-08",
+   "to": "2015-04",
+   "note": "Managed planning, build and testing of the privacy platform products (Ad Notice, Site Notice, mobile apps, data collection)."
+  }
+ ],
+ "resume": {
+  "function": "Data",
+  "subfunction": "Data engineering",
+  "use_cases": [
+   {
+    "problem": "Client and agency data sets had to land in Publicis PeopleCloud reliably and on time, at many terabytes a day.",
+    "did": "Built and automated the data pipelines (Spark, Airflow, AWS Kinesis, EMR, Glue), standardised data formats and contracts, and exposed the data to agencies."
+   },
+   {
+    "problem": "Data science models were not part of the daily data flow.",
+    "did": "Coordinated putting the data science machine learning algorithms into the automated pipelines."
+   },
+   {
+    "problem": "An agency needed its own programmatic ad buying platform (Varick, ended 2017).",
+    "did": "Led development of Alveo, a meta DSP, and offshore development of a real-time bidding platform."
+   }
+  ],
+  "who_for": "Outside customers: brands and agencies using Publicis PeopleCloud data. Platform scale is 'many terabytes a day'; number of clients, agencies or users is not stated (null).",
+  "level": "Director",
+  "level_evidence": "No headcount anywhere in the profile (team size null). Titles are VP (Epsilon, 7,000 to 8,000 people) and SVP (Publicis Media), but what he owns reads as one area end to end: the PeopleCloud data platform. That is Director scope until he shows managers reporting to him; VP needs a full function of 200+ people.",
+  "industry": "Advertising services and marketing data (ad tech)",
+  "size_stage": "Large, mature enterprise: Epsilon 7,000 to 8,000 employees; Publicis Media 5,000 to 6,000 (part of Publicis Groupe). Earlier: Varick small (30 to 40), SmartAsset small (200 to 300, funded growth company).",
+  "recent": "Epsilon (2017 to Jan 2026) and Publicis Media (now) count fully. Varick, SmartAsset and Ghostery all ended 2015 to 2017, more than 7 years ago, so they count for less."
+ },
+ "title_vs_scope": "VP and SVP titles at agency holding companies, but the profile shows ownership of one data platform with no people count, so treat him as Director in scope until headcount proves VP.",
+ "wise_wolf": "His post asks for software engineering leadership, but 8.5 recent years are Data, data engineering; function first, so search data platform roles, not general software engineering ones.",
+ "target_roles": [
+  "Director, Data Platform Engineering",
+  "Senior Director, Data Engineering",
+  "Head of Data Engineering (marketing data or ad tech company)"
+ ],
+ "avoid_roles": [
+  "VP of Software Engineering for a customer app (Software Engineering, product engineering): different function; trap 2, matching titles because his title says Software Engineering",
+  "Director of Data Science or ML (AI and ML, modeling and science): trap 1, matching words; he fed models into pipelines but did not build them"
+ ],
+ "pitch": "Martin ran the data platform behind Publicis PeopleCloud at Epsilon for eight and a half years, until January 2026. He built the pipelines that bring in client and agency data at many terabytes a day, set the data contracts, and put data science models into the daily flow on AWS. He is the person to own a marketing or customer data platform end to end.",
+ "risks": [
+  "Function mismatch: he asks for software engineering leadership while his proven recent work is data engineering.",
+  "Level unproven: VP and SVP titles with no team size; a VP search could be a level jump.",
+  "Current SVP role is 10 months old with no description, so it is unclear what it adds."
+ ],
+ "kickoff_questions": [
+  "How many engineers and managers reported to you at Epsilon, and how many now at Publicis Media?",
+  "How many clients and agencies used the PeopleCloud data, and how much data moved per day?",
+  "Do you want to stay in data platform leadership, or move to general software engineering? Which one do we search first?",
+  "What have you owned in the SVP role since January 2026?"
+ ]
+}

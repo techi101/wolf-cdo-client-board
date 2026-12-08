@@ -1,0 +1,90 @@
+{
+ "name": "Brian Hansen",
+ "location": "Sandy, Utah, US",
+ "headline": "Director of Product Management at YouScience",
+ "total_experience": "32 years 1 month",
+ "employers": [
+  {
+   "company": "YouScience",
+   "domain": "youscience.com",
+   "title": "Director of Product Management",
+   "from": "2021-06",
+   "to": "present",
+   "note": "Merged three acquired products into one platform (post); a colleague's recommendation says he turned client requests into working prototypes overnight."
+  },
+  {
+   "company": "USANA Health Sciences",
+   "domain": "usana.com",
+   "title": "Senior Product Manager",
+   "from": "2021-03",
+   "to": "2021-07",
+   "note": "Four-month role; no duties listed."
+  },
+  {
+   "company": "Progressive Leasing",
+   "domain": "progleasing.com",
+   "title": "Senior Product Manager",
+   "from": "2017-06",
+   "to": "2021-02",
+   "note": "No duties listed in profile."
+  },
+  {
+   "company": "MasteryConnect (acquired by Instructure)",
+   "domain": "masteryconnect.com",
+   "title": "Product Director",
+   "from": "2014-07",
+   "to": "2017-06",
+   "note": "K-12 assessment and digital classroom software; no duties listed."
+  },
+  {
+   "company": "Nu Skin",
+   "domain": "nuskin.com",
+   "title": "Product Manager (earlier Web Content Manager, Web Metrics Analyst)",
+   "from": "2007-04",
+   "to": "2014-07",
+   "note": "Web product, content and metrics roles."
+  }
+ ],
+ "resume": {
+  "function": "Product",
+  "subfunction": "Core product",
+  "use_cases": [
+   {
+    "problem": "YouScience had three acquired products that customers used separately.",
+    "did": "Merged them into one platform (from his post; scope and timeline not stated)."
+   },
+   {
+    "problem": "School and district clients asked for functionality the product lacked.",
+    "did": "Turned client feedback into working prototypes, in one case by the next day (recommendation)."
+   }
+  ],
+  "who_for": "Outside customers: schools and students using YouScience's career and aptitude product. Number of schools, students or users not stated (null).",
+  "level": "Manager",
+  "level_evidence": "No headcount in profile or post (null). Director title at an 80 to 90 person company; the material's rule is that a 'Head' or 'Director' at a small company usually leads one small team, so Manager in scope until he shows a PM team. His prior role was Senior Product Manager (individual contributor).",
+  "industry": "Education technology (K-12 and career readiness); earlier fintech leasing and wellness products",
+  "size_stage": "Small, 80 to 90 employees, growing (+9 to 10% YoY, $17.7M raised). Earlier: Progressive Leasing mid (600 to 700, mature), MasteryConnect small edtech startup (later acquired).",
+  "recent": "YouScience (2021 to now), USANA and Progressive Leasing (ended 2021) count fully. MasteryConnect edtech work ended 2017, more than 7 years ago, so it counts for less even though it is the closest match to edtech."
+ },
+ "title_vs_scope": "Director of Product Management at an 80 to 90 person company with no team size; likely Manager in scope.",
+ "wise_wolf": "Get the platform merge numbers (products, schools, students, team size) on the first call, because today his profile has no use case with scale and that is what decides level.",
+ "target_roles": [
+  "Director of Product Management (EdTech, K-12) at a small to mid company",
+  "Group Product Manager, EdTech platform",
+  "Head of Product at an early-stage edtech startup"
+ ],
+ "avoid_roles": [
+  "VP of Product at a large edtech company (for example 1,000+ people): trap 4, level jump",
+  "Digital marketing or web analytics leadership: trap 5, leaning on old work; his Symantec and Nu Skin marketing and metrics roles ended more than 7 years ago"
+ ],
+ "pitch": "Brian has led product at YouScience, an edtech company serving schools and students, since 2021, where he merged three acquired products into one platform. He works close to customers and builds working prototypes from their requests, and has earlier K-12 product experience at MasteryConnect.",
+ "risks": [
+  "Thin evidence: no team size, user numbers or outcomes in the profile.",
+  "Location: Utah from the post; remote preference not stated.",
+  "Narrow target: edtech only by his post."
+ ],
+ "kickoff_questions": [
+  "How many PMs, designers or engineers report to you at YouScience?",
+  "Which three products did you merge, and how many schools and students use the combined platform?",
+  "Utah onsite only, or remote too? And edtech only, or other industries?"
+ ]
+}

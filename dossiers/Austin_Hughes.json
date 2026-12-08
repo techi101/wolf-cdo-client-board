@@ -1,0 +1,90 @@
+{
+ "name": "Austin Hughes",
+ "location": "Alpharetta, Georgia, US",
+ "headline": "Senior Manager at Salesloft",
+ "total_experience": "15 years 7 months",
+ "employers": [
+  {
+   "company": "Salesloft",
+   "domain": "salesloft.com",
+   "title": "Senior Manager, Software Engineering",
+   "from": "2025-05",
+   "to": "present (profile); Nov 2026 post says he left after three years",
+   "note": "Engineering leader across core product suites (post); no duties in profile."
+  },
+  {
+   "company": "Salesloft",
+   "domain": "salesloft.com",
+   "title": "Manager, Software Engineering",
+   "from": "2023-10",
+   "to": "2025-05",
+   "note": "First manager role; promoted to Senior Manager in 19 months."
+  },
+  {
+   "company": "Crisis24",
+   "domain": "crisis24.com",
+   "title": "Senior Software Engineer",
+   "from": "2023-01",
+   "to": "2023-10",
+   "note": "No duties listed."
+  },
+  {
+   "company": "Topo.ai",
+   "domain": "topo.ai",
+   "title": "Senior Software Engineer (earlier Software Engineer)",
+   "from": "2017-04",
+   "to": "2023-01",
+   "note": "Nearly six years as engineer then senior engineer; no duties listed."
+  },
+  {
+   "company": "Geofeedia",
+   "domain": "geofeedia.com",
+   "title": "Software Engineer",
+   "from": "2016-03",
+   "to": "2017-04",
+   "note": "No duties listed."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Product engineering",
+  "use_cases": [
+   {
+    "problem": "Not stated in profile or post.",
+    "did": "Led engineering across Salesloft's core product suites (post), and was promoted from Manager to Senior Manager in 19 months."
+   },
+   {
+    "problem": "Not stated.",
+    "did": "Built software as an engineer and senior engineer at Topo.ai for nearly six years (2017 to 2023)."
+   }
+  ],
+  "who_for": "Outside customers: sales teams using Salesloft's revenue platform. Number of customers, users or teams he served not stated (null).",
+  "level": "Senior Manager",
+  "level_evidence": "Title is Senior Manager after 19 months as Manager; team count and headcount not stated (null). About three years of management in total. The lead file's Director tag is above both title and evidence.",
+  "industry": "Sales software (B2B SaaS, revenue tech)",
+  "size_stage": "Mid-size, 400 to 500 employees, venture-backed later-stage company ($245.7M raised).",
+  "recent": "Everything since 2016 counts fully; his management experience is all from 2023 on."
+ },
+ "title_vs_scope": null,
+ "wise_wolf": "He lists Director, Senior EM and Staff Engineer; agree one target level before any search, and the evidence points to Senior Engineering Manager.",
+ "target_roles": [
+  "Senior Engineering Manager (B2B SaaS)",
+  "Engineering Manager, Product Engineering",
+  "Director of Engineering at a startup under about 150 people (2 to 3 teams)"
+ ],
+ "avoid_roles": [
+  "Director of Engineering at a mid or large company leading managers of 30 to 100: trap 4, level jump",
+  "AI or ML engineering manager roles because Salesloft calls itself an AI platform: trap 1, matching words; nothing shows he built models"
+ ],
+ "pitch": "Austin led engineering on Salesloft's core product suites until late 2026, moving from Manager to Senior Manager in 19 months at a 400 to 500 person SaaS company. He spent eight years before that as a hands-on engineer, so he can lead teams and still go deep in the code.",
+ "risks": [
+  "Very thin profile: no team size, products or results.",
+  "Level split across three tracks (Director, Senior EM, Staff IC).",
+  "Location preference not stated (Atlanta area)."
+ ],
+ "kickoff_questions": [
+  "How many engineers and teams reported to you at Salesloft, and did any managers report to you?",
+  "Which suites or products did your teams own, and what changed because of your work (users, revenue, speed)?",
+  "Director, Senior EM or Staff Engineer: which one do we search first? And Atlanta, hybrid or remote?"
+ ]
+}
