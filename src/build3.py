@@ -206,6 +206,8 @@ def _clean_text(t):
         (r"^\s*not stated\s*$", "not public"),
         (r"\s*The lead file(?:'|&#x27;)s [^.]*\.", ""),
         (r"\s*\(Enterprise Storage Forum\)", ""),
+        (r"title and lead tag say", "title says"),
+        (r"\s*(?:and )?(?:the )?lead tag\b[^.;]*", ""),
         (r"is the material(?:'|&#x27;)s own example of a Manager in scope", "is Manager in scope"),
     ]
     import re as _re
