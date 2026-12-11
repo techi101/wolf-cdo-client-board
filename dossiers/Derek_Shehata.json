@@ -1,0 +1,86 @@
+{
+ "name": "Derek Shehata",
+ "location": "Walpole, Massachusetts, United States (post: hybrid Boston area or remote)",
+ "headline": "not stated (public profile not readable without login)",
+ "total_experience": "not stated (at least 13 years: Wayfair from 2013, then ClearCompany to 2026)",
+ "employers": [
+  {
+   "company": "ClearCompany",
+   "domain": "clearcompany.com",
+   "title": "SVP of Engineering",
+   "from": "2022-07",
+   "to": "2026 (about June; his first open-to-work post was July 2026)",
+   "note": "Talent management SaaS. Title and dates from TheOrg and Comparably (aggregators); team size not stated."
+  },
+  {
+   "company": "ClearCompany",
+   "domain": "clearcompany.com",
+   "title": "VP of Engineering",
+   "from": "2018",
+   "to": "2022",
+   "note": "Per Comparably and TheOrg (aggregators); no detail."
+  },
+  {
+   "company": "ClearCompany",
+   "domain": "clearcompany.com",
+   "title": "Director of Product Engineering",
+   "from": "2015-06",
+   "to": "2018-10",
+   "note": "Per TheOrg (aggregator); no detail."
+  },
+  {
+   "company": "Wayfair",
+   "domain": "wayfair.com",
+   "title": "Engineering director / software architect (aggregator wording)",
+   "from": "2013",
+   "to": "2015",
+   "note": "Per TheOrg search summary; no detail."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Product engineering (B2B SaaS)",
+  "use_cases": [
+   {
+    "problem": "ClearCompany's talent management SaaS needed an engineering org to build and run it.",
+    "did": "Led ClearCompany engineering for about 11 years, rising from Director of Product Engineering to VP and then SVP (aggregators; team size and customer scale not stated)."
+   },
+   {
+    "problem": "The product ran on distributed systems that had to be built and kept running.",
+    "did": "Post: created and operated distributed systems and worked through hard technical problems with engineers (no system, scale or result stated)."
+   },
+   {
+    "problem": "Teams had to deliver reliably.",
+    "did": "Post: built teams that ship (no numbers stated)."
+   }
+  ],
+  "who_for": "Outside customers: companies using ClearCompany's talent management software. Customer count and team size not stated.",
+  "level": "Director",
+  "level_evidence": "Titles were VP (2018-2022) and SVP (2022-2026), but no team size, number of managers or budget is public. He asks for Director or Senior Manager roles. Scope cannot be placed until he gives headcount.",
+  "industry": "HR tech B2B SaaS (talent management); earlier e-commerce (Wayfair).",
+  "size_stage": "ClearCompany: mid-size, mature SaaS (exact headcount not stated). Wayfair: large.",
+  "recent": "ClearCompany (2015 to 2026) counts fully. Wayfair ended 2015, more than 7 years ago, so it counts for less."
+ },
+ "title_vs_scope": "Title says SVP of Engineering, but team size is unknown and he is asking for Director or Senior Manager roles, so the title may be above what recruiters will see as his scope; confirm headcount.",
+ "wise_wolf": "Take him at his word: aim at hands-on Director and Senior Manager roles in B2B SaaS where he works closely on distributed systems, and explain the step down from SVP up front so recruiters do not read it as a red flag.",
+ "target_roles": [
+  "Director of Engineering at a B2B SaaS company (remote or hybrid Boston)",
+  "Senior Engineering Manager, backend or distributed systems (remote US)",
+  "VP of Engineering at a small, growing company (named in his post as a possibility)"
+ ],
+ "avoid_roles": [
+  "Director of Engineering, database platform needing hands-on PostgreSQL at scale: a different subfunction not shown on his record (trap 1, matching words)",
+  "Director, Engineering on clinical or regulated health systems: product engineering fits but the healthcare must is not shown"
+ ],
+ "pitch": "Derek led engineering at ClearCompany, a talent management SaaS company, for about 11 years, rising from Director of Product Engineering to VP and then SVP. He wants to spend more of his time hands on: building and running distributed systems and working through hard problems with engineers. He is looking for Director or Senior Manager roles, or VP at a small growing company, hybrid in Boston or remote.",
+ "risks": [
+  "All titles and dates come from aggregators (TheOrg, Comparably); no team size anywhere",
+  "Out of work since about June 2026; this is his second open-to-work post",
+  "SVP to Senior Manager is a big title drop that recruiters may question; profile photo is from 2018"
+ ],
+ "kickoff_questions": [
+  "How many managers and engineers reported to you as SVP at ClearCompany, and what did you own end to end?",
+  "Which distributed systems did you build or run, at what scale, and did you build partner APIs or integrations?",
+  "How far down in title will you go, and how hands-on (coding share) do you want the role to be?"
+ ]
+}

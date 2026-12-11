@@ -1,0 +1,86 @@
+{
+ "name": "Juan Daniel Garza",
+ "location": "Ojai, California, United States (HN post: remote, or hybrid Santa Barbara / Ventura / LA; will not relocate)",
+ "headline": "Platform and infrastructure engineer, 25+ years; Founder at Netrun Systems (own words, Dec 2026 HN post)",
+ "total_experience": "25+ years (HN post)",
+ "employers": [
+  {
+   "company": "Netrun Systems",
+   "domain": "netrunsystems.com",
+   "title": "Founder (Founder/CEO in his Oct post)",
+   "from": "not stated (active by Dec 2025)",
+   "to": "present",
+   "note": "Builds it himself: a multi-tenant SaaS estate on AWS with Postgres row-level security on 142 tables; open-source auth, logging and LLM packages; Oct post names an agent-orchestration platform (Wilbur)."
+  },
+  {
+   "company": "Amtrak",
+   "domain": "amtrak.com",
+   "title": "Technical Director, Cyber Defense Engineering",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "15-person team; zero-trust across 20,000+ endpoints; Microsoft Sentinel SIEM/SOAR under TSA directives; Oct post says about 40% fewer incidents."
+  },
+  {
+   "company": "Microsoft",
+   "domain": "microsoft.com",
+   "title": "not stated",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "Named in his Oct post ('Previously ... Amtrak ... and Microsoft'); Netrun site mentions infrastructure work for Microsoft and VMware. Role unclear."
+  },
+  {
+   "company": "Deloitte (SOX IT controls work; whether he was employed by Deloitte is not stated)",
+   "domain": "",
+   "title": "not stated",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "SOX IT controls with Deloitte: 27 exceptions to 0 in year one, held at 0 after (HN post)."
+  }
+ ],
+ "resume": {
+  "function": "Security",
+  "subfunction": "Security engineering and operations (zero trust, SIEM/SOAR); platform infrastructure",
+  "use_cases": [
+   {
+    "problem": "Amtrak had to defend 20,000+ endpoints under TSA rail security directives.",
+    "did": "Led a 15-person cyber defense engineering team that rolled out zero trust and Microsoft Sentinel SIEM/SOAR; his Oct post says incidents fell about 40% (dates not stated)."
+   },
+   {
+    "problem": "SOX IT controls kept failing audit.",
+    "did": "Took SOX IT exceptions from 27 to 0 in year one and held them at 0 (with Deloitte; dates not stated)."
+   },
+   {
+    "problem": "His multi-tenant SaaS needed tenants kept strictly apart.",
+    "did": "Built Postgres row-level security on 142 tables (139 forced) that denies everything if tenant context is missing, on AWS behind one TLS edge (Netrun, current)."
+   }
+  ],
+  "who_for": "Inside customers at Amtrak (the company's own 20,000+ endpoints). Netrun serves its own SaaS tenants; customer count not stated.",
+  "level": "Senior Manager",
+  "level_evidence": "Title says Technical Director, but the only team shown is 15 people with no managers under him: one large team, Manager to Senior Manager in scope (independent review and cand_3 say Senior Manager). Netrun is a one-person company.",
+  "industry": "Rail transport (Amtrak, critical infrastructure); now SaaS.",
+  "size_stage": "Amtrak: large, mature. Netrun Systems: founder-solo.",
+  "recent": "Amtrak dates are not stated; the TSA rail directives began in late 2021, so the work is likely within 7 years but must be confirmed. Netrun is current. Deloitte, Microsoft and the earlier data-centre migration dates are not stated."
+ },
+ "title_vs_scope": "Title says Technical Director, but he led one 15-person team with no managers shown, which is Senior Manager in scope.",
+ "wise_wolf": "Pick one story: he asks for Staff/Principal platform work, Director roles where he reads code, and (in October) VP or Head of Engineering. His strongest proof is leading security engineering at Amtrak scale, so aim at Senior Manager or hands-on Director security platform roles and use Netrun as proof he still builds.",
+ "target_roles": [
+  "Senior Manager, Security Platform or Detection Engineering (remote US)",
+  "Engineering Manager or Director, Platform Security (remote West Coast)",
+  "Staff or Principal Platform / Infrastructure Engineer (his Dec post's first ask)"
+ ],
+ "avoid_roles": [
+  "VP or Head of Engineering, AI agent platforms: a big jump from one 15-person team, and his agent work is a solo build (trap 4, level both ways)",
+  "Head of Production and Infrastructure Engineering (DevOps/SRE): shares 'infrastructure' but his led team was security, not SRE (trap 1, matching words)"
+ ],
+ "pitch": "Juan led Amtrak's 15-person cyber defense engineering team, bringing zero trust and Microsoft Sentinel to 20,000+ endpoints under TSA rules. Earlier he took SOX IT audit exceptions from 27 to 0. Since then he has built his own multi-tenant SaaS on AWS, with strict tenant isolation in Postgres, so he still writes and reviews the code himself. He is in Ojai, California and wants remote or Santa Barbara to LA hybrid work.",
+ "risks": [
+  "No dates for Amtrak, Microsoft or Deloitte; LinkedIn is not readable without login",
+  "Mixed asks across posts (Staff/Principal IC, Director, VP/Head)",
+  "Founder gap: recruiters may ask why he is leaving Netrun; will not relocate"
+ ],
+ "kickoff_questions": [
+  "What years were you at Amtrak and Microsoft, what was your Microsoft role, and did anyone on your Amtrak team manage others?",
+  "Do you want a people-leader role or a Staff/Principal IC role first, if you had to pick one?",
+  "Did your Amtrak team build detections and run the SOC, or engineer the platform for others to run?"
+ ]
+}

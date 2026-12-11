@@ -1,0 +1,70 @@
+{
+  "name": "Anna Cottrill",
+  "location": "Helena, Montana, United States (post: remote or Helena)",
+  "headline": "not stated (public profile not readable without login)",
+  "total_experience": "not stated",
+  "employers": [
+    {
+      "company": "Sustainment",
+      "domain": "",
+      "title": "Director of Engineering",
+      "from": "not stated",
+      "to": "2026-10 (role eliminated in a restructure the week before her 4 Nov post)",
+      "note": "B2B SaaS startup in manufacturing supply chain (post); raised a 12M Series A (PRWeb). Led a 12-person team across dev, QA and DevOps; built AI test and review bots; standardized the AI toolkit."
+    },
+    {
+      "company": "not stated",
+      "domain": "",
+      "title": "QA Engineer (career start)",
+      "from": "not stated",
+      "to": "not stated",
+      "note": "Post: started her career as a QA engineer."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Developer productivity and quality engineering",
+    "use_cases": [
+      {
+        "problem": "Tickets reached QA with defects and security gaps, and review was slow.",
+        "did": "Built a suite of AI bots that run manual and API testing, code review against company standards and OWASP Top 10 security checks before a ticket reaches QA (post)."
+      },
+      {
+        "problem": "AI-generated code needed to ship reliably without slowing review.",
+        "did": "Added guardrails for AI-generated code and drove down the review phase of cycle time (post; the size of the drop is not stated)."
+      },
+      {
+        "problem": "Work stalled between teams and tools differed person to person.",
+        "did": "Reorganized into focused teams each led by a tech lead who owns work from idea to release, and standardized the AI toolkit (Claude Code, AI PR review, engineering metrics) (post)."
+      }
+    ],
+    "who_for": "Inside customers: her own 12-person engineering team at Sustainment. The product served outside B2B customers in manufacturing supply chain (customer count not stated).",
+    "level": "Manager",
+    "level_evidence": "Title is Director of Engineering, but she led one 12-person team whose sub-teams were led by tech leads, not managers: Manager to Senior Manager in scope at a small startup (the material's 'Head of Eng at a 30-person startup' case).",
+    "industry": "Manufacturing supply chain B2B SaaS.",
+    "size_stage": "Sustainment: small, young startup (Series A; 11-50 staff per a company page mirror).",
+    "recent": "Sustainment (to Oct 2026) counts fully; start date not stated. Earlier roles and dates are not stated."
+  },
+  "title_vs_scope": "Title says Director of Engineering, but she led one 12-person team through tech leads, which is Manager to Senior Manager in scope.",
+  "wise_wolf": "Pitch her as a hands-on leader who uses AI to make delivery faster and safer, and aim at Senior Manager roles in developer productivity or quality at bigger companies, or Director or Head roles only at small startups where 12 is a large slice.",
+  "target_roles": [
+    "Senior Manager, Software Engineering, AI Developer Productivity (remote)",
+    "Head of Engineering or Director of Engineering at a small SaaS startup (remote)",
+    "Engineering Manager or Senior Manager, Quality Engineering or Engineering Operations"
+  ],
+  "avoid_roles": [
+    "Senior Director of Software Engineering with 10+ years managing managers: far above her scope (trap 4, level both ways)",
+    "Director of Engineering, Platform and Integrations (partner APIs): shares 'platform' but the API integration use case is not shown (trap 1, matching words)"
+  ],
+  "pitch": "Anna led a 12-person dev, QA and DevOps team at Sustainment, a manufacturing supply chain SaaS startup, until a restructure in October. She built AI bots that test, review code and check security before work reaches QA, and set up guardrails so AI-written code ships reliably. She started as a QA engineer, so she fixes the system behind a stuck release rather than adding process.",
+  "risks": [
+    "Director title is above her scope; a recruiter will compare it to team size",
+    "No dates for any role, so years of people management are unknown",
+    "Location: Helena, Montana; remote roles only in practice"
+  ],
+  "kickoff_questions": [
+    "When did you start at Sustainment and as a manager, and how many years have you managed people in total?",
+    "How much did the AI bots and guardrails cut review time or escaped defects?",
+    "Would you take a Senior Manager role at a larger company, or only Director or Head titles?"
+  ]
+}

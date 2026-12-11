@@ -1,0 +1,110 @@
+{
+ "name": "Anil Virmani",
+ "location": "San Jose, California, United States (stated in post)",
+ "headline": "not stated (public profile not readable without login; profile now shows Self-Employed per an earlier snippet)",
+ "total_experience": "25+ years (post)",
+ "employers": [
+  {
+   "company": "DDN",
+   "domain": "ddn.com",
+   "title": "not stated (an unverified search snippet said 'SVP, EXA'; ddn.com/leadership does not list him today)",
+   "from": "not stated",
+   "to": "not stated (ended by Dec 2026)",
+   "note": "Post says 'most recently DDN'. No scope or detail public."
+  },
+  {
+   "company": "Pavilion Data Systems",
+   "domain": "",
+   "title": "SVP of Software Engineering",
+   "from": "2021-11 (hire announced by the company in Nov 2021, reported 20 Dec 2021)",
+   "to": "not stated",
+   "note": "Data storage company in San Jose; hired to help lead its growth (Enterprise Storage Forum). Team size there not stated."
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "domain": "hpe.com",
+   "title": "VP of Engineering and Product Management, GreenLake Cloud Services",
+   "from": "not stated",
+   "to": "2021 (left before joining Pavilion)",
+   "note": "Led a large global team responsible for parts of HPE's edge-to-cloud platform-as-a-service (Enterprise Storage Forum); headcount not stated."
+  },
+  {
+   "company": "VMware",
+   "domain": "vmware.com",
+   "title": "not stated (executive role per Enterprise Storage Forum)",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "Before HPE."
+  },
+  {
+   "company": "Juniper Networks",
+   "domain": "juniper.net",
+   "title": "not stated (executive role per Enterprise Storage Forum)",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "Before HPE."
+  },
+  {
+   "company": "ADARA",
+   "domain": "",
+   "title": "not stated (executive role per Enterprise Storage Forum)",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "Before HPE; not named in his own post."
+  },
+  {
+   "company": "Stratus",
+   "domain": "",
+   "title": "not stated",
+   "from": "not stated",
+   "to": "not stated",
+   "note": "Named first in his post's list of employers; likely earliest, order not confirmed."
+  }
+ ],
+ "resume": {
+  "function": "Software Engineering",
+  "subfunction": "Product engineering of infrastructure software (storage, cloud platform-as-a-service sold to outside customers)",
+  "use_cases": [
+   {
+    "problem": "HPE needed to build and run GreenLake, its edge-to-cloud platform-as-a-service.",
+    "did": "As VP of Engineering and Product Management, led a large global team responsible for parts of that platform (ended 2021; team size not stated)."
+   },
+   {
+    "problem": "Pavilion, a growing storage company, needed a software engineering leader.",
+    "did": "Hired as SVP of Software Engineering in late 2021 to help lead growth; his background is building software teams 'from the ground up', up to 150 developers (article; which employer the 150 refers to is not stated)."
+   },
+   {
+    "problem": "Engineering teams were slowed by old platforms and manual work.",
+    "did": "Post: modernized platforms and built AI into how his teams plan, build, test and ship (employer, dates and results not stated)."
+   }
+  ],
+  "who_for": "Outside customers: enterprises buying storage (Pavilion, DDN) and HPE GreenLake cloud services. Customer counts not stated.",
+  "level": "Senior Director",
+  "level_evidence": "Post says he led teams from 50 to over 500 engineers across the US, Europe, India, Israel and China, which would be VP scope, but no employer or date is tied to the 500+. The one sourced number is 'up to 150 developers' (2021 article), which is Senior Director scope. Titles were VP (HPE) and SVP (Pavilion).",
+  "industry": "Enterprise infrastructure: data storage (Pavilion, DDN), cloud services (HPE), virtualization and networking (VMware, Juniper).",
+  "size_stage": "HPE, VMware, Juniper: large, mature. Pavilion: small storage company (headcount not stated). DDN: private, size not stated.",
+  "recent": "HPE (to 2021), Pavilion (from late 2021) and DDN count fully. VMware, Juniper, ADARA and Stratus dates are not stated; they were before HPE and may have ended more than 7 years ago."
+ },
+ "title_vs_scope": "Titles say VP and SVP; the post's 500+ engineers would match VP, but only 'up to 150 developers' is sourced, which reads Senior Director until he confirms where the 500+ was.",
+ "wise_wolf": "Confirm the 500+ org (which company, which years) before pitching him for VP or SVP, and position him on infrastructure products sold to customers (storage, cloud platform) rather than internal platform teams.",
+ "target_roles": [
+  "VP of Engineering at a mid-size infrastructure or storage software company (Bay Area)",
+  "Senior Director of Engineering, cloud runtime or developer cloud platform (San Jose area or remote)",
+  "SVP of Engineering at a growth-stage data infrastructure startup"
+ ],
+ "avoid_roles": [
+  "Director of Software Engineering over a 20-person storage team: right use case but far below his scope (trap 4, level both ways)",
+  "Senior Director, DevOps or SRE: shares 'platform' and 'infrastructure' words but is reliability and operations, not product engineering (trap 1, matching words)"
+ ],
+ "pitch": "Anil has led infrastructure software engineering for 25+ years at VMware, Juniper, HPE, Pavilion Data Systems and DDN. At HPE he was VP of Engineering and Product Management for GreenLake, leading a large global team on its edge-to-cloud platform, then joined Pavilion as SVP of Software Engineering. He says he has led orgs of 50 to 500+ engineers across five countries and built AI into how they plan, build, test and ship. He lives in San Jose and wants VP, SVP, CTO or CPTO roles.",
+ "risks": [
+  "DDN title and all dates except the 2021 Pavilion hire are unverified",
+  "The 500+ engineer claim is not tied to an employer; recruiters may read him one level lower",
+  "Wants VP and above; most open roles found are Senior Director"
+ ],
+ "kickoff_questions": [
+  "What was your title, team size and dates at DDN, and when did you leave Pavilion?",
+  "Where and when did you lead 500+ engineers, and how many managers and directors reported to you?",
+  "Would you take a Senior Director role at a strong company, and do you want customer-facing infrastructure products or internal platforms?"
+ ]
+}

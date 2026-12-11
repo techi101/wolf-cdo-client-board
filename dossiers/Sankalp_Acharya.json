@@ -1,0 +1,78 @@
+{
+  "name": "Sankalp Acharya",
+  "location": "Austin, Texas, United States (post: open to remote)",
+  "headline": "not stated (public profile not readable without login)",
+  "total_experience": "not stated",
+  "employers": [
+    {
+      "company": "DISCO (CS Disco)",
+      "domain": "csdisco.com",
+      "title": "Senior Director of Engineering (per a TheOrg search snippet; the post does not give a title)",
+      "from": "not stated (post says six years, so about 2020)",
+      "to": "2026-11 (role eliminated in a reduction in force a few weeks before his 4 Dec post)",
+      "note": "Legal tech SaaS with teams in Austin, India and the UK. Helped open the India office, hired its first engineering managers and grew it to 40+ engineers; built the delivery system that became DISCO's AI-assisted development lifecycle (post)."
+    },
+    {
+      "company": "Convey Inc.",
+      "domain": "",
+      "title": "Director of Engineering",
+      "from": "not stated",
+      "to": "not stated",
+      "note": "From an aggregator search snippet only; no detail."
+    },
+    {
+      "company": "RetailMeNot, Inc.",
+      "domain": "retailmenot.com",
+      "title": "Director of Engineering",
+      "from": "not stated",
+      "to": "not stated",
+      "note": "From an aggregator search snippet only; no detail."
+    }
+  ],
+  "resume": {
+    "function": "Software Engineering",
+    "subfunction": "Product engineering (legal SaaS), with developer platform work (AI-assisted delivery for other teams)",
+    "use_cases": [
+      {
+        "problem": "DISCO teams needed a faster, more predictable way to deliver new platforms.",
+        "did": "Built a knowledge-graph-based delivery system that became DISCO's AI-assisted development lifecycle; the first team delivered a new platform three months ahead of forecast with about half the planned team, and eight other teams adopted it (post)."
+      },
+      {
+        "problem": "DISCO needed engineering capacity in India.",
+        "did": "Helped open the India office, led its first fully India-based teams and hired its first engineering managers; it grew to 40+ engineers (post)."
+      },
+      {
+        "problem": "AI spend was on track to climb past where anyone wanted it.",
+        "did": "Built observability to see where the spend went; monthly spend dropped by about a third in two months. Also built the setup and install tooling every engineer used as Claude Code rolled out (post, from mid-2025)."
+      }
+    ],
+    "who_for": "Outside customers for the product (DISCO legal SaaS, customer count not stated); inside customers for the AI delivery system and tooling (DISCO engineering: eight other teams adopted it, all engineers used the Claude Code tooling).",
+    "level": "Director",
+    "level_evidence": "Led managers he hired in India over a 40+ engineer site, across a multi-site org (Austin, India, UK): Director in scope at least (leads people who lead teams). Title Senior Director comes from an aggregator snippet; total headcount is not stated, so Senior Director scope (100-300) is not proven.",
+    "industry": "Legal technology SaaS (eDiscovery); earlier retail coupons (RetailMeNot).",
+    "size_stage": "DISCO: mid-size public SaaS company (headcount not stated). Convey and RetailMeNot: not stated.",
+    "recent": "DISCO (about 2020 to Nov 2026) counts fully; the AI delivery work is 2025-2026. Convey and RetailMeNot dates are not stated; check whether they ended more than 7 years ago. Since mid-November 2026 he runs a one-person software studio worked by Claude agents (post)."
+  },
+  "title_vs_scope": "Title (Senior Director, aggregator only) and the shown scope (managers over a 40+ engineer India site plus Austin and UK teams) agree on Director or above; the full org size is needed to confirm Senior Director.",
+  "wise_wolf": "Lead with the AI-assisted development lifecycle and its results, because that is what he asks for next and it is recent and measured; keep him at Director to Senior Director roles where AI changes how engineers build, not ML or model roles.",
+  "target_roles": [
+    "Director of Engineering, Developer Platform or AI-assisted engineering (remote US)",
+    "Senior Director of Engineering at a mid-size B2B SaaS company that is rolling out AI coding tools",
+    "Director of Engineering, legal tech or eDiscovery SaaS (Austin or remote)"
+  ],
+  "avoid_roles": [
+    "Director of AI or ML Platform (model training, inference serving): shares the word 'AI' but is a different subfunction he has not done (trap 1, matching words)",
+    "Director, Engineering at a clinical or HIPAA product: product engineering fits, but the regulated health must is not shown (independent review)"
+  ],
+  "pitch": "Sankalp spent six years leading engineering at DISCO, a legal tech SaaS company, across Austin, India and the UK, and helped open the India office and grow it to 40+ engineers. He built the delivery system that became DISCO's AI-assisted development lifecycle: the first team shipped a platform three months early with about half the planned team, and eight more teams adopted it. He also cut AI spend by about a third in two months. He wants to lead a team where AI is changing how software gets built.",
+  "risks": [
+    "All titles come from an aggregator snippet; total headcount is not stated",
+    "Profile photo is from 2018",
+    "Running a solo AI studio since mid-November may read as a side venture; confirm he wants full-time"
+  ],
+  "kickoff_questions": [
+    "What was your exact title at DISCO, who did you report to, and how many managers and engineers reported to you in total?",
+    "What were your dates and team sizes at Convey and RetailMeNot?",
+    "Do you want a developer platform or AI-enablement role, or a product engineering role, and is remote a must?"
+  ]
+}
