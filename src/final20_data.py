@@ -64,7 +64,7 @@ def prepared(n):
     fit = "".join(f"<tr><td>{e(r)}</td><td>{e(p)}</td></tr>" for r, p in zip(x["fit"]["reqs"], x["fit"]["proofs"]))
     ev = "".join(f'<a class="src" href="{e(u)}" target="_blank" rel="noopener">{_lab(u)} ↗</a>' for u in links[:3])
     return f'''<details class="prepx" open><summary><span class="chip red">Closed 11 Dec</span> <b>Prepared first: {e(x["role"])} at {e(x["co"])}</b> <span class="when">the full outreach we had ready before the post was taken down</span></summary>
-<div class="orole">{logo_img("life360.com", "Life360")}<div><b>{e(x["role"])}</b><div class="co">{e(x["co"])}</div></div><span class="chip green">GOOD · exact fit</span><a class="link" href="{e(x["url"])}" target="_blank" rel="noopener">Old post link (now closed) →</a></div>
+<div class="orole">{logo_img("life360.com", "Life360")}<div><b>{e(x["role"])}</b><div class="co">{e(x["co"])}</div></div><span class="chip green">GOOD</span><a class="link" href="{e(x["url"])}" target="_blank" rel="noopener">Old post link (now closed) →</a></div>
 <table class="fitc"><tr><th>The role asked for</th><th>Tim has</th></tr>{fit}</table>
 <div class="ogrid"><div class="hmc"><h5>Was writing to</h5><h3>{e(x["hm"])}</h3><p class="sm">Chief Information Security Officer at Life360. The post said the role reports to the CISO, and he posted that he was hiring for it.</p>
 <div class="pills"><span class="chip green">Direct hiring manager</span><span class="chip">Confidence HIGH</span></div>
