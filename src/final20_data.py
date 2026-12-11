@@ -52,10 +52,25 @@ FIT = {"Yuri Bernstein": ("GOOD · exact fit", "green"), "Tim McCune": ("AVERAGE
 def _fit(n): t, c = FIT.get(n, ("GOOD · exact fit", "green")); return f'<span class="chip {c}">{e(t)}</span>'
 def _verified(a): return bool(a["email"]) and a.get("email_status", "").startswith("provider-verified")
 EXTRA_LINKS = {"https://careers.upstart.com/jobs/senior-engineering-manager-site-reliability": ["https://www.linkedin.com/posts/nicotomacelli_senior-engineering-manager-site-reliability-activity-7526647086864445440-BWaD"]}
-PREV = {"Tim McCune": "First match: Director, AI Platforms at Life360, writing to Ben Lim, the CISO it reports to. Our recheck on the morning of 11 Dec found the post taken down, so Tim moves to his closest live role below.",
+PREV = {"Tim McCune": "Tim was matched to Director, AI Platforms at Life360, with the hiring manager and email ready (below). Our recheck on the morning of 11 Dec found the post taken down, so he moves to his closest live role.",
         "Sankalp Acharya": "First match: Director, AI Platforms at Life360. The post was taken down on 11 Dec, so Sankalp moves to his closest live role below."}
 NEXT = {"Tim McCune": "Next: ask Tim if he would take hybrid in San Francisco or Seattle, and ask Motive whether the role could be remote.",
         "Sankalp Acharya": "Next: ask Sankalp if he would take hybrid in Oakland, and ask Everlaw whether the role could be remote."}
+
+_OLD = {x["client"]: x for x in json.load(open(_F / "final20_emails_pre_top2.json", encoding="utf-8"))}
+def prepared(n):
+    if n != "Tim McCune": return ""
+    x = _OLD[n]; s = slug(n) + "-old"; links = _links(x["url"])
+    fit = "".join(f"<tr><td>{e(r)}</td><td>{e(p)}</td></tr>" for r, p in zip(x["fit"]["reqs"], x["fit"]["proofs"]))
+    ev = "".join(f'<a class="src" href="{e(u)}" target="_blank" rel="noopener">{_lab(u)} ↗</a>' for u in links[:3])
+    return f'''<details class="prepx" open><summary><span class="chip red">Closed 11 Dec</span> <b>Prepared first: {e(x["role"])} at {e(x["co"])}</b> <span class="when">the full outreach we had ready before the post was taken down</span></summary>
+<div class="orole">{logo_img("life360.com", "Life360")}<div><b>{e(x["role"])}</b><div class="co">{e(x["co"])}</div></div><span class="chip green">GOOD · exact fit</span><a class="link" href="{e(x["url"])}" target="_blank" rel="noopener">Old post link (now closed) →</a></div>
+<table class="fitc"><tr><th>The role asked for</th><th>Tim has</th></tr>{fit}</table>
+<div class="ogrid"><div class="hmc"><h5>Was writing to</h5><h3>{e(x["hm"])}</h3><p class="sm">Chief Information Security Officer at Life360. The post said the role reports to the CISO, and he posted that he was hiring for it.</p>
+<div class="pills"><span class="chip green">Direct hiring manager</span><span class="chip">Confidence HIGH</span></div>
+<div class="addr">{e(x["email"])}</div><div class="ok">✓ Provider-verified on Life360's domain, 11 Dec 2026.</div><div class="evs">{ev}</div></div>
+<div class="mail"><div class="mh"><button class="copy" data-t="{s}-b1">Copy</button><div><span>From</span>Tim McCune, from their own account</div><div><span>To</span>{e(x["email"])}</div><div><span>Subject</span>{e(x["subject"])}</div></div><pre id="{s}-b1">{e(x["body"])}</pre></div></div></details>
+<h5 class="nowx">Now: his closest live role</h5>'''
 
 def _lvl(n): a = ASSIGN[n]; return LEVEL.get(n, "unknown" if a["hm"].startswith("[") else "direct")
 def _links(url):
@@ -91,7 +106,7 @@ def outreach(n):
     nxt = (f'<p class="nextx"><b>{e(NEXT[n])}</b></p>' if n in NEXT else "")
     fu = "".join(f'<li><b>{e(t.split(":")[0])}</b>{e(t.split(":", 1)[1]) if ":" in t else ""}</li>' for t in x["followups"])
     return f'''<div class="outr"><div class="oh"><h4>Who we write to, and the email</h4><span class="when">Role live on the employer's job board, checked 11 Dec 2026 · draft only, nothing sent</span></div>
-{prev}<div class="orole">{logo_img(DOM.get(a["co"]), a["co"])}<div><b>{e(_role(a))}</b><div class="co">{e(a["co"])}</div></div>{_fit(n)}{shared}<a class="link" href="{e(a["url"])}" target="_blank" rel="noopener">Open live post →</a></div>
+{prev}{prepared(n)}<div class="orole">{logo_img(DOM.get(a["co"]), a["co"])}<div><b>{e(_role(a))}</b><div class="co">{e(a["co"])}</div></div>{_fit(n)}{shared}<a class="link" href="{e(a["url"])}" target="_blank" rel="noopener">Open live post →</a></div>
 <table class="fitc"><tr><th>The role asks for</th><th>{e(first)} has</th></tr>{fit}</table>
 <p class="gapx"><b>Gap, said honestly:</b> {e(x["fit"]["gap"])}</p>{nxt}
 <div class="ogrid"><div class="hmc"><h5>Writing to</h5><h3>{e(a["hm"])}</h3><p class="sm">{e(a["hm_title"])}</p>
@@ -137,6 +152,7 @@ EXTRA_CSS = """
 .orole .link{margin-left:auto}
 .fitc{width:100%;border-collapse:collapse;margin:14px 0 10px;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .fitc th{text-align:left;font:600 12.5px var(--sans);color:var(--mist);background:#fafbfc;padding:8px 12px}.fitc td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;width:50%}
+.prepx{background:#fff;border:1px dashed #e2b4ae;border-radius:14px;padding:12px 14px;margin:0 0 16px}.prepx summary{cursor:pointer;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.prepx .orole,.prepx .fitc,.prepx .hmc,.prepx .mail{opacity:.92}.nowx{margin:6px 0 8px}
 .prevx .chip{white-space:nowrap;flex:none}.prevx{display:flex;gap:8px;align-items:flex-start;background:#fdecea;border-radius:10px;padding:9px 12px;font-size:14px;margin:0 0 12px}.nextx{margin:-8px 0 16px;font-size:14px}
 .gapx{background:#fff1d6;border-radius:10px;padding:9px 12px;font-size:14px;margin:0 0 16px}
 .ogrid>*{min-width:0}.ogrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;margin-bottom:12px}
