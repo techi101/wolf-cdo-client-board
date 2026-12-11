@@ -39,9 +39,12 @@ def logo_img(domain, name, cls="lg"):
     p = logo(domain)
     return f'<img class="{cls}" src="{p}" alt="{e(name)}" loading="lazy">' if p else f'<span class="{cls} mono">{e(name[:1])}</span>'
 
+_LI = {"Derek Shehata": "https://www.linkedin.com/in/derekshehata", "Anil Virmani": "https://www.linkedin.com/in/anilvirmani1",
+       "Anna Cottrill": "https://www.linkedin.com/in/annacottrill", "Sankalp Acharya": "https://www.linkedin.com/in/sankalp-acharya"}
 def profile_url(n):
     f = R / "profiles" / (n.replace(" ", "_") + ".md")
-    return f.read_text(encoding="utf-8").splitlines()[0].strip() if f.exists() else ""
+    u = f.read_text(encoding="utf-8").splitlines()[0].strip() if f.exists() else ""
+    return u if u.startswith("http") else _LI.get(n, "")
 import sys as _s
 PUBLIC = "--public" in _s.argv
 PH = PHOTOS
@@ -137,7 +140,7 @@ for L in leads:
     tvs = f'<p class="note">{e(D["title_vs_scope"])}</p>' if D.get("title_vs_scope") else ""
     files.append(f"""<section class="file" id="{slug(L['name'])}">
 <div class="fh"><span class="av big">{initials(L['name'])}{photo(L['name'], 'ph')}</span><div class="fhm"><h2>{e(L['name'])}</h2>
-<div class="co">{e(D.get('headline') if (D.get('headline') or '') and not D.get('headline','').lower().startswith('not stated') else L['last'])}</div><div class="when">{e(D.get('location') or L['where'])} · {e(D.get('total_experience') or '')} · posted {e(L['posted'])} · <a href="{e(L['url'])}" target="_blank" rel="noopener" class="src">their post</a> · <a href="{e(profile_url(L['name']))}" target="_blank" rel="noopener" class="src">LinkedIn profile</a>{email(L['name'])}</div></div>
+<div class="co">{e(D.get('headline') if (D.get('headline') or '') and not D.get('headline','').lower().startswith('not stated') else L['last'])}</div><div class="when">{e(D.get('location') or L['where'])} · {e(D.get('total_experience') or '')} · posted {e(L['posted'])} · <a href="{e(L['url'])}" target="_blank" rel="noopener" class="src">their post</a>{(' · <a href="' + e(profile_url(L['name'])) + '" target="_blank" rel="noopener" class="src">LinkedIn profile</a>') if profile_url(L['name']) else ''}{email(L['name'])}</div></div>
 <div class="logos">{logos}</div></div>
 <div class="wants"><b>Wants:</b> {e(L['wants'])} · {e(L['where'])}</div>{outreach(L['name'])}
 <div class="grid2"><div><h4>What {e(L['name'].split()[0])}'s resume tells us</h4><table class="rt">{resume_table(D)}</table>{tvs}

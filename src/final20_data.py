@@ -47,7 +47,7 @@ DOM = {"Life360": "life360.com", "Yugabyte": "yugabyte.com", "Mercury": "mercury
 
 
 FIT = {"Yuri Bernstein": ("GOOD · exact fit", "green"), "Tim McCune": ("AVERAGE · his exact area, hybrid: ask Tim", "amber"),
-       "Joel Weiss": ("GOOD · gap: years in governance", "green"), "Derek Shehata": ("AVERAGE · integration work not shown", "amber"),
+       "Joel Weiss": ("STRETCH · asks 3+ years leading governance, he shows about 16 months", "amber"), "Derek Shehata": ("AVERAGE · integration work not shown", "amber"),
        "Tracy Wong": ("STRETCH · no banking work shown", "amber"), "Sankalp Acharya": ("AVERAGE · same field, hybrid: ask Sankalp", "amber"),
        "Rob Lajeunesse": ("AVERAGE · adjacent product area", "amber")}
 def _fit(n): t, c = FIT.get(n, ("GOOD · exact fit", "green")); return f'<span class="chip {c}">{e(t)}</span>'
