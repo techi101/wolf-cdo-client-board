@@ -182,6 +182,7 @@ def _clean_text(t):
         (r"All titles come from an aggregator snippet; total headcount is not stated", "Titles and total headcount to confirm on the kickoff call"),
         (r";?\s*LinkedIn is not readable without login", ""),
         (r"\bis null\b", "is not known"),
+        (r"title and lead tag say", "title says"),
         (r"\s*\(at least (\d+) years:[^)]*\)", r" · \1+ years"),
     ]
     import re as _re
