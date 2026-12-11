@@ -83,7 +83,7 @@ for i, (score, n, L, D, r, P, good, base, src, fee, mkt) in enumerate(order, 1):
 <td class="hs">{e(r.get('level',''))}<small>{e(r.get('function',''))} · {e(r.get('subfunction',''))}</small></td><td class="num hs">{e(mdate(L['posted']))}</td>
 <td><span class="mk {mkt.lower()}">{mkt}</span><small>{len(good)} good, {len(P) - len(good)} average</small></td>
 <td class="num h2">{k(base)}<small>{e(src)}</small></td><td class="num fee">${fee:,}</td></tr>""")
-    cards = "".join(f"""<li><img class="lg" src="{B2.logo(DOM.get(p['board'])) or ''}" alt="" onerror="this.style.visibility='hidden'"><div><a href="{e(p['url'])}" target="_blank" rel="noopener"><b>{e(p['title'])}</b></a>
+    cards = "".join(f"""<li>{(f'<img class="lg" src="{B2.logo(DOM.get(p["board"]))}" alt="">') if B2.logo(DOM.get(p['board'])) else '<span class="lg"></span>'}<div><a href="{e(p['url'])}" target="_blank" rel="noopener"><b>{e(p['title'])}</b></a>
 <div class="co">{e(co(p))} · {e(p['loc'][:48])}{' · ' + k(p['pay'][0]) + ' to ' + k(p['pay'][1]) if p['pay'] else ''}</div><div class="why">{e(p['why'])}</div></div>
 <span class="v {p['verdict'].lower()}">{p['verdict'].title()}</span></li>""" for p in P)
     tvs = D.get("title_vs_scope")
