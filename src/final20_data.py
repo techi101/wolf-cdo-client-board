@@ -46,11 +46,10 @@ DOM = {"Life360": "life360.com", "Yugabyte": "yugabyte.com", "Mercury": "mercury
        "Upstart": "upstart.com", "Render": "render.com", "Clover Health (Counterpart Health)": "cloverhealth.com", "ZenBusiness": "zenbusiness.com", "Coinbase": "coinbase.com", "Motive": "gomotive.com", "Everlaw": "everlaw.com"}
 
 
-FIT = {"Yuri Bernstein": ("GOOD · exact fit", "green"), "Tim McCune": ("AVERAGE · his exact area, hybrid: ask Tim", "amber"),
-       "Joel Weiss": ("STRETCH · asks 3+ years leading governance, he shows about 16 months", "amber"), "Derek Shehata": ("AVERAGE · integration work not shown", "amber"),
-       "Tracy Wong": ("STRETCH · no banking work shown", "amber"), "Sankalp Acharya": ("AVERAGE · same field, hybrid: ask Sankalp", "amber"),
-       "Rob Lajeunesse": ("AVERAGE · adjacent product area", "amber")}
-def _fit(n): t, c = FIT.get(n, ("GOOD · exact fit", "green")); return f'<span class="chip {c}">{e(t)}</span>'
+FIT = {"Yuri Bernstein": ("GOOD", "green"), "Tim McCune": ("AVERAGE", "amber"), "Joel Weiss": ("STRETCH", "amber"),
+       "Derek Shehata": ("AVERAGE", "amber"), "Tracy Wong": ("STRETCH", "amber"), "Sankalp Acharya": ("AVERAGE", "amber"),
+       "Rob Lajeunesse": ("AVERAGE", "amber")}
+def _fit(n): t, c = FIT.get(n, ("GOOD", "green")); return f'<span class="chip {c}">{e(t)}</span>'
 def _verified(a): return bool(a["email"]) and a.get("email_status", "").startswith("provider-verified")
 EXTRA_LINKS = {"https://job-boards.greenhouse.io/gomotive/jobs/8686131002": ["https://sfelc.com/speaker/prashant-ramarao"], "https://careers.upstart.com/jobs/senior-engineering-manager-site-reliability": ["https://www.linkedin.com/posts/nicotomacelli_senior-engineering-manager-site-reliability-activity-7526647086864445440-BWaD"]}
 PREV = {"Tim McCune": "Tim was matched to Director, AI Platforms at Life360, with the hiring manager and email ready (below). Our recheck on the morning of 11 Dec found the post taken down, so he moves to his closest live role.",
