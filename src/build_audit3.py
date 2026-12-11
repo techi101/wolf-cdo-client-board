@@ -57,7 +57,7 @@ for L in leads:
     score = (len(good) * 2 + len(P)) * (1.15 if L.get("tier") == "A" else 1)
     order.append((score, n, L, D, r, P, good, base, src, fee, mkt))
     tot_fee += fee; tot_good += len(good); tot_roles += len(P)
-order.sort(key=lambda x: -x[0])
+# keep the board order (same as index.html)
 
 def first_msg(n, L, P, good, D):
     f = n.split()[0]
