@@ -33,10 +33,11 @@ _HM = json.load(open(_F / "hm_A.json", encoding="utf-8")) + json.load(open(_F / 
 LIVE = json.load(open(_F / "live.json", encoding="utf-8"))
 N_VER = sum(1 for a in ASSIGN.values() if a["email"] and a.get("email_status", "").startswith("provider-verified"))
 N_HM = sum(1 for a in ASSIGN.values() if not a["hm"].startswith("["))
-LEVEL = {"Yuri Bernstein": "own", "Tim McCune": "unknown", "Derek Shehata": "direct", "Tracy Wong": "direct", "Tim Bracken": "direct", "Joel Weiss": "direct",
+LEVEL = {"Yuri Bernstein": "own", "Tim McCune": "likely", "Derek Shehata": "direct", "Tracy Wong": "direct", "Tim Bracken": "direct", "Joel Weiss": "direct",
          "Anil Virmani": "direct", "Tony Bartolucci": "direct", "Sankalp Acharya": "unknown", "Mike Stancliffe": "skip", "Austin Hughes": "skip",
          "Jessica Kirkham": "skip", "Scott Latsa": "skip", "Anna Cottrill": "skip"}
 LEVEL_TXT = {"own": ("Hiring manager's own post", "He posted that he is hiring this role into his own org and asked people to reach out to him directly.", "green"),
+             "likely": ("Likely hiring manager", "Heads the org this role sits in. The post does not name who it reports to, so we confirm before sending.", "amber"),
              "direct": ("Direct hiring manager", "One level above the role: the person this role reports to.", "green"),
              "skip": ("Two levels up", "Likely the hiring manager's boss. Find the direct manager before sending.", "amber"),
              "unknown": ("Name not public", "The person this role reports to is not named in public yet; we find the name before sending.", "")}
@@ -51,7 +52,7 @@ FIT = {"Yuri Bernstein": ("GOOD · exact fit", "green"), "Tim McCune": ("AVERAGE
        "Rob Lajeunesse": ("AVERAGE · adjacent product area", "amber")}
 def _fit(n): t, c = FIT.get(n, ("GOOD · exact fit", "green")); return f'<span class="chip {c}">{e(t)}</span>'
 def _verified(a): return bool(a["email"]) and a.get("email_status", "").startswith("provider-verified")
-EXTRA_LINKS = {"https://careers.upstart.com/jobs/senior-engineering-manager-site-reliability": ["https://www.linkedin.com/posts/nicotomacelli_senior-engineering-manager-site-reliability-activity-7526647086864445440-BWaD"]}
+EXTRA_LINKS = {"https://job-boards.greenhouse.io/gomotive/jobs/8686131002": ["https://sfelc.com/speaker/prashant-ramarao"], "https://careers.upstart.com/jobs/senior-engineering-manager-site-reliability": ["https://www.linkedin.com/posts/nicotomacelli_senior-engineering-manager-site-reliability-activity-7526647086864445440-BWaD"]}
 PREV = {"Tim McCune": "Tim was matched to Director, AI Platforms at Life360, with the hiring manager and email ready (below). Our recheck on the morning of 11 Dec found the post taken down, so he moves to his closest live role.",
         "Sankalp Acharya": "First match: Director, AI Platforms at Life360. The post was taken down on 11 Dec, so Sankalp moves to his closest live role below."}
 NEXT = {"Tim McCune": "Next: ask Tim if he would take hybrid in San Francisco or Seattle, and ask Motive whether the role could be remote.",
