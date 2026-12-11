@@ -36,7 +36,8 @@ def dossier(n):
     return json.load(open(p, encoding="utf-8")) if p.exists() else {}
 LEVEL_BASE = {"Manager": 190000, "Senior Manager": 215000, "Director": 240000, "Senior Director": 270000}
 def photo(n):
-    f = (PH.get(n) or {}).get("file")
+    _f = OUT / "photos" / (re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") + ".jpg")
+    f = f"photos/{_f.name}" if _f.exists() else ""
     ini = "".join(w[0] for w in n.split()[:2])
     return f'<span class="av">{ini}{f"<img class=ph src={f} alt=>" if f else ""}</span>'
 def mdate(s):

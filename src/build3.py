@@ -142,7 +142,7 @@ for L in leads:
 <div class="fh"><span class="av big">{initials(L['name'])}{photo(L['name'], 'ph')}</span><div class="fhm"><h2>{e(L['name'])}</h2>
 <div class="co">{e(D.get('headline') if (D.get('headline') or '') and not D.get('headline','').lower().startswith('not stated') else L['last'])}</div><div class="when">{e(D.get('location') or L['where'])} · {e(D.get('total_experience') or '')} · posted {e(L['posted'])} · <a href="{e(L['url'])}" target="_blank" rel="noopener" class="src">their post</a>{(' · <a href="' + e(profile_url(L['name'])) + '" target="_blank" rel="noopener" class="src">LinkedIn profile</a>') if profile_url(L['name']) else ''}{email(L['name'])}</div></div>
 <div class="logos">{logos}</div></div>
-<div class="wants"><b>Wants:</b> {e(L['wants'])} · {e(L['where'])}</div>{outreach(L['name'])}
+<div class="wants"><b>Wants:</b> {e(L['wants'])}{(' · ' + e(L['where'])) if not re.match(r"(?i)not in (post|snippet)", L['where']) else ''}</div>{outreach(L['name'])}
 <div class="grid2"><div><h4>What {e(L['name'].split()[0])}'s resume tells us</h4><table class="rt">{resume_table(D)}</table>{tvs}
 <div class="wise"><span>The wise wolf says</span>{e(D.get('wise_wolf') or '')}</div></div>
 <div><h4>Career</h4><ol class="career">{career(D)}</ol></div></div>
@@ -200,6 +200,13 @@ def _clean_text(t):
         (r";?\s*LinkedIn is not readable without login", ""),
         (r"\bis null\b", "is not known"),
         (r"\s*\(at least (\d+) years:[^)]*\)", r" · \1+ years"),
+        (r"^\s*not stated to not stated\s*$", "dates not public"),
+        (r"\bnot stated to (\S.*)$", r"to \1"),
+        (r"\s*\((?:[^()]*?)per Enterprise Storage Forum\)", ""),
+        (r"^\s*not stated\s*$", "not public"),
+        (r"\s*The lead file(?:'|&#x27;)s [^.]*\.", ""),
+        (r"\s*\(Enterprise Storage Forum\)", ""),
+        (r"is the material(?:'|&#x27;)s own example of a Manager in scope", "is Manager in scope"),
     ]
     import re as _re
     for a, b in rules: t = _re.sub(a, b, t, flags=_re.I | _re.M)
