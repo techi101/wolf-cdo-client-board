@@ -35,6 +35,17 @@ def dossier(n):
     p = R / "dossiers" / (n.replace(" ", "_") + ".json")
     return json.load(open(p, encoding="utf-8")) if p.exists() else {}
 LEVEL_BASE = {"Manager": 190000, "Senior Manager": 215000, "Director": 240000, "Senior Director": 270000}
+
+_EXTRA = {'zenbusiness': 'zenbusiness.com', 'twilio': 'twilio.com', 'hims-and-hers': 'hims.com', 'natera': 'natera.com', 'gitlab': 'gitlab.com', 'render': 'render.com', 'lyft': 'lyft.com', 'robinhood': 'robinhood.com', 'veeamsoftware': 'veeam.com', 'samsara': 'samsara.com', 'yugabyte': 'yugabyte.com', 'localitymediallcdbafirstdue': 'firstdue.com', 'coinbase': 'coinbase.com', 'empower': 'empower.com', 'discord': 'discord.com', 'trase': 'trasesystems.com', 'everlaw': 'everlaw.com', 'gomotive': 'gomotive.com'}
+def _logo(p):
+    d = _EXTRA.get(p.get("board")) or DOM.get(p.get("board"))
+    if not d:
+        u = (p.get("url") or "").lower()
+        for k, v in list(_EXTRA.items()) + list(DOM.items()):
+            if k and k.lower() in u: d = v; break
+    if d and (OUT / "logos" / (d + ".png")).exists(): return f'<img class="lg" src="logos/{d}.png" alt="">'
+    return '<span class="lg"></span>'
+
 def photo(n):
     _f = OUT / "photos" / (re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") + ".jpg")
     f = f"photos/{_f.name}" if _f.exists() else ""
@@ -83,7 +94,7 @@ for i, (score, n, L, D, r, P, good, base, src, fee, mkt) in enumerate(order, 1):
 <td class="hs">{e(r.get('level',''))}<small>{e(r.get('function',''))} · {e(r.get('subfunction',''))}</small></td><td class="num hs">{e(mdate(L['posted']))}</td>
 <td><span class="mk {mkt.lower()}">{mkt}</span><small>{len(good)} good, {len(P) - len(good)} average</small></td>
 <td class="num h2">{k(base)}<small>{e(src)}</small></td><td class="num fee">${fee:,}</td></tr>""")
-    cards = "".join(f"""<li>{(f'<img class="lg" src="{B2.logo(DOM.get(p["board"]))}" alt="">') if B2.logo(DOM.get(p['board'])) else '<span class="lg"></span>'}<div><a href="{e(p['url'])}" target="_blank" rel="noopener"><b>{e(p['title'])}</b></a>
+    cards = "".join(f"""<li>{_logo(p)}<div><a href="{e(p['url'])}" target="_blank" rel="noopener"><b>{e(p['title'])}</b></a>
 <div class="co">{e(co(p))} · {e(p['loc'][:48])}{' · ' + k(p['pay'][0]) + ' to ' + k(p['pay'][1]) if p['pay'] else ''}</div><div class="why">{e(p['why'])}</div></div>
 <span class="v {p['verdict'].lower()}">{p['verdict'].title()}</span></li>""" for p in P)
     tvs = D.get("title_vs_scope")
