@@ -80,7 +80,7 @@ def outreach(n):
 <div class="pills"><span class="chip {LEVEL_TXT[lv][2]}">{LEVEL_TXT[lv][0]}</span><span class="chip">Confidence {e(a["hm_conf"])}</span></div>
 <p class="sm">{LEVEL_TXT[lv][1]}</p>{em}<div class="evs">{ev}</div></div>
 <div><div class="mtabs" role="tablist" aria-label="Emails for {e(n)}"><button role="tab" aria-selected="true" aria-controls="{s}-m1" id="{s}-t1">To the hiring manager, as {e(first)}</button><button role="tab" aria-selected="false" tabindex="-1" aria-controls="{s}-m2" id="{s}-t2">To {e(first)}, from me</button></div>
-<div class="mail" id="{s}-m1" role="tabpanel" aria-labelledby="{s}-t1"><div class="mh"><button class="copy" data-t="{s}-b1">Copy</button><div><span>From</span>{e(n)}, from their own account</div><div><span>To</span>{e(a["email"]) or "[work email to find]"}</div><div><span>Subject</span>{e(x["subject"])}</div></div><pre id="{s}-b1">{e(x["body"])}</pre></div>
+<div class="mail" id="{s}-m1" role="tabpanel" aria-labelledby="{s}-t1"><div class="mh"><button class="copy" data-t="{s}-b1">Copy</button><div><span>From</span>{e(n)}, from their own account</div><div><span>To</span>{e(a["email"]) or "[hiring manager's work email]"}</div><div><span>Subject</span>{e(x["subject"])}</div></div><pre id="{s}-b1">{e(x["body"])}</pre></div>
 <div class="mail" id="{s}-m2" role="tabpanel" aria-labelledby="{s}-t2" hidden><div class="mh"><button class="copy" data-t="{s}-b2">Copy</button><div><span>From</span>Nitesh, CDO</div><div><span>To</span>{e(n)}</div></div><pre id="{s}-b2">{e(x["to_client"])}</pre></div></div></div>
 <h5>Follow-up plan</h5><ol class="fu">{fu}</ol></div>'''
 

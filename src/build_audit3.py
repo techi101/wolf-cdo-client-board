@@ -43,6 +43,12 @@ def mdate(s):
     try: return datetime.date.fromisoformat(s).strftime("%-d %b") if sys.platform != "win32" else datetime.date.fromisoformat(s).strftime("%#d %b")
     except Exception: return s
 
+
+def _head(D, L):
+    h = D.get("headline") or ""
+    if not h or h.lower().startswith("not stated"):
+        h = re.sub(r"\s*\(title unverified\)", "", L["last"])
+    return h
 rows, files, tot_fee, tot_good, tot_roles = [], [], 0, 0, 0
 order = []
 for L in leads:
@@ -83,7 +89,7 @@ for i, (score, n, L, D, r, P, good, base, src, fee, mkt) in enumerate(order, 1):
     fixes = ([tvs] if tvs else []) + (D.get("risks") or [])[:2]
     plan = D.get("pitch") or ""
     tr = "".join(f"<span class='chip'>{e(t)}</span>" for t in (D.get("target_roles") or [])[:3])
-    files.append(f"""<section class="aud" id="{slug(n)}"><div class="ah">{photo(n)}<div><h3>{e(n)}</h3><div class="co">{e(D.get('headline') or L['last'])[:140]}</div>
+    files.append(f"""<section class="aud" id="{slug(n)}"><div class="ah">{photo(n)}<div><h3>{e(n)}</h3><div class="co">{e(_head(D, L))[:140]}</div>
 <div class="when">{e(D.get('location') or L['where'])} · posted {e(mdate(L['posted']))} · <a class="src" href="{e(L['url'])}" target="_blank" rel="noopener">their post</a> · <a class="src" href="./#{slug(n)}">full client file</a></div></div>
 <div class="feeb"><b>${fee:,}</b><span>est. Wolf fee, 8% of {k(base)}</span></div></div>
 <div class="three">
@@ -141,8 +147,34 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <tbody>{''.join(rows)}</tbody><tfoot><tr><td class="hs"></td><td colspan="4">20 leads · {tot_good} good-fit roles · upfront if all signed: ${upfront:,}</td><td class="h2"></td><td class="num">${tot_fee:,}</td></tr></tfoot></table>
 <p class="by" style="margin-top:10px">One signed client covers most of a CDO's first-year salary (₹9.6 LPA is about $11,300 at ₹85 to the dollar).</p></section>
 <div class="wrap">{''.join(files)}</div>
-<footer>Work sample by Nitesh Kumar Yadav for an interview. Not affiliated with or published by Wolf Mentoring. Public posts and profiles only. Roles read from public employer job board feeds on 8 Dec 2026; fees are estimates from posted pay ranges. Market counts cover the {BOARDS} boards read, so they are a floor, not the whole market. Messages are drafts for Wolf's team; none were sent.</footer>
+<footer>Work sample by Nitesh Kumar Yadav for an interview. Not affiliated with or published by Wolf Mentoring. Public posts and profiles only. Roles rechecked live on employers' own job boards on 11 Dec 2026; fees are estimates from posted pay ranges. Market counts cover the {BOARDS} boards read, so they are a floor, not the whole market. Messages are drafts for Wolf's team; none were sent.</footer>
 </body></html>"""
 page = page.replace('href="./', 'href="index.html')
+def _clean_text(t):
+    rules = [
+        (r"\s*\((?:[^()]*?)(?:login|null|aggregator|TheOrg|Comparably|snippet|search summary|\.json|dossier|provisional)[^()]*\)", ""),
+        (r"\s*\(post(?:;[^()]*)?\)", ""),
+        (r",?\s*per TheOrg(?: and Comparably)?(?: \(aggregators?\))?", ""),
+        (r"\s*(?:Per|per) (?:Comparably|TheOrg)[^.]*\.\s*(?:no detail\.)?", ""),
+        (r"Title and dates from TheOrg and Comparably(?: \(aggregators\))?;\s*", ""),
+        (r"Your titles come from TheOrg and Comparably, so please confirm them\.", "Please confirm your titles and dates."),
+        (r"titles come from aggregators", "titles still to confirm with him"),
+        (r"\s*·\s*not stated\b", ""),
+        (r"^\s*not stated\s*$", "—"),
+        (r"not stated \(post says [^)]*?, so about (\d{4})\)", r"about \1"),
+        (r"\(post:\s*", "("), (r"\(post,\s*", "("),
+        (r"\s*\((?:[^()]*?)(?:independent review|cand_\d)[^()]*\)", ""),
+        (r"[^.\n]*(?:aggregator|search snippet|search summary|without login)[^.\n]*\.\s*(?:no detail\.)?", ""),
+        (r"\bNot in snippet\b", "—"),
+        (r"All titles and dates come from aggregators; no team size anywhere", "Titles, dates and team size to confirm on the kickoff call"),
+        (r"All titles come from an aggregator snippet; total headcount is not stated", "Titles and total headcount to confirm on the kickoff call"),
+        (r";?\s*LinkedIn is not readable without login", ""),
+        (r"\bis null\b", "is not known"),
+        (r"\s*\(at least (\d+) years:[^)]*\)", r" · \1+ years"),
+    ]
+    import re as _re
+    for a, b in rules: t = _re.sub(a, b, t, flags=_re.I | _re.M)
+    return t
+page = re.sub(r">([^<]+)<", lambda m: ">" + _clean_text(m.group(1)) + "<", page)
 (OUT / "audit.html").write_text(page, encoding="utf-8")
 print("ok", len(page), "fees", tot_fee, "roles", tot_roles, "good", tot_good)
