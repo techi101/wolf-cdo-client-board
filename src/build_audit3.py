@@ -132,7 +132,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
 <header class="top"><div class="in"><div class="brand"><span class="mark">N</span>Market Audits <em>· CDO work sample</em></div>
-<nav><a href="walk.html">One client</a><a href="#pipeline">Pipeline</a><a href="#{slug(order[0][1])}">Audits</a><a href="./">Client board</a></nav>
+<nav><a href="#pipeline">Pipeline</a><a href="#{slug(order[0][1])}">Audits</a><a href="./">Client board</a></nav>
 <a class="cta" href="#pipeline">See the pipeline</a></div></header>
 <section class="hero"><div class="badge"><i></i>Prepared for the Wolf Mentoring CDO culture round · 11 Dec 2026</div>
 <h1>Twenty Market Audits, <span class="grad">done before the first call.</span></h1>
