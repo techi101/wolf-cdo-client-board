@@ -46,8 +46,8 @@ DOM = {"Life360": "life360.com", "Yugabyte": "yugabyte.com", "Mercury": "mercury
        "Upstart": "upstart.com", "Render": "render.com", "Clover Health (Counterpart Health)": "cloverhealth.com", "ZenBusiness": "zenbusiness.com", "Coinbase": "coinbase.com", "Motive": "gomotive.com", "Everlaw": "everlaw.com"}
 
 
-FIT = {"Yuri Bernstein": ("GOOD", "green"), "Tim McCune": ("AVERAGE", "amber"), "Joel Weiss": ("STRETCH", "amber"),
-       "Derek Shehata": ("AVERAGE", "amber"), "Tracy Wong": ("STRETCH", "amber"), "Sankalp Acharya": ("AVERAGE", "amber"),
+FIT = {"Yuri Bernstein": ("GOOD", "green"), "Tim McCune": ("AVERAGE", "amber"), "Joel Weiss": ("AVERAGE", "amber"),
+       "Derek Shehata": ("AVERAGE", "amber"), "Tracy Wong": ("AVERAGE", "amber"), "Sankalp Acharya": ("AVERAGE", "amber"),
        "Rob Lajeunesse": ("AVERAGE", "amber")}
 def _fit(n): t, c = FIT.get(n, ("GOOD", "green")); return f'<span class="chip {c}">{e(t)}</span>'
 def _verified(a): return bool(a["email"]) and a.get("email_status", "").startswith("provider-verified")
