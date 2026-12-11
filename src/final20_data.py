@@ -8,7 +8,7 @@ for _p in (R / "site_v3" / "photos").glob("*.jpg"): _sh.copy(_p, OUT / "photos" 
 for _p in (R / "site_v3" / "logos").glob("*.png"):
     if not (OUT / "logos" / _p.name).exists(): _sh.copy(_p, OUT / "logos" / _p.name)
 
-ORDER = ["Tim McCune", "Derek Shehata", "Tracy Wong", "Yuri Bernstein", "Tim Bracken", "Joel Weiss", "Tony Bartolucci", "Anil Virmani", "Scott Latsa",
+ORDER = ["Yuri Bernstein", "Tim McCune", "Joel Weiss", "Derek Shehata", "Tracy Wong", "Tim Bracken", "Tony Bartolucci", "Anil Virmani", "Scott Latsa",
          "Mike Stancliffe", "Austin Hughes", "Jessica Kirkham", "Anna Cottrill", "Gunnar Tapper", "Kristopher Rucker", "Vinny DeGenova", "Josh Holmes",
          "Rob Lajeunesse", "Juan Daniel Garza", "Sankalp Acharya"]
 _all = {l["name"]: l for l in json.load(open(R / "leads.json", encoding="utf-8"))}
@@ -31,19 +31,35 @@ ASSIGN = {a["client"]: a for a in json.load(open(_F / "final20_assign.json", enc
 MAIL = {x["client"]: x for x in json.load(open(_F / "final20_emails.json", encoding="utf-8"))}
 _HM = json.load(open(_F / "hm_A.json", encoding="utf-8")) + json.load(open(_F / "hm_B.json", encoding="utf-8"))
 LIVE = json.load(open(_F / "live.json", encoding="utf-8"))
-N_VER = sum(1 for a in ASSIGN.values() if a["email"])
-LEVEL = {"Tim McCune": "direct", "Derek Shehata": "direct", "Tracy Wong": "direct", "Tim Bracken": "direct", "Joel Weiss": "direct", "Yuri Bernstein": "direct",
-         "Anil Virmani": "direct", "Tony Bartolucci": "direct", "Sankalp Acharya": "direct", "Mike Stancliffe": "skip", "Austin Hughes": "skip",
+N_VER = sum(1 for a in ASSIGN.values() if a["email"] and a.get("email_status", "").startswith("provider-verified"))
+N_HM = sum(1 for a in ASSIGN.values() if not a["hm"].startswith("["))
+LEVEL = {"Yuri Bernstein": "own", "Tim McCune": "unknown", "Derek Shehata": "direct", "Tracy Wong": "direct", "Tim Bracken": "direct", "Joel Weiss": "direct",
+         "Anil Virmani": "direct", "Tony Bartolucci": "direct", "Sankalp Acharya": "unknown", "Mike Stancliffe": "skip", "Austin Hughes": "skip",
          "Jessica Kirkham": "skip", "Scott Latsa": "skip", "Anna Cottrill": "skip"}
-LEVEL_TXT = {"direct": ("Direct hiring manager", "One level above the role: the person this role reports to.", "green"),
+LEVEL_TXT = {"own": ("Hiring manager's own post", "He posted that he is hiring this role into his own org and asked people to reach out to him directly.", "green"),
+             "direct": ("Direct hiring manager", "One level above the role: the person this role reports to.", "green"),
              "skip": ("Two levels up", "Likely the hiring manager's boss. Find the direct manager before sending.", "amber"),
-             "unknown": ("Name not public", "The post shows who the role reports to; the person's name still needs finding.", "")}
+             "unknown": ("Name not public", "The person this role reports to is not named in public yet; we find the name before sending.", "")}
 DOM = {"Life360": "life360.com", "Yugabyte": "yugabyte.com", "Mercury": "mercury.com", "Pinterest": "pinterest.com", "Samsara": "samsara.com",
        "Hims & Hers": "hims.com", "Clover Health": "cloverhealth.com", "Prove": "prove.com", "First Due": "firstdue.com", "Trase Systems": "trasesystems.com",
-       "Upstart": "upstart.com", "Render": "render.com", "Clover Health (Counterpart Health)": "cloverhealth.com", "ZenBusiness": "zenbusiness.com", "Coinbase": "coinbase.com"}
+       "Upstart": "upstart.com", "Render": "render.com", "Clover Health (Counterpart Health)": "cloverhealth.com", "ZenBusiness": "zenbusiness.com", "Coinbase": "coinbase.com", "Motive": "gomotive.com", "Everlaw": "everlaw.com"}
+
+
+FIT = {"Yuri Bernstein": ("GOOD · exact fit", "green"), "Tim McCune": ("AVERAGE · his exact area, hybrid: ask Tim", "amber"),
+       "Joel Weiss": ("GOOD · gap: years in governance", "green"), "Derek Shehata": ("AVERAGE · integration work not shown", "amber"),
+       "Tracy Wong": ("STRETCH · no banking work shown", "amber"), "Sankalp Acharya": ("AVERAGE · same field, hybrid: ask Sankalp", "amber"),
+       "Rob Lajeunesse": ("AVERAGE · adjacent product area", "amber")}
+def _fit(n): t, c = FIT.get(n, ("GOOD · exact fit", "green")); return f'<span class="chip {c}">{e(t)}</span>'
+def _verified(a): return bool(a["email"]) and a.get("email_status", "").startswith("provider-verified")
+EXTRA_LINKS = {"https://careers.upstart.com/jobs/senior-engineering-manager-site-reliability": ["https://www.linkedin.com/posts/nicotomacelli_senior-engineering-manager-site-reliability-activity-7526647086864445440-BWaD"]}
+PREV = {"Tim McCune": "First match: Director, AI Platforms at Life360, writing to Ben Lim, the CISO it reports to. Our recheck on the morning of 11 Dec found the post taken down, so Tim moves to his closest live role below.",
+        "Sankalp Acharya": "First match: Director, AI Platforms at Life360. The post was taken down on 11 Dec, so Sankalp moves to his closest live role below."}
+NEXT = {"Tim McCune": "Next: ask Tim if he would take hybrid in San Francisco or Seattle, and ask Motive whether the role could be remote.",
+        "Sankalp Acharya": "Next: ask Sankalp if he would take hybrid in Oakland, and ask Everlaw whether the role could be remote."}
 
 def _lvl(n): a = ASSIGN[n]; return LEVEL.get(n, "unknown" if a["hm"].startswith("[") else "direct")
 def _links(url):
+    if url in EXTRA_LINKS: return EXTRA_LINKS[url]
     for h in _HM:
         if h["job_url"].split("?")[0] == url.split("?")[0] or ("gh_jid=" in url and h["job_url"].split("gh_jid=")[-1] == url.split("gh_jid=")[-1]):
             return re.findall(r"https?://[^\s)'\"]+", " ".join(h.get("signals", [])))[:3]
@@ -62,7 +78,7 @@ def card_rows(n):
     who = e(a["hm"]) + " · " + e(re.split(r"[(;]", a["hm_title"])[0].strip()) if not a["hm"].startswith("[") else e(a["hm"].strip("[]"))
     return (f'<div class="crow"><div class="cl">Best live match</div><div class="cr">{logo_img(DOM.get(a["co"]), a["co"], "lgx")}<span><b>{e(_role(a))}</b> · {e(a["co"])}</span></div></div>'
             f'<div class="crow"><div class="cl">Writing to</div><div class="cr2">{who}</div>'
-            f'<div class="tg"><span class="chip {LEVEL_TXT[lv][2]}">{LEVEL_TXT[lv][0]}</span>{"<span class=\'chip green\'>Email verified</span>" if a["email"] else "<span class=\'chip\'>Email to find</span>"}</div></div>')
+            f'<div class="tg"><span class="chip {LEVEL_TXT[lv][2]}">{LEVEL_TXT[lv][0]}</span>{"<span class=\'chip green\'>Email verified</span>" if _verified(a) else ("<span class=\'chip amber\'>Likely email</span>" if a["email"] else "<span class=\'chip\'>Email to find</span>")}</div></div>')
 
 def outreach(n):
     a = ASSIGN[n]; x = MAIL[n]; lv = _lvl(n); links = _links(a["url"]); s = slug(n); first = n.split()[0]
@@ -70,12 +86,14 @@ def outreach(n):
     fit = "".join(f"<tr><td>{e(r)}</td><td>{e(p)}</td></tr>" for r, p in zip(x["fit"]["reqs"], x["fit"]["proofs"]))
     ev = "".join(f'<a class="src" href="{e(u)}" target="_blank" rel="noopener">{_lab(u)} ↗</a>' for u in links[:3])
     em = (f'<div class="addr">{e(a["email"])}</div><div class="ok">✓ Provider-verified on the company domain, 11 Dec 2026. A working address, not proof they own the hire.</div>'
-          if a["email"] else '<div class="when">Work email not found yet.</div>')
+          if _verified(a) else (f'<div class="addr">{e(a["email"])}</div><div class="when">Likely address: the company&#39;s firstname.lastname format, matching a verified address at the same company. Not provider-verified yet.</div>' if a["email"] else '<div class="when">Work email not found yet.</div>'))
+    prev = (f'<div class="prevx"><span class="chip red">Closed 11 Dec</span> {e(PREV[n])}</div>' if n in PREV else "")
+    nxt = (f'<p class="nextx"><b>{e(NEXT[n])}</b></p>' if n in NEXT else "")
     fu = "".join(f'<li><b>{e(t.split(":")[0])}</b>{e(t.split(":", 1)[1]) if ":" in t else ""}</li>' for t in x["followups"])
     return f'''<div class="outr"><div class="oh"><h4>Who we write to, and the email</h4><span class="when">Role live on the employer's job board, checked 11 Dec 2026 · draft only, nothing sent</span></div>
-<div class="orole">{logo_img(DOM.get(a["co"]), a["co"])}<div><b>{e(_role(a))}</b><div class="co">{e(a["co"])}</div></div><span class="chip green">GOOD · exact fit</span>{shared}<a class="link" href="{e(a["url"])}" target="_blank" rel="noopener">Open live post →</a></div>
+{prev}<div class="orole">{logo_img(DOM.get(a["co"]), a["co"])}<div><b>{e(_role(a))}</b><div class="co">{e(a["co"])}</div></div>{_fit(n)}{shared}<a class="link" href="{e(a["url"])}" target="_blank" rel="noopener">Open live post →</a></div>
 <table class="fitc"><tr><th>The role asks for</th><th>{e(first)} has</th></tr>{fit}</table>
-<p class="gapx"><b>Gap, said honestly:</b> {e(x["fit"]["gap"])}</p>
+<p class="gapx"><b>Gap, said honestly:</b> {e(x["fit"]["gap"])}</p>{nxt}
 <div class="ogrid"><div class="hmc"><h5>Writing to</h5><h3>{e(a["hm"])}</h3><p class="sm">{e(a["hm_title"])}</p>
 <div class="pills"><span class="chip {LEVEL_TXT[lv][2]}">{LEVEL_TXT[lv][0]}</span><span class="chip">Confidence {e(a["hm_conf"])}</span></div>
 <p class="sm">{LEVEL_TXT[lv][1]}</p>{em}<div class="evs">{ev}</div></div>
@@ -119,6 +137,7 @@ EXTRA_CSS = """
 .orole .link{margin-left:auto}
 .fitc{width:100%;border-collapse:collapse;margin:14px 0 10px;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .fitc th{text-align:left;font:600 12.5px var(--sans);color:var(--mist);background:#fafbfc;padding:8px 12px}.fitc td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;width:50%}
+.prevx .chip{white-space:nowrap;flex:none}.prevx{display:flex;gap:8px;align-items:flex-start;background:#fdecea;border-radius:10px;padding:9px 12px;font-size:14px;margin:0 0 12px}.nextx{margin:-8px 0 16px;font-size:14px}
 .gapx{background:#fff1d6;border-radius:10px;padding:9px 12px;font-size:14px;margin:0 0 16px}
 .ogrid>*{min-width:0}.ogrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;margin-bottom:12px}
 .hmc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.hmc h3{margin:2px 0 4px;font-size:20px}.hmc h5{margin:0}

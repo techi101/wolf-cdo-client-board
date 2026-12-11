@@ -167,8 +167,8 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <a class="cta" href="#{slug(leads[0]['name'])}">See a full client file</a></div></header>
 <section class="hero"><div class="badge"><i></i>For IT, Data, Product &amp; Software Engineering leaders · prepared for the Wolf Mentoring CDO interview</div>
 <h1>Twenty real clients, <span class="grad">ready to run.</span></h1>
-<p class="lead">Senior US tech leaders who posted publicly that they are looking. Each one read the Wolf way: <b>function first, then the subfunction, then everything else.</b> Each now has a live exact-fit role, the hiring manager one level above it, and an email drafted in their own voice.</p>
-<div class="stats"><span><b>20</b> client files</span><span><b>20</b> hiring managers mapped</span><span><b>{N_VER}</b> emails verified</span></div>
+<p class="lead">Senior US tech leaders who posted publicly that they are looking. Each one read the Wolf way: <b>function first, then the subfunction, then everything else.</b> Each now has a live role rechecked today with an honest fit label, the hiring manager where public, and an email drafted in their own voice.</p>
+<div class="stats"><span><b>20</b> client files</span><span><b>{N_HM}</b> hiring managers named</span><span><b>{N_VER}</b> emails verified</span></div>
 <p class="by">Nitesh Kumar Yadav · for the Wolf Mentoring CDO culture round · roles rechecked live 11 Dec 2026 · nobody on this page was contacted, nothing was sent</p></section>{feature()}
 <section class="wrap" id="board"><h2 class="sh">Client board</h2><div class="cards">{''.join(cards)}</div></section>
 <div class="wrap">{''.join(files)}</div>

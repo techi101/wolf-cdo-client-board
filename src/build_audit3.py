@@ -5,7 +5,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 R = pathlib.Path(__file__).resolve().parent.parent
 OUT = R / "site_v4"
 e = lambda s: "" if s is None else html.escape(str(s))
-_ORDER = ["Tim McCune", "Derek Shehata", "Tracy Wong", "Yuri Bernstein", "Tim Bracken", "Joel Weiss", "Tony Bartolucci", "Anil Virmani", "Scott Latsa", "Mike Stancliffe", "Austin Hughes", "Jessica Kirkham", "Anna Cottrill", "Gunnar Tapper", "Kristopher Rucker", "Vinny DeGenova", "Josh Holmes", "Rob Lajeunesse", "Juan Daniel Garza", "Sankalp Acharya"]
+_ORDER = ["Yuri Bernstein", "Tim McCune", "Joel Weiss", "Derek Shehata", "Tracy Wong", "Tim Bracken", "Tony Bartolucci", "Anil Virmani", "Scott Latsa", "Mike Stancliffe", "Austin Hughes", "Jessica Kirkham", "Anna Cottrill", "Gunnar Tapper", "Kristopher Rucker", "Vinny DeGenova", "Josh Holmes", "Rob Lajeunesse", "Juan Daniel Garza", "Sankalp Acharya"]
 _all = {l["name"]: l for l in json.load(open(R / "leads.json", encoding="utf-8")) + json.load(open(R / "fresh_11dec" / "new5_leads.json", encoding="utf-8"))}
 leads = [_all[n] for n in _ORDER]
 feed = json.load(open(R / "feedmatch.json", encoding="utf-8"))
